@@ -1,0 +1,12 @@
+{
+ "fullName": "google-gemini/demolab",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add google-gemini/demolab --skill deep-research",
+ "source": "readme",
+ "readmeSummary": "A library of creative, frontend, and experimental agent skills from the Gemini team.",
+ "extractor": "heuristic",
+ "readmeHash": "f604867db3ab",
+ "version": 1,
+ "generatedAt": "2026-11-28T21:02:45.801Z"
+}

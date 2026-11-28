@@ -1,0 +1,12 @@
+{
+ "fullName": "neokrasav4ik/aibrush",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "For people: to let a model use the engine, give it a link to this repository, or download the latest version and put it in the model's…",
+ "extractor": "heuristic",
+ "readmeHash": "118205155bea",
+ "version": 1,
+ "generatedAt": "2026-11-28T21:02:45.841Z"
+}

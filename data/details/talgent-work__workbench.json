@@ -1,0 +1,12 @@
+{
+ "fullName": "talgent-work/workbench",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A managed agent platform you run yourself. Every Work in its own sandbox or on your own machine, with the model you choose.",
+ "extractor": "heuristic",
+ "readmeHash": "eb31af4d8aba",
+ "version": 1,
+ "generatedAt": "2026-11-28T21:02:46.145Z"
+}

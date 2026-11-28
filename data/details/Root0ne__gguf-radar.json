@@ -1,0 +1,12 @@
+{
+ "fullName": "Root0ne/gguf-radar",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install git+https://github.com/Root0ne/gguf-radar",
+ "source": "readme",
+ "readmeSummary": "GGUF Radar checks LLM model files for hidden malware and poisoned chat templates. It never runs the model or its template.",
+ "extractor": "heuristic",
+ "readmeHash": "20e2fb1eeea4",
+ "version": 1,
+ "generatedAt": "2026-11-28T21:02:45.806Z"
+}

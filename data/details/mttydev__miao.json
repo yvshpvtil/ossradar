@@ -1,0 +1,12 @@
+{
+ "fullName": "mttydev/miao",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://mtty.dev/miao/install | bash   # redirects to this repo's install script",
+ "source": "readme",
+ "readmeSummary": "miao is an open-source AI agent that works with you in the terminal. Use the models you choose to write code, research topics, manage files…",
+ "extractor": "heuristic",
+ "readmeHash": "c49d25053e4a",
+ "version": 1,
+ "generatedAt": "2026-11-28T21:02:45.839Z"
+}
