@@ -155,6 +155,12 @@
   "source": "claude -p",
   "generatedAt": "2026-11-04T02:20:47.669Z"
  },
+ "IvenKooLab/desktop-pet": {
+  "text": "Comi, a plush 3D desktop pet for macOS and Windows that roams, waves and keeps you company while you work, with optional local status bridges to Claude Code, Cursor, Codex, OpenCode and other coding agents.",
+  "basis": "653a6cf2eedd",
+  "source": "manual translation",
+  "generatedAt": "2026-11-29T02:19:41.886Z"
+ },
  "JackWang666666/my-rag": {
   "text": "A RAG knowledge-base Q&A system with one frontend and two swappable backends: Python/LangChain and Java/Spring AI.",
   "basis": "49d3e4cf50ee",
@@ -382,6 +388,12 @@
   "basis": "68904c5459a8",
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:12:17.209Z"
+ },
+ "atuizz/posewear": {
+  "text": "A browser-based infinite-canvas AI art studio with 12 visual reference libraries (5,700+ pose, outfit and drawing references), Chinese/English prompts, multi-image comparison, and ComfyUI and MCP support.",
+  "basis": "451d63f83d1b",
+  "source": "manual translation",
+  "generatedAt": "2026-11-29T02:19:41.886Z"
  },
  "babygoton/WorkDaddy": {
   "text": "A desktop add-on for WorkBuddy and CodeBuddy with multi-account switching, session migration and automated tasks.",
@@ -802,6 +814,12 @@
   "basis": "5f27ba045cad",
   "source": "manual translation",
   "generatedAt": "2026-10-25T20:58:57.867Z"
+ },
+ "qianyiai/KuroCat": {
+  "text": "A free open-source 3D/2D desktop typing cat and AI companion, a Bongo Cat alternative with MCP support for Windows, macOS, Linux and Android.",
+  "basis": "261d8478f6b4",
+  "source": "manual translation",
+  "generatedAt": "2026-11-29T02:19:41.886Z"
  },
  "qianyiai/kurocat": {
   "text": "A free desktop typing-cat pet and OBS overlay, a Bongo Cat alternative built with Tauri v2 and Rust for Windows, macOS, Linux and Android.",
