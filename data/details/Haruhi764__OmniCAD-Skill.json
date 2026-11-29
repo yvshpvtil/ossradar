@@ -1,0 +1,12 @@
+{
+ "fullName": "Haruhi764/OmniCAD-Skill",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "OmniCAD 是我为 Codex 开发的开源 AI CAD 自动绘图 Skill，结合可编辑二维 DXF 制图、限定范围的图纸修改和证据驱动工程验收（OQA）。",
+ "extractor": "heuristic",
+ "readmeHash": "8cea1b0063e6",
+ "version": 1,
+ "generatedAt": "2026-11-29T19:25:02.022Z"
+}
