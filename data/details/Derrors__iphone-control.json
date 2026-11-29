@@ -1,0 +1,16 @@
+{
+ "fullName": "Derrors/iphone-control",
+ "whoItsFor": null,
+ "useCases": [
+  "See and touch the screen: screenshots with region zoom, tap, swipe, long-press, text input (including Chinese), hardware buttons",
+  "Work with UI elements: read the element tree, tap by text (on a part not covered by floating bars or the keyboard), launch and close apps, o",
+  "Fewer round trips: any action can return the resulting screen once it has settled, say whether it changed, and flag pages still loading and "
+ ],
+ "installCommand": "brew install derrors/tap/iphone-control && brew services start iphone-control",
+ "source": "readme",
+ "readmeSummary": "AI agents can drive browsers and desktops, but a real iPhone is harder: Apple's automation tools need a Mac and Xcode, and the open-source…",
+ "extractor": "heuristic",
+ "readmeHash": "7ef8d442346e",
+ "version": 1,
+ "generatedAt": "2026-11-29T10:36:53.642Z"
+}

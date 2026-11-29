@@ -1,0 +1,12 @@
+{
+ "fullName": "EricTechPro/jarvis",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Your notes folder is the memory.",
+ "extractor": "heuristic",
+ "readmeHash": "80f819a7929c",
+ "version": 1,
+ "generatedAt": "2026-11-29T10:36:53.700Z"
+}

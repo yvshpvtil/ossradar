@@ -1,0 +1,12 @@
+{
+ "fullName": "MopMonkAI/MopMonk-DS-1.0-Preview",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "MopMonk-DS-1.0-Preview is a cybersecurity-specialized large language model built on DeepSeek V4.1 Flash, a 40-layer mixture-of-experts…",
+ "extractor": "heuristic",
+ "readmeHash": "721546985700",
+ "version": 1,
+ "generatedAt": "2026-11-29T10:36:53.628Z"
+}
