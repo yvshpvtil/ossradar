@@ -40,6 +40,7 @@ export function weeklyMarkdown(week: string): string {
     `- Each day of this week: ${w.days.map((d) => `${SITE.url}/daily/${d}.md`).join(", ")}`,
     `- The month: ${[...new Set(w.days.map((d) => d.slice(0, 7)))].map((m) => `${SITE.url}/monthly/${m}.md`).join(", ")}`,
     `- All weeks: ${SITE.url}/weekly.md`,
+    `- New weeks as RSS (one entry per completed week): ${SITE.url}/weekly/rss.xml`,
     `- Rolling last 7 days (updated hourly): ${SITE.url}/trending/ai-repos-this-week.md`,
     "",
     `Free to cite with a link back to ${page}.`,

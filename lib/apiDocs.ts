@@ -139,7 +139,7 @@ export function apiDocsMarkdown(): string {
     "",
     "## No-code alternatives",
     "",
-    `- RSS: ${SITE.url}/rss.xml (hourly top repos), ${SITE.url}/daily/rss.xml (one entry per day)`,
+    `- RSS: ${SITE.url}/rss.xml (hourly top repos), ${SITE.url}/daily/rss.xml (one entry per day), ${SITE.url}/weekly/rss.xml (one per week), ${SITE.url}/monthly/rss.xml (one per month)`,
     `- Markdown for LLMs: ${SITE.url}/llms.txt, ${SITE.url}/llms-full.txt, any page with .md appended (e.g. ${SITE.url}/repo/${ex}.md)`,
     `- README badge for maintainers: ${SITE.url}/badge.md`,
     "",

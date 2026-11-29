@@ -148,6 +148,10 @@ links:
     url: ${SITE.url}/submit
   - label: RSS
     url: ${SITE.url}/rss.xml
+  - label: Weekly roundup RSS
+    url: ${SITE.url}/weekly/rss.xml
+  - label: Monthly roundup RSS
+    url: ${SITE.url}/monthly/rss.xml
 updated_at: ${AGENTS_MD_UPDATED}
 last_verified_at: ${generatedAt}
 source_url: ${SITE.url}

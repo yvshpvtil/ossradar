@@ -123,7 +123,7 @@ export default function DevelopersPage() {
       <section aria-labelledby="no-code" className="mt-10 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
         <h2 id="no-code" className={h2}>Without code</h2>
         <ul className="list-disc space-y-1 pl-5">
-          <li><a className="underline" href="/rss.xml">RSS feed</a> of the hourly top repos, or the <a className="underline" href="/daily/rss.xml">daily digest feed</a>.</li>
+          <li><a className="underline" href="/rss.xml">RSS feed</a> of the hourly top repos, or the <a className="underline" href="/daily/rss.xml">daily</a>, <a className="underline" href="/weekly/rss.xml">weekly</a> and <a className="underline" href="/monthly/rss.xml">monthly</a> digest feeds.</li>
           <li>For AI assistants: <a className="underline" href="/llms.txt">llms.txt</a>, <a className="underline" href="/llms-full.txt">llms-full.txt</a>, and any page as Markdown by adding <code>.md</code> (this page: <a className="underline" href="/developers.md">/developers.md</a>).</li>
           <li>Maintainers: a live <Link className="underline" href="/badge">README badge</Link>.</li>
         </ul>

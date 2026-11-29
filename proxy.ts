@@ -194,6 +194,11 @@ function route(req: NextRequest) {
   if (raw.length === 0) return negotiate("/md/home");
   // The daily archive index's twin is /daily.md (next.config rewrite to /md/daily).
   if (raw.length === 1 && raw[0] === "daily") return negotiate("/md/daily");
+  // Roundup feeds: /weekly/rss.xml and /monthly/rss.xml (one item per completed week / month; lowercase path enforced).
+  if (raw.length === 2 && (section === "weekly" || section === "monthly") && slug === "rss.xml") {
+    if (`/${raw.join("/")}` !== `/${section}/rss.xml`) return redirectTo(`/${section}/rss.xml`);
+    return NextResponse.next();
+  }
   // Monthly roundups: /monthly.md and /monthly/{YYYY-MM}.md are next.config rewrites; negotiate the HTML URLs here.
   if (raw.length === 1 && raw[0] === "monthly") return negotiate("/md/monthly");
   if (raw.length === 2 && raw[0] === "monthly" && /^\d{4}-\d{2}$/.test(raw[1])) {
