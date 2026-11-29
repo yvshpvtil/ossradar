@@ -1,0 +1,16 @@
+{
+ "fullName": "NathanP278/openCalory",
+ "whoItsFor": null,
+ "useCases": [
+  "Adherence-Neutral Dashboard: Daily calorie progress arc (`Consumed` / `Remaining` toggle), protein/carbs/fat/fiber bars, 7-day stacked macro",
+  "Fast Multi-Source Food Logging (130,362 Verified & Branded Foods Built-In):",
+  "Built-In Unified SQLite FTS5 Catalog (Offline-First): Ships directly inside the repo with 130,362 deeply deduplicated foods compiled from US"
+ ],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "openCalory is a free, self-hostable, offline-first calorie, macronutrient, and micronutrient tracker built as a Progressive Web App (PWA)…",
+ "extractor": "heuristic",
+ "readmeHash": "76368eab2cb4",
+ "version": 1,
+ "generatedAt": "2026-11-29T02:14:49.466Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "KettuAI/Kettu",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://kettu.sh/install | sh",
+ "source": "readme",
+ "readmeSummary": "Kettu is free and open source. Everything on your own computers and local network works without an account.",
+ "extractor": "heuristic",
+ "readmeHash": "400f06186ab6",
+ "version": 1,
+ "generatedAt": "2026-11-29T02:14:49.631Z"
+}

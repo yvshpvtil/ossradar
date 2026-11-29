@@ -1,0 +1,12 @@
+{
+ "fullName": "CodeGeek04/agent-desktop-fleet",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/CodeGeek04/agent-desktop-fleet/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "https://github.com/user-attachments/assets/2ab670bf-780c-468c-a540-9e14d5c19c3b",
+ "extractor": "heuristic",
+ "readmeHash": "b01a45285a40",
+ "version": 1,
+ "generatedAt": "2026-11-29T02:14:49.456Z"
+}

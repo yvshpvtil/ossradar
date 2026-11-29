@@ -1,0 +1,12 @@
+{
+ "fullName": "biantsh/mesa",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Mesa is built on Google's EmbeddingGemma 2. It understands text, pictures and sound, and turns them into vectors (points) in one shared…",
+ "extractor": "heuristic",
+ "readmeHash": "1146fbe60a1d",
+ "version": 1,
+ "generatedAt": "2026-11-29T02:14:49.651Z"
+}
