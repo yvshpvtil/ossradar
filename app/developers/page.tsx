@@ -3,13 +3,16 @@ import Link from "next/link";
 import { breadcrumbLd, staticPageLd, ogDefaults, pageAlternates, RSS_ALTERNATE, twitterDefaults } from "@/lib/seo";
 import { PageNav } from "@/components/PageNav";
 import { JsonLd } from "@/components/JsonLd";
-import { API_BASE, API_TERMS, REPO_FIELDS, TRENDING_FIELDS, apiExamples, curlTrending, jsTrending, pythonTrending, type Field } from "@/lib/apiDocs";
+import { API_BASE, API_TERMS, HISTORY_EXAMPLE, HISTORY_FIELDS, REPO_FIELDS, TRENDING_FIELDS, apiExamples, curlTrending, jsTrending, pythonTrending, type Field } from "@/lib/apiDocs";
 import { SITE } from "@/lib/site";
 
 // <title> gets the " · OSS Radar" suffix from the root template; social cards carry the brand themselves.
 const title = "Free GitHub trending repos API (JSON, no key)";
 const socialTitle = `${SITE.name} API: free JSON for trending GitHub repos`;
 const description = `GitHub has no trending API. Get the top 100 fast-rising AI and dev-tool repos by 24h star gain, or any tracked repo's star history, as free JSON. No key.`;
+
+/** JSON endpoints are route handlers, not pages: plain <a> links (no client-side navigation or prefetch). */
+const API_PATH = "/api/v1";
 
 export const metadata: Metadata = {
   title,
@@ -75,7 +78,18 @@ export default function DevelopersPage() {
             history, top Hacker News story, alternatives and its badge URL. Repos {SITE.name} doesn&apos;t track get a JSON 404.
           </li>
           <li>
-            <a className="underline" href="/api/v1/openapi.json">OpenAPI 3.1 spec</a> for both endpoints, ready to load as an agent tool or a custom GPT
+            <span className="font-mono">GET /api/v1/daily/{"{YYYY-MM-DD}"}</span>, <span className="font-mono">/api/v1/weekly/{"{YYYY-Www}"}</span> and{" "}
+            <span className="font-mono">/api/v1/monthly/{"{YYYY-MM}"}</span>: dated history. The top 25 repos by stars gained on one completed UTC day (for
+            example <a className="font-mono underline" href={`/api/v1/daily/${HISTORY_EXAMPLE.day}`}>/api/v1/daily/{HISTORY_EXAMPLE.day}</a>), ISO week (
+            <a className="font-mono underline" href={`/api/v1/weekly/${HISTORY_EXAMPLE.week}`}>/api/v1/weekly/{HISTORY_EXAMPLE.week}</a>) or month (
+            <a className="font-mono underline" href={`/api/v1/monthly/${HISTORY_EXAMPLE.month}`}>/api/v1/monthly/{HISTORY_EXAMPLE.month}</a>), the same lists
+            as the <Link className="underline" href="/daily">daily</Link>, <Link className="underline" href="/weekly">weekly</Link> and{" "}
+            <Link className="underline" href="/monthly">monthly</Link> pages. GitHub keeps no trending history; indexes of every archived period:{" "}
+            <a className="font-mono underline" href={`${API_PATH}/daily`}>/api/v1/daily</a>, <a className="font-mono underline" href={`${API_PATH}/weekly`}>/api/v1/weekly</a>,{" "}
+            <a className="font-mono underline" href={`${API_PATH}/monthly`}>/api/v1/monthly</a>.
+          </li>
+          <li>
+            <a className="underline" href="/api/v1/openapi.json">OpenAPI 3.1 spec</a> for every endpoint, ready to load as an agent tool or a custom GPT
             action, and an <a className="underline" href="/.well-known/api-catalog">RFC 9727 API catalog</a>.
           </li>
         </ul>
@@ -100,6 +114,12 @@ export default function DevelopersPage() {
         <h2 id="repo-fields" className={h2}>/api/v1/repo/{"{owner}/{name}"} fields</h2>
         <p>Same identity, stars, gains and dates as the trending list, plus:</p>
         <Fields fields={REPO_FIELDS} />
+      </section>
+
+      <section aria-labelledby="history-fields" className="mt-10 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+        <h2 id="history-fields" className={h2}>/api/v1/daily, /weekly and /monthly fields</h2>
+        <p>Description, language and category are filled while a repo is still tracked (null afterwards), plus:</p>
+        <Fields fields={HISTORY_FIELDS} />
       </section>
 
       {trending && (

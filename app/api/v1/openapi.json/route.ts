@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 /**
  * OpenAPI 3.1 description of the free public JSON API, so agent frameworks, custom GPT actions and
- * API directories can discover and call /api/v1/trending and /api/v1/repo/{owner}/{name} without
+ * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name} and the dated /api/v1/daily, /weekly, /monthly history without
  * reverse-engineering the responses. Static (regenerated each deploy, i.e. hourly).
  * GET /api/v1/openapi.json
  */
@@ -35,6 +35,30 @@ const envelope = {
   license: str,
   generatedAt: { ...str, format: "date-time", description: "When the underlying snapshot was taken; include it when citing numbers" },
 };
+
+const histRepo = {
+  type: "object",
+  properties: {
+    rank: num,
+    fullName: { ...str, description: "owner/name on GitHub" },
+    url: { ...str, format: "uri" },
+    ossradarUrl: { type: ["string", "null"], format: "uri", description: "Repo page while still tracked, else null" },
+    starsGained: { ...num, description: "Stars gained in the period" },
+    stars: { ...num, description: "Total stars at the end of the period" },
+    description: nstr,
+    language: nstr,
+    category: nstr,
+    createdInPeriod: { type: "boolean", description: "Weekly/monthly only: repo created on GitHub inside the period" },
+    daysInDailyTop25: { ...num, description: "Weekly/monthly only" },
+    daysAtNumberOne: { ...num, description: "Weekly/monthly only" },
+  },
+} as const;
+const histEnvelope = { source: { ...str, format: "uri" }, license: str, rankedBy: str, pageUrl: { ...str, format: "uri", description: "Dated HTML page to cite" }, markdownUrl: { ...str, format: "uri" }, repos: { type: "array", items: histRepo } };
+const notArchived = { description: "Not an archived period", content: { "application/json": { schema: { type: "object", properties: { error: str } } } } };
+const ok = (description: string, properties: Record<string, unknown>) => ({ description, content: { "application/json": { schema: { type: "object", properties } } } });
+const indexOp = (operationId: string, summary: string, key: string) => ({
+  get: { operationId, summary, responses: { "200": ok("Archived periods, newest first", { source: str, license: str, rankedBy: str, count: num, [key]: { type: "array", items: { type: "object", description: "Period key, apiUrl, pageUrl and its #1 repo (leader)" } } }) } },
+});
 
 export function GET() {
   const spec = {
@@ -125,6 +149,34 @@ export function GET() {
               content: { "application/json": { schema: { type: "object", properties: { error: str } } } },
             },
           },
+        },
+      },
+      "/api/v1/daily": indexOp("listDailyTops", "Every archived UTC day with its #1 repo", "days"),
+      "/api/v1/daily/{date}": {
+        get: {
+          operationId: "getDailyTop",
+          summary: "Top 25 repos by stars gained on one completed UTC day",
+          description: "GitHub keeps no trending history; this is the list on /daily/{date}. Includes repos no longer tracked.",
+          parameters: [{ name: "date", in: "path", required: true, schema: { ...str, pattern: "^\\d{4}-\\d{2}-\\d{2}$" }, example: "2026-11-29" }],
+          responses: { "200": ok("That day's top 25", { ...histEnvelope, date: str, previousDay: nstr, nextDay: nstr }), "404": notArchived },
+        },
+      },
+      "/api/v1/weekly": indexOp("listWeeklyTops", "Every archived ISO week with its #1 repo", "weeks"),
+      "/api/v1/weekly/{week}": {
+        get: {
+          operationId: "getWeeklyTop",
+          summary: "Top 25 repos by stars gained in one ISO week (Monday to Sunday, UTC)",
+          parameters: [{ name: "week", in: "path", required: true, schema: { ...str, pattern: "^\\d{4}-W\\d{2}$" }, example: "2026-W48" }],
+          responses: { "200": ok("That week's top 25", { ...histEnvelope, week: str, label: str, from: str, to: str, dataThrough: str, complete: { type: "boolean" }, previousWeek: nstr, nextWeek: nstr }), "404": notArchived },
+        },
+      },
+      "/api/v1/monthly": indexOp("listMonthlyTops", "Every archived month with its #1 repo", "months"),
+      "/api/v1/monthly/{month}": {
+        get: {
+          operationId: "getMonthlyTop",
+          summary: "Top 25 repos by stars gained in one calendar month (UTC)",
+          parameters: [{ name: "month", in: "path", required: true, schema: { ...str, pattern: "^\\d{4}-\\d{2}$" }, example: "2026-11" }],
+          responses: { "200": ok("That month's top 25", { ...histEnvelope, month: str, label: str, from: str, dataThrough: str, complete: { type: "boolean" }, previousMonth: nstr, nextMonth: nstr }), "404": notArchived },
         },
       },
     },

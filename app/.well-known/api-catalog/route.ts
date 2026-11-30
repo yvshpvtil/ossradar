@@ -14,7 +14,7 @@ function linkset() {
   const example = rankRepos(getData().repos, "today")[0]?.fullName ?? "libracoder/kiri";
   return {
     linkset: [
-      // The catalog itself: one API (/api/v1, two JSON endpoints).
+      // The catalog itself: one API (/api/v1: current leaderboard, per-repo data and dated history).
       { anchor: `${SITE.url}/.well-known/api-catalog`, item: [{ href: api, title: `${SITE.name} JSON API v1 (free, no key)` }] },
       {
         anchor: api,
@@ -31,6 +31,9 @@ function linkset() {
         item: [
           { href: `${api}/trending`, type: "application/json", title: "Top 100 tracked repos by 24h GitHub star gain" },
           { href: `${api}/repo/${example}`, type: "application/json", title: "One tracked repo (/api/v1/repo/{owner}/{name})" },
+          { href: `${api}/daily`, type: "application/json", title: "Archived days; /api/v1/daily/{YYYY-MM-DD} = that day's top 25 by star gain" },
+          { href: `${api}/weekly`, type: "application/json", title: "Archived ISO weeks; /api/v1/weekly/{YYYY-Www} = that week's top 25" },
+          { href: `${api}/monthly`, type: "application/json", title: "Archived months; /api/v1/monthly/{YYYY-MM} = that month's top 25" },
         ],
       },
     ],

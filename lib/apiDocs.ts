@@ -1,6 +1,9 @@
 import { categoryLabel } from "@/lib/categories";
 import { getData, getRepos, rankRepos } from "@/lib/data";
 import { SITE } from "@/lib/site";
+import { getArchiveDays } from "@/lib/daily";
+import { getMonthWindows } from "@/lib/monthly";
+import { getWeekWindows } from "@/lib/weekly";
 
 /**
  * Shared content for the developer docs page (/developers) and its Markdown twin (/developers.md):
@@ -9,6 +12,22 @@ import { SITE } from "@/lib/site";
  * spec (/api/v1/openapi.json); example values come from the current data (rebuilt hourly).
  */
 export const API_BASE = `${SITE.url}/api/v1`;
+
+/** Newest completed day / week / month, used as examples for the dated history endpoints. */
+export const HISTORY_EXAMPLE = {
+  get day() { return getArchiveDays()[0] ?? "2026-11-29"; },
+  get week() { return getWeekWindows().find((w) => w.complete)?.week ?? getWeekWindows()[0]?.week ?? "2026-W48"; },
+  get month() { return getMonthWindows().find((m) => m.complete)?.month ?? getMonthWindows()[0]?.month ?? "2026-10"; },
+};
+
+export const HISTORY_FIELDS: Field[] = [
+  { name: "date / week / month", type: "string", about: "The period (UTC). Weekly and monthly add label, from, to/dataThrough and complete (false while the period is in progress)." },
+  { name: "repos[].rank / fullName / url", type: "integer, string, string", about: "1 = most stars gained in the period; GitHub owner/name and URL." },
+  { name: "repos[].starsGained / stars", type: "integer", about: "Stars gained in the period and the total at its end." },
+  { name: "repos[].ossradarUrl", type: "string | null", about: "The repo's page while it is still tracked (null once it has dropped out; cite the dated page instead)." },
+  { name: "repos[].daysInDailyTop25 / daysAtNumberOne / createdInPeriod", type: "integer, integer, boolean", about: "Weekly and monthly only." },
+  { name: "pageUrl / markdownUrl / previous* / next*", type: "string | null", about: "The dated HTML page to cite, its Markdown twin, and the neighbouring periods' endpoints." },
+];
 
 export type Field = { name: string; type: string; about: string };
 
@@ -81,7 +100,7 @@ export const API_TERMS = [
   "Free, no API key, no sign-up. Please link back to https://ossradar.net where you show the data.",
   "Data refreshes about once an hour (responses are cached for up to 10 minutes); polling more often than every 10 minutes gains nothing.",
   "CORS is open (Access-Control-Allow-Origin: *), so browser apps can call it directly.",
-  `Only tracked repos are covered: a curated set of fast-rising open-source AI and developer-tool repos, not all of GitHub. /api/v1/repo/{owner}/{name} answers 404 for repos ${SITE.name} doesn't track.`,
+  `Only tracked repos are covered (the dated history endpoints list whatever gained the most stars in that period, including repos no longer tracked): a curated set of fast-rising open-source AI and developer-tool repos, not all of GitHub. /api/v1/repo/{owner}/{name} answers 404 for repos ${SITE.name} doesn't track.`,
   "Rankings come from GitHub star counts only; sponsorships never change them.",
 ];
 
@@ -104,6 +123,9 @@ export function apiDocsMarkdown(): string {
     "",
     `- \`GET ${API_BASE}/trending\`: the top 100 tracked repos ranked by stars gained in the last 24 hours, with 7-day gains, stars, forks, language, category and topics.`,
     `- \`GET ${API_BASE}/repo/{owner}/{name}\`: one tracked repo, e.g. ${API_BASE}/repo/${ex}: stars, 24h and 7-day gains, rank today and this week, daily star history, top Hacker News story, alternatives and badge URL. 404 if not tracked.`,
+    `- \`GET ${API_BASE}/daily/{YYYY-MM-DD}\`: the top 25 repos by stars gained on one completed UTC day (the list on ${SITE.url}/daily/{date}), e.g. ${API_BASE}/daily/${HISTORY_EXAMPLE.day}. Index of all archived days with each day's #1: ${API_BASE}/daily`,
+    `- \`GET ${API_BASE}/weekly/{YYYY-Www}\`: the top 25 over one ISO week (Monday to Sunday, UTC), e.g. ${API_BASE}/weekly/${HISTORY_EXAMPLE.week}, with days in the daily top 25 and days at #1. Index: ${API_BASE}/weekly`,
+    `- \`GET ${API_BASE}/monthly/{YYYY-MM}\`: the top 25 over one calendar month, e.g. ${API_BASE}/monthly/${HISTORY_EXAMPLE.month}. Index: ${API_BASE}/monthly. GitHub keeps no trending history; these answer "what was trending on GitHub on {date}".`,
     `- OpenAPI 3.1 spec: ${API_BASE}/openapi.json (load it as an agent tool or custom GPT action). API catalog (RFC 9727): ${SITE.url}/.well-known/api-catalog`,
     "",
     "## Quick start",
@@ -129,6 +151,10 @@ export function apiDocsMarkdown(): string {
     "Same identity, stars, gains and dates as above, plus:",
     "",
     ...table(REPO_FIELDS),
+    "",
+    "## /api/v1/daily, /weekly and /monthly fields",
+    "",
+    ...table(HISTORY_FIELDS),
   ];
   if (trending) lines.push("", "## Example response (trimmed, current data)", "", "```json", JSON.stringify(trending, null, 2), "```");
   lines.push(
