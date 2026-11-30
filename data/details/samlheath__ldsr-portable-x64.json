@@ -1,0 +1,12 @@
+{
+ "fullName": "samlheath/ldsr-portable-x64",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "LDSR — Standalone Windows 10/11 (x64) Setup & Portable Workspace",
+ "extractor": "heuristic",
+ "readmeHash": "cc8e65df1864",
+ "version": 1,
+ "generatedAt": "2026-11-30T11:49:28.793Z"
+}

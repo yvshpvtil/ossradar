@@ -1,0 +1,12 @@
+{
+ "fullName": "lrahimi24/applio-fp8",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Applio — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio",
+ "extractor": "heuristic",
+ "readmeHash": "7e34fe78b83b",
+ "version": 1,
+ "generatedAt": "2026-11-30T11:49:28.153Z"
+}

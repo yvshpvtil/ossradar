@@ -1,0 +1,16 @@
+{
+ "fullName": "NandhaKishorM/laya",
+ "whoItsFor": null,
+ "useCases": [
+  "Text, images, audio and video. `agent.predict(...)` with `image=`, `audio=` or `video=` gives the same typed answers as for text.",
+  "73,728 tokens of context. Whole contracts, threads and logs in one read.",
+  "Abstain and unbound, explained below."
+ ],
+ "installCommand": "pip install -U laya",
+ "source": "readme",
+ "readmeSummary": "Python 3.10 or newer. Optional extras (HTTP server, MCP, LangChain, ONNX, images, audio), uv…",
+ "extractor": "heuristic",
+ "readmeHash": "1ad77b589174",
+ "version": 1,
+ "generatedAt": "2026-11-30T11:49:27.849Z"
+}

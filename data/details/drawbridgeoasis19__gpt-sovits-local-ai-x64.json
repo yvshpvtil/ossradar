@@ -1,0 +1,12 @@
+{
+ "fullName": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "GPT-SoVITS — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio",
+ "extractor": "heuristic",
+ "readmeHash": "aa11f0b4b21d",
+ "version": 1,
+ "generatedAt": "2026-11-30T11:49:28.457Z"
+}

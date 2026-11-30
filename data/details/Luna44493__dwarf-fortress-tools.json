@@ -1,0 +1,16 @@
+{
+ "fullName": "Luna44493/dwarf-fortress-tools",
+ "whoItsFor": null,
+ "useCases": [
+  "Advanced Game Memory Access — Access and inspect Dwarf Fortress game data through an extensible memory interaction library.",
+  "Powerful Plugin Extensions — Expand game functionality with specialized plugins and additional tools.",
+  "Gameplay Automation Tools — Simplify repetitive in-game activities and streamline fortress management."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Take control of your Dwarf Fortress experience with a powerful, free and open-source Windows desktop toolkit.",
+ "extractor": "heuristic",
+ "readmeHash": "51bfa379a0fa",
+ "version": 1,
+ "generatedAt": "2026-11-30T11:49:29.325Z"
+}

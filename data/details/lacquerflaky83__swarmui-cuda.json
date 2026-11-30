@@ -1,0 +1,12 @@
+{
+ "fullName": "lacquerflaky83/swarmui-cuda",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "SwarmUI — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio",
+ "extractor": "heuristic",
+ "readmeHash": "444172aa9e2c",
+ "version": 1,
+ "generatedAt": "2026-11-30T11:49:28.576Z"
+}

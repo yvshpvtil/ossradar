@@ -1,0 +1,16 @@
+{
+ "fullName": "flux-3073/lua-code-formatter-windows",
+ "whoItsFor": null,
+ "useCases": [
+  "One-Click Lua Formatting — Automatically format Lua source files with a simple desktop workflow.",
+  "Luau Language Support — Format Luau scripts commonly used in Roblox development and game scripting projects.",
+  "Multiple Lua Versions — Work with Lua 5.1, 5.2, 5.3, 5.4, and LuaJIT syntax."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Lua Code Formatter for Windows is a free, open-source Lua and Luau code formatting application designed to make source code cleaner, more…",
+ "extractor": "heuristic",
+ "readmeHash": "a82b6cafcef4",
+ "version": 1,
+ "generatedAt": "2026-11-30T11:49:29.094Z"
+}
