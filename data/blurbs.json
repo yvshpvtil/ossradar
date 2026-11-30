@@ -413,6 +413,12 @@
   "source": "claude -p",
   "generatedAt": "2026-11-16T02:18:05.637Z"
  },
+ "blanka-alt/-ai-thesis-writing-platform": {
+  "text": "Chinese-language source code for an AI thesis-writing platform (Vue, Spring Boot and Django) covering drafting, revision, formatting and plagiarism checks, sold as an OEM white-label package.",
+  "basis": "05fb883a9f0f",
+  "source": "manual translation",
+  "generatedAt": "2026-11-30T02:28:02.387Z"
+ },
  "bojieli/ai-agent-book": {
   "text": "Li Bojie's open-source book on designing and engineering AI agents, with the full text, a compiled PDF and code for each chapter.",
   "basis": "c085c561eaeb",
