@@ -1,0 +1,12 @@
+{
+ "fullName": "mh-mobile/RoamRun",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install --cask mh-mobile/tap/roamrun",
+ "source": "readme",
+ "readmeSummary": "RoamRun lets Xcode use your iPhone when it is on a different network from your Mac.",
+ "extractor": "heuristic",
+ "readmeHash": "4b2143dca381",
+ "version": 1,
+ "generatedAt": "2026-11-30T02:01:50.850Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "Jia-Ethan/codex-keysmith",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Keysmith 给本机的 AI 编程工具装指令：先预览，再写入，能验证，能撤走。",
+ "extractor": "heuristic",
+ "readmeHash": "edf678ac223e",
+ "version": 1,
+ "generatedAt": "2026-11-30T02:01:50.855Z"
+}

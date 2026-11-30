@@ -1,0 +1,16 @@
+{
+ "fullName": "phil-haderer/pxc",
+ "whoItsFor": null,
+ "useCases": [
+  "Seven SOTA models: Flux 3 Klein, Flux 2 Klein, Qwen Image 2.1, Fibo 2.0 Edit Turbo, Krea 2 Turbo, MOSS Image and the newly released MiniMax ",
+  "Seven generation modes:",
+  "&nbsp; Text to Image"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A companion app that brings Photoshop-style generative AI to PhotoCraft, running on your own PC.",
+ "extractor": "heuristic",
+ "readmeHash": "38a58cd36d70",
+ "version": 1,
+ "generatedAt": "2026-11-30T02:01:50.853Z"
+}
