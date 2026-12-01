@@ -40,6 +40,7 @@ export function monthlyMarkdown(month: string): string {
     ...(all[i - 1] ? [`- Next month: ${SITE.url}/monthly/${all[i - 1]}.md`] : []),
     `- Every day of ${label}: ${w.days.map((d) => `${SITE.url}/daily/${d}.md`).slice(-3).join(", ")} (all days at ${SITE.url}/daily.md)`,
     `- All months: ${SITE.url}/monthly.md`,
+    `- The whole year: ${SITE.url}/yearly/${month.slice(0, 4)}.md`,
     `- New months as RSS (one entry per completed month): ${SITE.url}/monthly/rss.xml`,
     `- Live leaderboard (last 24 hours and 7 days, updated hourly): ${SITE.url}/`,
     "",

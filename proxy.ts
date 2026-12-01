@@ -51,6 +51,8 @@ const DAILY_DAYS = new Set<string>(routes.dailyDays ?? []);
 const isArchiveDay = (d: string) => DAILY_DAYS.has(d);
 /** ISO weeks with at least one archived day (same as lib/weekly.ts getWeekWindows). */
 const WEEKS = new Set([...DAILY_DAYS].map(isoWeekKey));
+/** Calendar years with at least one archived day (same as lib/yearly.ts getYearWindows). */
+const YEARS = new Set([...DAILY_DAYS].map((d) => d.slice(0, 4)));
 
 /** Single-slug hub sections (lowercase slugs) and how to tell a real hub. */
 const HUBS: Record<string, (slug: string) => boolean> = {
@@ -85,10 +87,10 @@ const INDEX_CARDS = new Set(["alternatives", "category", "language", "topic", "d
  * Top-level pages and files outside the hub sections above. The matcher is case-sensitive, so a
  * mistyped or wrong-cased link (/About, /Hacker-News, /LLMS.txt) used to 404; it now 308s here.
  */
-const TOP_LEVEL = new Set(["weekly", "weekly.md", "monthly", "monthly.md", "about", "compare", "hacker-news", "hacker-news.md", "new", "new.md", "index.md", "daily.md", "about.md", "category.md", "language.md", "topic.md", "compare.md", "sponsor.md", "alternatives.md", "badge.md", "submit.md", "developers.md", "developers", "sponsor", "submit", "badge", "watchlist", "llms.txt", "llms-full.txt", "agents.md", "rss.xml", "sitemap.xml", "robots.txt", "leaderboard.json", "compare-data.json", "opensearch.xml"]);
+const TOP_LEVEL = new Set(["yearly", "yearly.md", "weekly", "weekly.md", "monthly", "monthly.md", "about", "compare", "hacker-news", "hacker-news.md", "new", "new.md", "index.md", "daily.md", "about.md", "category.md", "language.md", "topic.md", "compare.md", "sponsor.md", "alternatives.md", "badge.md", "submit.md", "developers.md", "developers", "sponsor", "submit", "badge", "watchlist", "llms.txt", "llms-full.txt", "agents.md", "rss.xml", "sitemap.xml", "robots.txt", "leaderboard.json", "compare-data.json", "opensearch.xml"]);
 
 /** Internal route folders under app/md (one per .md twin type). */
-const MD_TWINS = new Set(["repo", "alternatives", "category", "trending", "language", "topic", "daily", "hacker-news", "new", "home", "about", "compare", "sponsor", "badge", "developers", "submit", "monthly", "weekly"]);
+const MD_TWINS = new Set(["repo", "alternatives", "category", "trending", "language", "topic", "daily", "hacker-news", "new", "home", "about", "compare", "sponsor", "badge", "developers", "submit", "monthly", "weekly", "yearly"]);
 
 /** First segments that are real routes or sections, never a GitHub owner in the /{owner}/{name} shortcut. */
 const RESERVED = new Set([...Object.keys(HUBS), ...INDEXES, ...TOP_LEVEL, "repo", "md", "api", "badge", "trending"]);
@@ -220,6 +222,14 @@ function route(req: NextRequest) {
     if (!m || !WEEKS.has(key)) return notFound();
     if (m[2] === "w") return redirectTo(`/weekly/${key}${m[4] ?? ""}`); // lowercase w -> canonical uppercase
     if (!m[4]) return negotiate(`/md/weekly/${key}`);
+  }
+  // Year roundups: /yearly.md and /yearly/{YYYY}.md are next.config rewrites; negotiate the HTML URLs here.
+  if (raw.length === 1 && raw[0] === "yearly") return negotiate("/md/yearly");
+  if (raw[0] === "yearly" && raw.length >= 2) {
+    // Only years with an archived day exist; anything else under /yearly 404s (the page alone would soft-404 with a 200).
+    const m = raw.length === 2 ? /^(\d{4})(\.md)?$/.exec(raw[1]) : null;
+    if (!m || !YEARS.has(m[1])) return notFound();
+    if (!m[2]) return negotiate(`/md/yearly/${m[1]}`);
   }
   // The about/methodology page's twin is /about.md (next.config rewrite to /md/about).
   if (raw.length === 1 && raw[0] === "about") return negotiate("/md/about");
@@ -425,5 +435,5 @@ export const config = {
   // The two-segment entry (first segment not starting with . or _) and the github.com entry feed
   // the /{owner}/{name} repo shortcut. The uppercase entry catches any path whose first segment has an uppercase letter (/Category/mcp,
   // /About), so wrong-cased section folders and top-level pages 308 to lowercase instead of 404ing.
-  matcher: ["/", "/new", "/hacker-news", "/about", "/compare", "/sponsor", "/badge", "/developers", "/submit", "/md/:path*", "/repo/:path*", "/alternatives/:path*", "/category/:path*", "/trending/:path*", "/language/:path*", "/topic/:path*", "/daily/:path*", "/monthly", "/monthly/:path*", "/weekly", "/weekly/:path*", "/:first([^/]*[A-Z][^/]*)/:rest*", "/:owner([^/._][^/]*)/:name", "/github.com/:owner/:name"],
+  matcher: ["/", "/new", "/hacker-news", "/about", "/compare", "/sponsor", "/badge", "/developers", "/submit", "/md/:path*", "/repo/:path*", "/alternatives/:path*", "/category/:path*", "/trending/:path*", "/language/:path*", "/topic/:path*", "/daily/:path*", "/monthly", "/monthly/:path*", "/weekly", "/weekly/:path*", "/yearly", "/yearly/:path*", "/:first([^/]*[A-Z][^/]*)/:rest*", "/:owner([^/._][^/]*)/:name", "/github.com/:owner/:name"],
 };

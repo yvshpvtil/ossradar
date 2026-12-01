@@ -137,6 +137,7 @@ Data as of ${d.generatedAt} (UTC). Star gains come from diffing hourly and daily
 - [Daily archive](${SITE.url}/daily): one page per UTC day with that day's top gainers
 - [Weekly roundups](${SITE.url}/weekly): the top 25 repos by GitHub stars gained in each ISO week (Monday to Sunday, UTC), e.g. ${SITE.url}/weekly/{YYYY-Www} such as ${SITE.url}/weekly/2026-W48 (as Markdown: append .md; all weeks: ${SITE.url}/weekly.md)
 - [Monthly roundups](${SITE.url}/monthly): the top 25 repos by GitHub stars gained in each calendar month, e.g. ${SITE.url}/monthly/{YYYY-MM} (as Markdown: append .md, e.g. ${SITE.url}/monthly/{YYYY-MM}.md; all months: ${SITE.url}/monthly.md)
+- [Year roundups](${SITE.url}/yearly): the top 50 repos by GitHub stars gained in each calendar year, e.g. ${SITE.url}/yearly/2026 ("top GitHub repos of 2026"; tracking began Oct 13, 2026, so 2026 covers Oct 14 onward), with the repos that spent the most days in the daily top 25 and each month's top 3 (as Markdown: ${SITE.url}/yearly/2026.md; all years: ${SITE.url}/yearly.md)
 - [Hacker News mentions](${SITE.url}/hacker-news): tracked repos discussed on Hacker News
 - [Compare repos](${SITE.url}/compare): side-by-side stars, growth, forks, releases and Hacker News discussion for up to 3 tracked repos
 - [Submit a repo](${SITE.url}/submit): suggest an open-source AI or developer-tool repo to track (free, reviewed by hand; as Markdown with the prefilled GitHub issue URL and how to check if a repo is already tracked: ${SITE.url}/submit.md)
