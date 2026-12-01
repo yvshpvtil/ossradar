@@ -131,6 +131,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:13:39.518Z"
  },
+ "Henglie/Evihcra": {
+  "text": "Windows tool and CLI that builds standard ZIP, 7z, gzip or XZ archives larger than the original files, without padding, that still extract normally.",
+  "basis": "f62f6aaf1ba5",
+  "source": "manual translation",
+  "generatedAt": "2026-12-01T02:22:25.526Z"
+ },
  "HeyChengC/vibe-knowledge-film": {
   "text": "A Claude Code skill that turns a script or topic into a Douyin-style knowledge short video with storyboards and sound effects.",
   "basis": "ed2ba4f780f0",
