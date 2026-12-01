@@ -1,0 +1,16 @@
+{
+ "fullName": "rust504/pc-game-save-backup-manager",
+ "whoItsFor": null,
+ "useCases": [
+  "Extensive Game Database — Find backup configurations for more than 19,000 PC games, with support for adding custom game entries.",
+  "Automatic Game Save Backups — Collect important save files and supported Windows registry data into organized backup archives.",
+  "One-Click Save Restoration — Restore previously backed-up game progress when reinstalling Windows, changing computers, or recovering lost fi"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "PC Game Save Backup Manager is a free, open-source Windows desktop application for backing up, restoring, and protecting PC game save files.",
+ "extractor": "heuristic",
+ "readmeHash": "3d7356422a0a",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:39.969Z"
+}

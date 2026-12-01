@@ -1,0 +1,12 @@
+{
+ "fullName": "marblekilnwork/metamask-sniper-bot",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "MetaMask — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)",
+ "extractor": "heuristic",
+ "readmeHash": "dc896a5c22eb",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:39.857Z"
+}

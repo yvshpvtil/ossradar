@@ -1,0 +1,16 @@
+{
+ "fullName": "Ivory-73/cyberpunk-2077-modding-framework",
+ "whoItsFor": null,
+ "useCases": [
+  "Lua Mod Scripting — Create custom Cyberpunk 2077 mods using Lua and access powerful game scripting capabilities.",
+  "In-Game Developer Console — Inspect game behavior, execute supported commands, and troubleshoot mod configurations.",
+  "Custom Mod GUI — Configure installed mods through an integrated graphical interface with flexible controls and menus."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Cyberpunk 2077 Modding Framework is a free, open-source Windows modding toolkit designed for players, developers…",
+ "extractor": "heuristic",
+ "readmeHash": "399c0dd3667e",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:39.589Z"
+}

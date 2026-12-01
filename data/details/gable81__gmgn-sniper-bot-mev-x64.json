@@ -1,0 +1,12 @@
+{
+ "fullName": "gable81/gmgn-sniper-bot-mev-x64",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "GMGN Sniper Bot — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)",
+ "extractor": "heuristic",
+ "readmeHash": "7c0428e27ca9",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:40.165Z"
+}

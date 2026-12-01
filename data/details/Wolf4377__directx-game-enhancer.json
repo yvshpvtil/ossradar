@@ -1,0 +1,16 @@
+{
+ "fullName": "Wolf4377/directx-game-enhancer",
+ "whoItsFor": null,
+ "useCases": [
+  "DirectX Shader Replacement — Customize game rendering by replacing shaders and introducing alternative visual effects for supported DirectX ",
+  "HDR Graphics Enhancements — Improve HDR presentation and experiment with advanced color processing for a more consistent and immersive visua",
+  "Custom Game Overlays — Integrate additional visual interfaces and rendering overlays without manually modifying game executable files."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "DirectX Game Enhancer is a free, open-source Windows game modding toolkit designed to improve graphics, customize rendering, and extend…",
+ "extractor": "heuristic",
+ "readmeHash": "8b0ea17f2e0b",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:39.863Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "readmet3xt-lab/foxhound",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A fork of an open-source compatibility layer (see Credits) that runs an Xbox Series title natively on Windows from files you supply.",
+ "extractor": "heuristic",
+ "readmeHash": "d6bbd7504021",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:40.069Z"
+}

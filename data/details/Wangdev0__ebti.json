@@ -1,0 +1,12 @@
+{
+ "fullName": "Wangdev0/ebti",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "Each line still has a proof. Change the record, and the proof no longer matches.",
+ "extractor": "heuristic",
+ "readmeHash": "6ab531081f86",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:39.584Z"
+}

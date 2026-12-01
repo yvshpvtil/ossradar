@@ -1,0 +1,16 @@
+{
+ "fullName": "ghost075364/luau-windows-runtime",
+ "whoItsFor": null,
+ "useCases": [
+  "Standalone Luau Runtime — Execute Luau scripts directly on Windows without requiring the Roblox application or a separate scripting host.",
+  "High-Performance Rust Engine — Benefit from a native Rust implementation designed for speed, reliability, and efficient resource usage.",
+  "Asynchronous Programming APIs — Build responsive scripts using asynchronous operations and familiar task scheduling capabilities."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A lightweight, standalone Luau scripting runtime for Windows developers.",
+ "extractor": "heuristic",
+ "readmeHash": "b2d266dc4b18",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:39.603Z"
+}

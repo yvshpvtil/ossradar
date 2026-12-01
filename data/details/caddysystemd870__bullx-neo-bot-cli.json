@@ -1,0 +1,12 @@
+{
+ "fullName": "caddysystemd870/bullx-neo-bot-cli",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "BullX Neo Bot — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)",
+ "extractor": "heuristic",
+ "readmeHash": "1aba4a09a5c3",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:40.619Z"
+}

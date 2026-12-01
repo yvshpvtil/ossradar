@@ -1,0 +1,12 @@
+{
+ "fullName": "checkpoint65/buzz-whisper-local-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Buzz Whisper — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio",
+ "extractor": "heuristic",
+ "readmeHash": "8c4b8d337298",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:40.784Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "CarlaNakamura49/taesd3-encoder-portable",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "TAESD3 Encoder — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio",
+ "extractor": "heuristic",
+ "readmeHash": "d1a918dd1e11",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:41.071Z"
+}

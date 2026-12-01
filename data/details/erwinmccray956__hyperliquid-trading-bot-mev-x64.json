@@ -1,0 +1,12 @@
+{
+ "fullName": "erwinmccray956/hyperliquid-trading-bot-mev-x64",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Hyperliquid Trading Bot — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)",
+ "extractor": "heuristic",
+ "readmeHash": "07a50536f922",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:40.376Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "Jeffereyn163/gpt2-webui",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "gpt2 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio",
+ "extractor": "heuristic",
+ "readmeHash": "3b0746d08580",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:40.814Z"
+}

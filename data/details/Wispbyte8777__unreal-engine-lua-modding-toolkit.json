@@ -1,0 +1,16 @@
+{
+ "fullName": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+ "whoItsFor": null,
+ "useCases": [
+  "Unreal Engine 4/5 Mod Loader — Extend supported UE4 and UE5 games with custom functionality through a flexible runtime mod-loading framework",
+  "Lua Scripting API — Develop game modifications using Lua scripts and interact with Unreal Engine objects, classes, properties and functions.",
+  "Blueprint Mod Loading — Load custom Blueprint-based modifications dynamically without manually replacing or rebuilding original game assets."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A powerful, free and open-source Unreal Engine 4 and Unreal Engine 5 modding toolkit for Windows.",
+ "extractor": "heuristic",
+ "readmeHash": "1a43f7c348f4",
+ "version": 1,
+ "generatedAt": "2026-12-01T02:26:39.587Z"
+}
