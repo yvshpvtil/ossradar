@@ -1,0 +1,12 @@
+{
+ "fullName": "WNLUO/dsh-mobile-plugin",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "这是DeepSeek Harness 的插件。 装上之后，可以通过网络链接你的 DeepSeek Harness —— 看会话、接着聊、管理文件和工作区，进度实时同步。提高你的生产力，让你摆脱生产环境的束缚。",
+ "extractor": "heuristic",
+ "readmeHash": "f9f9100f01e0",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.650Z"
+}

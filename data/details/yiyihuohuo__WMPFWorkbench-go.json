@@ -1,0 +1,12 @@
+{
+ "fullName": "yiyihuohuo/WMPFWorkbench-go",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "脱离微信独立运行、支持 MCP 的小程序工作台",
+ "extractor": "heuristic",
+ "readmeHash": "99d68f4db28d",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:01.772Z"
+}

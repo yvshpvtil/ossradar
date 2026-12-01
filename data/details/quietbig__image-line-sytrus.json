@@ -1,0 +1,12 @@
+{
+ "fullName": "quietbig/image-line-sytrus",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Sytrus runs as a VST2/VST3 instrument inside a host DAW or as a standalone patch editor, and exposes its full synthesis graph in a single…",
+ "extractor": "heuristic",
+ "readmeHash": "d5a379ae7688",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.832Z"
+}

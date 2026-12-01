@@ -1,0 +1,12 @@
+{
+ "fullName": "sherwinvishesh/clara",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx clara-ipm demo",
+ "source": "readme",
+ "readmeSummary": "Jira tracks work. Clara ships it.",
+ "extractor": "heuristic",
+ "readmeHash": "5fa89abefffd",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:01.393Z"
+}

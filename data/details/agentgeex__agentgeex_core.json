@@ -1,0 +1,12 @@
+{
+ "fullName": "agentgeex/agentgeex_core",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Turn the agent runtimes you already run into a team instead of a crowd.",
+ "extractor": "heuristic",
+ "readmeHash": "5bba23546f25",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.480Z"
+}

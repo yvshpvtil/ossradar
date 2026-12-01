@@ -1,0 +1,12 @@
+{
+ "fullName": "atuinsh/atuin",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Atuin gives you, and your agents, a history of everything that happened in your terminal.",
+ "extractor": "heuristic",
+ "readmeHash": "68aab3d7c7b9",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.486Z"
+}

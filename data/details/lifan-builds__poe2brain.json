@@ -1,0 +1,12 @@
+{
+ "fullName": "lifan-builds/poe2brain",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "General-purpose LLMs constantly hallucinate Path of Exile 1 mechanics onto Path of Exile 2 — quoting 75% Block caps, Scouring Orbs, Crafting…",
+ "extractor": "heuristic",
+ "readmeHash": "cdc049c18de0",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:03.175Z"
+}

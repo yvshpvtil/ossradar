@@ -1,0 +1,12 @@
+{
+ "fullName": "failsafe-security/artex",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "FailSafe ARTEX decomposes objectives, explores targets with concurrent specialist workers, executes real tools and browser automation…",
+ "extractor": "heuristic",
+ "readmeHash": "3bdab586ce05",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.444Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "itsthecsguy/ratchet",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/itsthecsguy/ratchet/main/scripts/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules that lint in milliseconds and enforce…",
+ "extractor": "heuristic",
+ "readmeHash": "2d821dd45123",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:01.754Z"
+}

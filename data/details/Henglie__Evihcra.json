@@ -1,0 +1,12 @@
+{
+ "fullName": "Henglie/Evihcra",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "可以拿来研究编码开销、构造归档测试样本、做哈夫曼编码实验，也可以只是拖几个文件进去，看看它到底能膨胀成什么样。",
+ "extractor": "heuristic",
+ "readmeHash": "b11336bb3f5e",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.168Z"
+}

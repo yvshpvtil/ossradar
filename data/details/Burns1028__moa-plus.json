@@ -1,0 +1,12 @@
+{
+ "fullName": "Burns1028/moa-plus",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Multi-agent collaboration for DeepSeek Harness — scaling a single base model's effective intelligence through structured parallelism…",
+ "extractor": "heuristic",
+ "readmeHash": "f72c7cf65400",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:03.074Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "h3ma209/Blitz",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/h3ma209/Blitz/master/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Debug REST, GraphQL, gRPC, WebSockets, SSE, MQTT, Socket.IO & MCP in one fast window —zero accounts, Git-native sync, macOS Keychain…",
+ "extractor": "heuristic",
+ "readmeHash": "b1c133891def",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.761Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "everyinfra/seo-skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/everyinfra/seo-skills/main/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Free to download. Use your own AI tool and model.",
+ "extractor": "heuristic",
+ "readmeHash": "a251e16cd05a",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.167Z"
+}

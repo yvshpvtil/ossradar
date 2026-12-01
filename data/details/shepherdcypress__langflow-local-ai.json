@@ -1,0 +1,12 @@
+{
+ "fullName": "shepherdcypress/langflow-local-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Langflow — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio",
+ "extractor": "heuristic",
+ "readmeHash": "937059688ce5",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:01.846Z"
+}

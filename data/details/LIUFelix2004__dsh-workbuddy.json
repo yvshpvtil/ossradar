@@ -1,0 +1,12 @@
+{
+ "fullName": "LIUFelix2004/dsh-workbuddy",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "不启动 WorkBuddy 桌面端，不跑它的 CLI，也不背它的系统提示和 47 个工具定义 —— 只把模型本身借出来。首字延迟、token 开销、常驻内存都回到\"只调模型\"的量级。",
+ "extractor": "heuristic",
+ "readmeHash": "832a21adbd49",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:03.145Z"
+}

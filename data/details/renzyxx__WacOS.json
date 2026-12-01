@@ -1,0 +1,16 @@
+{
+ "fullName": "renzyxx/WacOS",
+ "whoItsFor": null,
+ "useCases": [
+  "Menu bar with the active app's real menus, the Apple menu, status icons and the system tray. Hidden tray icons open from a list that shows e",
+  "Dock with magnification, running indicators, stacks (Downloads), minimized windows and the Trash. Put it on the bottom, left or right, hide ",
+  "Change Icon…: right-click an app in the Dock or Launchpad to use your own PNG/ICO (and restore the original)."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "macOS on top of Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++.",
+ "extractor": "heuristic",
+ "readmeHash": "5f0e07c4ac50",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:01.406Z"
+}

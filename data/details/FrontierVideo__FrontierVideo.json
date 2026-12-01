@@ -1,0 +1,12 @@
+{
+ "fullName": "FrontierVideo/FrontierVideo",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install harbor==0.24.0",
+ "source": "readme",
+ "readmeSummary": "Can a coding agent turn a production brief or a reference film into a video you can still edit?",
+ "extractor": "heuristic",
+ "readmeHash": "c67c5e5c6bdb",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:01.429Z"
+}

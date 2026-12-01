@@ -1,0 +1,12 @@
+{
+ "fullName": "lumtekvn/lumreels",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install      # copies three/gsap and 25 font families",
+ "source": "readme",
+ "readmeSummary": "For maintainers: the installer only sees a new version once a v tag exists on GitHub.",
+ "extractor": "heuristic",
+ "readmeHash": "d599674c13c3",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.093Z"
+}

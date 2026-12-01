@@ -1,0 +1,12 @@
+{
+ "fullName": "ItzCrazyKns/Vane",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest",
+ "source": "readme",
+ "readmeSummary": "Vane is a privacy-focused AI answering engine that runs entirely on your own hardware.",
+ "extractor": "heuristic",
+ "readmeHash": "17b3d3b3223e",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.767Z"
+}

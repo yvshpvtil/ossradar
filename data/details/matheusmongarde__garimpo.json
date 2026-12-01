@@ -1,0 +1,12 @@
+{
+ "fullName": "matheusmongarde/garimpo",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "Conversas - Cara de WhatsApp. Balões, ✓✓, separador de dia, bolinha verde de não lida, etiqueta de Resposta automática e de mensagem escrita…",
+ "extractor": "heuristic",
+ "readmeHash": "083d2d566eeb",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:02.149Z"
+}

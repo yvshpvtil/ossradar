@@ -1,0 +1,12 @@
+{
+ "fullName": "garrytan/gstack",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "gstack: ship agent-written code you can trust. Review that catches blocking bugs, a guard that catches destructive commands…",
+ "extractor": "heuristic",
+ "readmeHash": "f2f2ebb0d191",
+ "version": 1,
+ "generatedAt": "2026-12-01T21:25:01.386Z"
+}
