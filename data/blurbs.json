@@ -133,9 +133,9 @@
  },
  "Henglie/Evihcra": {
   "text": "Windows tool and CLI that builds standard ZIP, 7z, gzip or XZ archives larger than the original files, without padding, that still extract normally.",
-  "basis": "f62f6aaf1ba5",
+  "basis": "4ab08ba07a30",
   "source": "manual translation",
-  "generatedAt": "2026-12-01T02:22:25.526Z"
+  "generatedAt": "2026-12-02T02:23:50.942Z"
  },
  "HeyChengC/vibe-knowledge-film": {
   "text": "A Claude Code skill that turns a script or topic into a Douyin-style knowledge short video with storyboards and sound effects.",
@@ -994,6 +994,12 @@
   "basis": "6fad0b3c6254",
   "source": "manual translation",
   "generatedAt": "2026-11-24T02:26:51.000Z"
+ },
+ "yiyihuohuo/WMPFWorkbench-go": {
+  "text": "A WeChat Mini Program workbench that runs standalone, without the WeChat app, and supports MCP.",
+  "basis": "4bbef339b6ae",
+  "source": "manual translation",
+  "generatedAt": "2026-12-02T02:23:50.942Z"
  },
  "ysunyang4/Nexus": {
   "text": "A local control plane and browser extension that lets web AI assistants like ChatGPT and DeepSeek work with your local files over MCP.",
