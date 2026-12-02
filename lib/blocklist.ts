@@ -4,6 +4,9 @@
  * here is dropped at collection time AND at render time.
  */
 export const BLOCKED_REPOS = new Set<string>([
+  // Dec 2 2026: commercial Image-Line synth "for Windows 10/11", 0 forks, 20 unrelated image-* topics, README is a
+  // "reference page" whose button points to a github.io page (same pattern as the postman-agent block below).
+  "quietbig/image-line-sytrus",
   "eternity4719/howtolivebetter", // Chinese life-advice guide
   // Nov 26 2026: no source code, no releases, a 2-day-old single-repo account, 20 stuffed agent-* topics and a
   // "Status: Working / Windows 10|11" badge row pointing at a github.io download page for Postman's proprietary agent.
@@ -51,11 +54,30 @@ const PIRACY_RE = /(^|[^a-z0-9])(keygens?|warez|kmspico|cracked|crack (download|
  * (melodyne-download, exitlag-2026-bypass, dxo-photolab-coupon). "Cheat sheet" stays. Nov 26 2026: name-stuffed
  * "Koboldcpp ... Suite Ja [2026] — Standalone Windows 10/11 (x64) Release & Config" repos (win64.zip "Free Download").
  */
-const LURE_RE = /(^|[^a-z0-9])(pre[- ]?activated|fully activated|(all|every) features? (activated|enabled|active|unlocked)|full working installer|full installer|(complete |full )?standalone (desktop )?(setup|installer|edition|build|config)|trainer (tool|setup)|standalone (\w+ )?trainer|standalone windows( \d+(\/\d+)?)?( \(x64\))? (release|setup|installer|build|edition)|free download for (windows|pc|mac)|cheats?(?! ?sheets?)|robux generator|executor for pc|ready to play)([^a-z0-9]|$)/i;
+const LURE_RE = /(^|[^a-z0-9])(pre[- ]?activated|fully activated|(all|every) features? (activated|enabled|active|unlocked)|full working installer|full installer|(complete |full )?standalone (desktop )?(setup|installer|edition|build|config)|trainer (tool|setup)|standalone (\w+ )?trainer|standalone windows( \d+(\/\d+)?)?( \(x64\))? (release|setup|installer|build|edition)|standalone windows \d+(\/\d+)? \(x64\)|copy trade mev|free download for (windows|pc|mac)|cheats?(?! ?sheets?)|robux generator|executor for pc|ready to play)([^a-z0-9]|$)/i;
 const LURE_TOPIC_RE = /(^|-)(download|crack|cracked|keygen|activator|bypass|coupon|discount-code|patched|free-20\d\d)(-|$)|-install-windows|install-setup/i;
+
+/**
+ * Keyword-stuffed lure descriptions (Nov 30 - Dec 1 2026 wave: ~60 throwaway repos such as
+ * "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga" or "GMGN Sniper Bot, GMGN
+ * Sniper Bot Trading Bot, ..." whose READMEs link a "Setup & Download Portal" instead of code, with
+ * 8-17 bot forks so starFarmNames misses them). Real descriptions never repeat the same comma-separated
+ * phrase or list a name followed by "<name> Windows".
+ */
+function isStuffed(description: string): boolean {
+  // Repeated multi-word phrase ("Pony Fp8, Pony Fp8 Windows, Pony Fp8"); single words like "OpenAI" can legitimately repeat.
+  const parts = description.split(",").map((p) => p.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()).filter((p) => p.includes(" "));
+  if (parts.length >= 2 && new Set(parts).size < parts.length) return true;
+  return /^\s*([^,]{3,60}?),\s*\1 (windows|trading bot)\b/i.test(description);
+}
+
+/** The same wave's topic stuffing: {name}-2026, {name}-setup, {name}-portable, {name}-windows, {name}-installer... */
+const LURE_SUFFIX_TOPIC_RE = /-(20\d\d|setup|portable|windows|installe|installer|install|pro)$/i;
 
 export function isPiracy(input: { owner: string; name: string; description: string; topics: string[] }): boolean {
   if (PIRACY_OWNER_RE.test(input.owner)) return true;
+  if (isStuffed(input.description ?? "")) return true;
+  if (input.topics.filter((t) => LURE_SUFFIX_TOPIC_RE.test(t)).length >= 3) return true;
   if (input.topics.some((t) => LURE_TOPIC_RE.test(t))) return true;
   if (LURE_RE.test(` ${input.name.replace(/[-_]/g, " ")} ${input.description} `)) return true;
   return PIRACY_RE.test(` ${input.name.replace(/[-_]/g, " ")} ${input.description} ${input.topics.join(" ").replace(/-/g, " ")} `);
