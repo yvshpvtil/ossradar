@@ -1,0 +1,12 @@
+{
+ "fullName": "maam00/fujikit",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install maam00/tap/fuji",
+ "source": "readme",
+ "readmeSummary": "Safe, open-source Swift SDK, macOS CLI (fuji), native MCP server (fuji mcp), and wire protocol reference for Fujifilm X-series cameras.",
+ "extractor": "heuristic",
+ "readmeHash": "434cdf7f52d1",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.251Z"
+}

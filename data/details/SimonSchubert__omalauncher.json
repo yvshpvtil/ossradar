@@ -1,0 +1,12 @@
+{
+ "fullName": "SimonSchubert/omalauncher",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An Android home screen with the look of Omarchy, and an optional Arch Linux ARM system next to your phone apps.",
+ "extractor": "heuristic",
+ "readmeHash": "2c115bb5b3fd",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.785Z"
+}

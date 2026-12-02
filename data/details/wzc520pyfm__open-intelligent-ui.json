@@ -1,0 +1,16 @@
+{
+ "fullName": "wzc520pyfm/open-intelligent-ui",
+ "whoItsFor": null,
+ "useCases": [
+  "Author, don't pick from a catalog. The model shapes the interface with layout, CSS and SVG on top of UI SDK behaviors — freer than A2UI / Op",
+  "Production live loop. `buildSystemPrompt` → stream into the renderer → `checkMarkup` + `repairMessage` drive automatic repair so you ship a ",
+  "One markup, five frameworks. React, Vue, Svelte, Solid and Web Components. Conformance tests draw every sample in this repository across all"
+ ],
+ "installCommand": "npm install @open-intelligent-ui/react @open-intelligent-ui/core @ui-sdk/react @ui-sdk/core",
+ "source": "readme",
+ "readmeSummary": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+ "extractor": "heuristic",
+ "readmeHash": "1a0e1b140c7f",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.524Z"
+}

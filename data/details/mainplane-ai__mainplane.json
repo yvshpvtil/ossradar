@@ -1,0 +1,14 @@
+{
+ "fullName": "mainplane-ai/mainplane",
+ "whoItsFor": null,
+ "useCases": [
+  "Use Mainplane in a browser on any device. Run `mainplane web` for a new link and its QR code."
+ ],
+ "installCommand": "curl -fsSL https://mainplane.ai/install | sh -s -- server",
+ "source": "readme",
+ "readmeSummary": "Mainplane is its own agent harness. It runs the model loop and gives the model its tools: a shell and file tools on the computers you…",
+ "extractor": "heuristic",
+ "readmeHash": "7a8ddc52780b",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:38.160Z"
+}

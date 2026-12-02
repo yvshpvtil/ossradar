@@ -1,0 +1,12 @@
+{
+ "fullName": "infinitary-labs/infinitary-apps",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install --cask infinitary-labs/tap/infinitary",
+ "source": "readme",
+ "readmeSummary": "https://github.com/user-attachments/assets/f15c3a82-bd19-441c-b503-4f00987e46d9",
+ "extractor": "heuristic",
+ "readmeHash": "116b5db2d9af",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.502Z"
+}

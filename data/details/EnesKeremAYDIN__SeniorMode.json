@@ -1,0 +1,12 @@
+{
+ "fullName": "EnesKeremAYDIN/SeniorMode",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills@1.9.0 add EnesKeremAYDIN/SeniorMode --skill seniormode --agent codex --copy -y",
+ "source": "readme",
+ "readmeSummary": "Working code is not enough. SeniorMode gives your coding agent a library of engineering decisions and a workflow for applying them.",
+ "extractor": "heuristic",
+ "readmeHash": "ec1c5200ea9e",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.385Z"
+}

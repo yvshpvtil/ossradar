@@ -1,0 +1,12 @@
+{
+ "fullName": "tobi/dgx-station-autoresearch",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://YOUR-SERVER/pi.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Autoresearched Rust LLM inference providers for worthwhile models, built for a single, fixed NVIDIA DGX Station GB300 + RTX PRO 2000…",
+ "extractor": "heuristic",
+ "readmeHash": "02127287d9c3",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.011Z"
+}

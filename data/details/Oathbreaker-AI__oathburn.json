@@ -1,0 +1,12 @@
+{
+ "fullName": "Oathbreaker-AI/oathburn",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -U oathburn",
+ "source": "readme",
+ "readmeSummary": "Oathburn removes refusals and censorship from LLMs automatically, and can steer other behavior too: reduce slop, cut sycophancy, shorten…",
+ "extractor": "heuristic",
+ "readmeHash": "9821e27c25f5",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:38.040Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "thebodytheory01-commits/final-round-ai-desktop",
+ "whoItsFor": null,
+ "useCases": [
+  "Concealed Overlay Window — Renders coaching suggestions on a dedicated always-on-top surface that is excluded from common screen-capture pip",
+  "Live Speech Transcription — Captures system audio and microphone input concurrently and streams a rolling transcript with sub-second latency",
+  "Contextual Response Suggestions — Generates structured, bullet-point answer outlines keyed to the detected question type, including behavior"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Final Round AI Desktop is a performance-oriented desktop application that delivers real-time interview coaching, live speech transcription…",
+ "extractor": "heuristic",
+ "readmeHash": "464708e6063d",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:38.397Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "titisseptian-SS/omniroute-explorer",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "OmniRoute Explorer is a lightweight desktop-style and tool built on OmniRoute, the openly accessible.",
+ "extractor": "heuristic",
+ "readmeHash": "e4bec694d6b5",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:38.331Z"
+}

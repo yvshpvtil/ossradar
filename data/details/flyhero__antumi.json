@@ -1,0 +1,12 @@
+{
+ "fullName": "flyhero/antumi",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Antumi 是一个桌面工作台：任务和 Bug 进来它先接手，同事在群里问代码它来答，额度用完换号接着跑。用的还是你已经装好的 Claude Code、Codex，不用重新登录。",
+ "extractor": "heuristic",
+ "readmeHash": "4ae59d62ec0c",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.039Z"
+}

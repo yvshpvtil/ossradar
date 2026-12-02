@@ -1,0 +1,12 @@
+{
+ "fullName": "1lamech/ai-image-generator-prompts",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "This dataset provides a curated collection of prompts for AI image generators, assembled to support methodical exploration of generation…",
+ "extractor": "heuristic",
+ "readmeHash": "399856778058",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:38.262Z"
+}

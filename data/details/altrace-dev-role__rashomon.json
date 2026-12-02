@@ -1,0 +1,12 @@
+{
+ "fullName": "altrace-dev-role/rashomon",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "AutoSteer for Claude Code: brief the agent before it writes, check the result after.",
+ "extractor": "heuristic",
+ "readmeHash": "301cd7a5b921",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.893Z"
+}

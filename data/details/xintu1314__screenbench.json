@@ -1,0 +1,12 @@
+{
+ "fullName": "xintu1314/screenbench",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm i -g screenbench",
+ "source": "readme",
+ "readmeSummary": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for AI Coding Agents",
+ "extractor": "heuristic",
+ "readmeHash": "76643d4cfd2f",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.238Z"
+}

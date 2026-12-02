@@ -1,0 +1,12 @@
+{
+ "fullName": "Duneholy/ctrl_wheel",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Hold V a little longer and translucent glass circles appear around the cursor: a table, plain text, a list, or one of the last copies.",
+ "extractor": "heuristic",
+ "readmeHash": "4d789479439a",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.506Z"
+}

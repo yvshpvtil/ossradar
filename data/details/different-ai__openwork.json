@@ -1,0 +1,12 @@
+{
+ "fullName": "different-ai/openwork",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "OpenWork is the free, open-source alternative to Claude Cowork and Codex: a desktop app for macOS, Windows, and Linux where AI agents do…",
+ "extractor": "heuristic",
+ "readmeHash": "a0a6fffa7a5c",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.260Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "shifulegend/claude-ready",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "One manual Claude Code skill (/claude-ready) that audits a repository and sets up a lean CLAUDE.md, path-scoped .claude/rules…",
+ "extractor": "heuristic",
+ "readmeHash": "f868535e796d",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:38.157Z"
+}

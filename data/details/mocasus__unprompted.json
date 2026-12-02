@@ -1,0 +1,12 @@
+{
+ "fullName": "mocasus/unprompted",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx github:mocasus/unprompted init-design --archetype atelier --with-tokens",
+ "source": "readme",
+ "readmeSummary": "Live Studio · What is /unprompted? · Before & After · X-Ray Anatomy · 6 Archetypes · CLI & MCP Gates · Install · Guide · Bahasa Indonesia",
+ "extractor": "heuristic",
+ "readmeHash": "e5b4b5efeec3",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:36.964Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "andrewngcanton-gif/MCP-SuperAssistant-G",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx -y @srbhptl39/mcp-superassistant-proxy@0.1.9 --config ./mcp-config.json --outputTransport sse --port 3006",
+ "source": "readme",
+ "readmeSummary": "MCP SuperAssistant G 是一款社区增强版 Chrome 扩展（基于 原版 MCP SuperAssistant v0.7.3），让 Gemini 网页版与 Google AI Studio 也能像 AI Coding Agent…",
+ "extractor": "heuristic",
+ "readmeHash": "5394dc6b725e",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.620Z"
+}

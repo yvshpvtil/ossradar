@@ -1,0 +1,12 @@
+{
+ "fullName": "corvo-technology/corvo-nfse",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "O Corvo é uma API REST e um servidor MCP para emitir notas fiscais eletrônicas brasileiras, com foco em empresas MEI e Simples Nacional.",
+ "extractor": "heuristic",
+ "readmeHash": "d9265b7db9f8",
+ "version": 1,
+ "generatedAt": "2026-12-02T17:34:37.888Z"
+}
