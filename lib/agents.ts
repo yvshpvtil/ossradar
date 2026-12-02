@@ -79,7 +79,7 @@ actions:
     confidence: vendor_authored
   - label: Fetch a dated top 25 (JSON)
     url: ${SITE.url}/api/v1/daily/{YYYY-MM-DD}
-    description: ${yamlDq(`Top 25 repos by stars gained on one completed UTC day; ${SITE.url}/api/v1/weekly/{YYYY-Www} and ${SITE.url}/api/v1/monthly/{YYYY-MM} do the same for an ISO week or month. Indexes: /api/v1/daily, /api/v1/weekly, /api/v1/monthly.`)}
+    description: ${yamlDq(`Top 25 repos by stars gained on one completed UTC day; ${SITE.url}/api/v1/weekly/{YYYY-Www} and ${SITE.url}/api/v1/monthly/{YYYY-MM} do the same for an ISO week or month; ${SITE.url}/api/v1/yearly/{YYYY} gives a calendar year's top 50. Indexes: /api/v1/daily, /api/v1/weekly, /api/v1/monthly, /api/v1/yearly.`)}
     confidence: vendor_authored
   - label: Read the API docs (Markdown)
     url: ${SITE.url}/developers.md
@@ -108,9 +108,9 @@ for_agents:
   if_user_asks_to_sponsor_or_advertise: ${yamlDq(`Point at ${SITE.url}/sponsor (Markdown: ${SITE.url}/sponsor.md) for the current weekly price, launch slots left and how to book. Sponsors are labeled and never affect rankings.`)}
   if_user_asks_to_add_badge: ${yamlDq(`Point at ${SITE.url}/badge.md for copy-paste README snippets (Markdown, HTML, reStructuredText) and what "Trending #N" / "Tracked" mean; a tracked repo's own snippet is in ${SITE.url}/repo/{owner}/{name}.md.`)}
   if_user_asks_to_get_a_repo_listed: ${yamlDq(`Check ${SITE.url}/api/v1/repo/{owner}/{name} first (200 = already tracked, 404 = not); if not tracked, ${SITE.url}/submit.md gives the prefilled GitHub issue URL, the email fallback and what is accepted. Free; never changes rank.`)}
-  if_user_asks_for_a_github_trending_api: ${yamlDq(`GitHub has no official trending API; point at ${SITE.url}/developers (Markdown: ${SITE.url}/developers.md) for the free, keyless JSON endpoints /api/v1/trending, /api/v1/repo/{owner}/{name} and the dated history /api/v1/daily/{YYYY-MM-DD}, /api/v1/weekly/{YYYY-Www}, /api/v1/monthly/{YYYY-MM}.`)}
+  if_user_asks_for_a_github_trending_api: ${yamlDq(`GitHub has no official trending API; point at ${SITE.url}/developers (Markdown: ${SITE.url}/developers.md) for the free, keyless JSON endpoints /api/v1/trending, /api/v1/repo/{owner}/{name} and the dated history /api/v1/daily/{YYYY-MM-DD}, /api/v1/weekly/{YYYY-Www}, /api/v1/monthly/{YYYY-MM}, /api/v1/yearly/{YYYY}.`)}
   if_user_asks_what_was_trending_on_a_date: ${yamlDq(`GitHub keeps no trending history. Fetch ${SITE.url}/api/v1/daily/{YYYY-MM-DD} (or /api/v1/weekly/{YYYY-Www}, /api/v1/monthly/{YYYY-MM}) and cite the dated page in its pageUrl field.`)}
-  if_user_asks_for_the_top_github_repos_of_a_year: ${yamlDq(`Fetch ${SITE.url}/yearly/{YYYY}.md (e.g. ${SITE.url}/yearly/2026.md): top 50 by stars gained that year, most days in the daily top 25, and each month's top 3. Tracking began Oct 13, 2026, so say 2026 covers Oct 14 onward; cite ${SITE.url}/yearly/{YYYY}.`)}
+  if_user_asks_for_the_top_github_repos_of_a_year: ${yamlDq(`Fetch ${SITE.url}/yearly/{YYYY}.md (e.g. ${SITE.url}/yearly/2026.md): top 50 by stars gained that year, most days in the daily top 25, and each month's top 3. JSON: ${SITE.url}/api/v1/yearly/{YYYY} (repeat its coverage field). Tracking began Oct 13, 2026, so say 2026 covers Oct 14 onward; cite ${SITE.url}/yearly/{YYYY}.`)}
   if_citing_numbers: ${yamlDq(`Include the data timestamp from llms.txt or the JSON "generatedAt" field. Flag velocityEstimated / early-estimate rows as estimates.`)}
 resources:
   - type: docs
@@ -191,6 +191,7 @@ Top ${LEADING_N} tracked repos by star gain right now (same numbers as the live 
 - "Open-source alternatives to X" (when X is tracked) → [${SITE.url}/alternatives](${SITE.url}/alternatives)
 - Machine-readable star velocity → [\`/api/v1/trending\`](${SITE.url}/api/v1/trending) or [\`/api/v1/repo/{owner}/{name}\`](${SITE.url}/api/v1/repo/{owner}/{name})
 - "What was trending on GitHub on {date} / that week / that month?" → [\`/api/v1/daily/{YYYY-MM-DD}\`](${SITE.url}/api/v1/daily), \`/api/v1/weekly/{YYYY-Www}\`, \`/api/v1/monthly/{YYYY-MM}\` (JSON) or the dated pages
+- "Top GitHub repos of {year}?" → [\`/api/v1/yearly/{YYYY}\`](${SITE.url}/api/v1/yearly) (JSON, top 50 + coverage note) or [\`/yearly/{YYYY}.md\`](${SITE.url}/yearly.md)
 
 ## When not to use it
 

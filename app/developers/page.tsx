@@ -89,6 +89,13 @@ export default function DevelopersPage() {
             <a className="font-mono underline" href={`${API_PATH}/monthly`}>/api/v1/monthly</a>.
           </li>
           <li>
+            <span className="font-mono">GET /api/v1/yearly/{"{YYYY}"}</span>: the top 50 repos by stars gained over the archived part of one calendar year (
+            <a className="font-mono underline" href={`/api/v1/yearly/${HISTORY_EXAMPLE.year}`}>/api/v1/yearly/{HISTORY_EXAMPLE.year}</a>), the repos with the
+            most days in the daily top 25 and each month&apos;s top 3: the same data as the <Link className="underline" href="/yearly">yearly</Link> pages.
+            Its <span className="font-mono">coverage</span> field flags a partial year ({SITE.name} began tracking on Oct 13, 2026, so 2026 covers Oct 14
+            onward). Index: <a className="font-mono underline" href={`${API_PATH}/yearly`}>/api/v1/yearly</a>.
+          </li>
+          <li>
             <a className="underline" href="/api/v1/openapi.json">OpenAPI 3.1 spec</a> for every endpoint, ready to load as an agent tool or a custom GPT
             action, and an <a className="underline" href="/.well-known/api-catalog">RFC 9727 API catalog</a>.
           </li>
@@ -117,7 +124,7 @@ export default function DevelopersPage() {
       </section>
 
       <section aria-labelledby="history-fields" className="mt-10 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-        <h2 id="history-fields" className={h2}>/api/v1/daily, /weekly and /monthly fields</h2>
+        <h2 id="history-fields" className={h2}>/api/v1/daily, /weekly, /monthly and /yearly fields</h2>
         <p>Description, language and category are filled while a repo is still tracked (null afterwards), plus:</p>
         <Fields fields={HISTORY_FIELDS} />
       </section>

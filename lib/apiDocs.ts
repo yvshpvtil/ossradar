@@ -4,6 +4,7 @@ import { SITE } from "@/lib/site";
 import { getArchiveDays } from "@/lib/daily";
 import { getMonthWindows } from "@/lib/monthly";
 import { getWeekWindows } from "@/lib/weekly";
+import { getYearWindows } from "@/lib/yearly";
 
 /**
  * Shared content for the developer docs page (/developers) and its Markdown twin (/developers.md):
@@ -18,14 +19,15 @@ export const HISTORY_EXAMPLE = {
   get day() { return getArchiveDays()[0] ?? "2026-11-29"; },
   get week() { return getWeekWindows().find((w) => w.complete)?.week ?? getWeekWindows()[0]?.week ?? "2026-W48"; },
   get month() { return getMonthWindows().find((m) => m.complete)?.month ?? getMonthWindows()[0]?.month ?? "2026-10"; },
+  get year() { return getYearWindows()[0]?.year ?? "2026"; },
 };
 
 export const HISTORY_FIELDS: Field[] = [
-  { name: "date / week / month", type: "string", about: "The period (UTC). Weekly and monthly add label, from, to/dataThrough and complete (false while the period is in progress)." },
+  { name: "date / week / month / year", type: "string", about: "The period (UTC). Weekly, monthly and yearly add from, to/dataThrough and complete (false while the period is in progress); yearly adds coverage (repeat it when citing a partial year), mostDaysInDailyTop25 and months[].top3." },
   { name: "repos[].rank / fullName / url", type: "integer, string, string", about: "1 = most stars gained in the period; GitHub owner/name and URL." },
   { name: "repos[].starsGained / stars", type: "integer", about: "Stars gained in the period and the total at its end." },
   { name: "repos[].ossradarUrl", type: "string | null", about: "The repo's page while it is still tracked (null once it has dropped out; cite the dated page instead)." },
-  { name: "repos[].daysInDailyTop25 / daysAtNumberOne / createdInPeriod", type: "integer, integer, boolean", about: "Weekly and monthly only." },
+  { name: "repos[].daysInDailyTop25 / daysAtNumberOne / createdInPeriod", type: "integer, integer, boolean", about: "Weekly, monthly and yearly only." },
   { name: "pageUrl / markdownUrl / previous* / next*", type: "string | null", about: "The dated HTML page to cite, its Markdown twin, and the neighbouring periods' endpoints." },
 ];
 
@@ -126,6 +128,7 @@ export function apiDocsMarkdown(): string {
     `- \`GET ${API_BASE}/daily/{YYYY-MM-DD}\`: the top 25 repos by stars gained on one completed UTC day (the list on ${SITE.url}/daily/{date}), e.g. ${API_BASE}/daily/${HISTORY_EXAMPLE.day}. Index of all archived days with each day's #1: ${API_BASE}/daily`,
     `- \`GET ${API_BASE}/weekly/{YYYY-Www}\`: the top 25 over one ISO week (Monday to Sunday, UTC), e.g. ${API_BASE}/weekly/${HISTORY_EXAMPLE.week}, with days in the daily top 25 and days at #1. Index: ${API_BASE}/weekly`,
     `- \`GET ${API_BASE}/monthly/{YYYY-MM}\`: the top 25 over one calendar month, e.g. ${API_BASE}/monthly/${HISTORY_EXAMPLE.month}. Index: ${API_BASE}/monthly. GitHub keeps no trending history; these answer "what was trending on GitHub on {date}".`,
+    `- \`GET ${API_BASE}/yearly/{YYYY}\`: the top 50 over the archived part of one calendar year, e.g. ${API_BASE}/yearly/${HISTORY_EXAMPLE.year}, plus mostDaysInDailyTop25 (staying power) and each month's top 3. Its coverage field flags a partial year (tracking began Oct 13, 2026, so 2026 covers Oct 14 onward). Index: ${API_BASE}/yearly`,
     `- OpenAPI 3.1 spec: ${API_BASE}/openapi.json (load it as an agent tool or custom GPT action). API catalog (RFC 9727): ${SITE.url}/.well-known/api-catalog`,
     "",
     "## Quick start",
@@ -152,7 +155,7 @@ export function apiDocsMarkdown(): string {
     "",
     ...table(REPO_FIELDS),
     "",
-    "## /api/v1/daily, /weekly and /monthly fields",
+    "## /api/v1/daily, /weekly, /monthly and /yearly fields",
     "",
     ...table(HISTORY_FIELDS),
   ];

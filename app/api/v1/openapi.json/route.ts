@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 /**
  * OpenAPI 3.1 description of the free public JSON API, so agent frameworks, custom GPT actions and
- * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name} and the dated /api/v1/daily, /weekly, /monthly history without
+ * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name} and the dated /api/v1/daily, /weekly, /monthly, /yearly history without
  * reverse-engineering the responses. Static (regenerated each deploy, i.e. hourly).
  * GET /api/v1/openapi.json
  */
@@ -48,9 +48,9 @@ const histRepo = {
     description: nstr,
     language: nstr,
     category: nstr,
-    createdInPeriod: { type: "boolean", description: "Weekly/monthly only: repo created on GitHub inside the period" },
-    daysInDailyTop25: { ...num, description: "Weekly/monthly only" },
-    daysAtNumberOne: { ...num, description: "Weekly/monthly only" },
+    createdInPeriod: { type: "boolean", description: "Weekly/monthly/yearly only: repo created on GitHub inside the period" },
+    daysInDailyTop25: { ...num, description: "Weekly/monthly/yearly only" },
+    daysAtNumberOne: { ...num, description: "Weekly/monthly/yearly only" },
   },
 } as const;
 const histEnvelope = { source: { ...str, format: "uri" }, license: str, rankedBy: str, pageUrl: { ...str, format: "uri", description: "Dated HTML page to cite" }, markdownUrl: { ...str, format: "uri" }, repos: { type: "array", items: histRepo } };
@@ -177,6 +177,25 @@ export function GET() {
           summary: "Top 25 repos by stars gained in one calendar month (UTC)",
           parameters: [{ name: "month", in: "path", required: true, schema: { ...str, pattern: "^\\d{4}-\\d{2}$" }, example: "2026-11" }],
           responses: { "200": ok("That month's top 25", { ...histEnvelope, month: str, label: str, from: str, dataThrough: str, complete: { type: "boolean" }, previousMonth: nstr, nextMonth: nstr }), "404": notArchived },
+        },
+      },
+      "/api/v1/yearly": indexOp("listYearlyTops", "Every archived calendar year with its #1 repo and coverage note", "years"),
+      "/api/v1/yearly/{year}": {
+        get: {
+          operationId: "getYearlyTop",
+          summary: "Top 50 repos by stars gained in one calendar year (archived part, UTC), plus most days in the daily top 25 and each month's top 3",
+          description: "Tracking began Oct 13, 2026, so 2026 covers Oct 14 onward; the coverage field says so and should be repeated when citing.",
+          parameters: [{ name: "year", in: "path", required: true, schema: { ...str, pattern: "^\\d{4}$" }, example: "2026" }],
+          responses: {
+            "200": ok("That year's top 50", {
+              ...histEnvelope,
+              year: str, from: str, dataThrough: str, complete: { type: "boolean" }, coverage: { ...str, description: "Plain-English date range; flags a partial year" }, daysMeasured: num,
+              previousYear: nstr, nextYear: nstr,
+              mostDaysInDailyTop25: { type: "array", items: { type: "object", properties: { fullName: str, url: str, daysInDailyTop25: num, daysAtNumberOne: num, starsGained: num } } },
+              months: { type: "array", items: { type: "object", properties: { month: str, label: str, complete: { type: "boolean" }, apiUrl: str, top3: { type: "array", items: { type: "object", properties: { fullName: str, starsGained: num } } } } } },
+            }),
+            "404": notArchived,
+          },
         },
       },
     },

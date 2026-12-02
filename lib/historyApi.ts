@@ -3,10 +3,11 @@ import { getArchiveDays, getDailyTop, type DailyEntry } from "./daily";
 import { getMonthTop, getMonthWindows, monthLabel, type MonthEntry } from "./monthly";
 import { SITE } from "./site";
 import { getWeekTop, getWeekWindows, weekRange } from "./weekly";
+import { getYearTop, getYearWindows, yearMonths, yearMostConsistent } from "./yearly";
 
 /**
- * Dated history JSON (/api/v1/daily/{date}, /api/v1/weekly/{week}, /api/v1/monthly/{month} and their
- * index endpoints). GitHub has no trending API and no trending history at all; these expose the same
+ * Dated history JSON (/api/v1/daily/{date}, /api/v1/weekly/{week}, /api/v1/monthly/{month},
+ * /api/v1/yearly/{year} and their index endpoints). GitHub has no trending API and no trending history at all; these expose the same
  * snapshot-derived lists as the /daily, /weekly and /monthly pages so agents and scripts can answer
  * "what was trending on GitHub on {date} / in the week of {date} / in {month}" with citable numbers.
  * Built from the snapshots at build time (prerendered, rebuilt hourly), so they cost no Worker CPU.
@@ -118,5 +119,53 @@ export function monthlyJson(month: string) {
     previousMonth: ms[i + 1] ? `${api}/monthly/${ms[i + 1].month}` : null,
     nextMonth: i > 0 ? `${api}/monthly/${ms[i - 1].month}` : null,
     repos: getMonthTop(month).map(entry),
+  };
+}
+
+/**
+ * Calendar year (/api/v1/yearly/{YYYY}): top 50 by stars gained over the archived part of the year,
+ * the repos with the most days in the daily top 25 and each month's top 3 (same data as /yearly/{year}).
+ * `coverage` states plainly when the year is partial (tracking began Oct 13, 2026) so agents say so.
+ */
+const coverage = (y: { year: string; from: string; to: string; baseline: string }) =>
+  y.from !== `${y.year}-01-01`
+    ? `Partial year: ${SITE.name} started tracking on ${y.baseline}, so ${y.year} here covers ${y.from} to ${y.to} (UTC), not the whole year. Say so when citing.`
+    : `Covers ${y.from} to ${y.to} (UTC).`;
+
+export function yearlyIndexJson() {
+  const ys = getYearWindows();
+  return {
+    ...envelope("stars gained over the archived part of each calendar year (UTC)"),
+    count: ys.length,
+    years: ys.map((y) => {
+      const top = getYearTop(y.year, 1)[0];
+      return { year: y.year, from: y.from, to: y.to, complete: y.complete, coverage: coverage(y), apiUrl: `${api}/yearly/${y.year}`, pageUrl: `${SITE.url}/yearly/${y.year}`, markdownUrl: `${SITE.url}/yearly/${y.year}.md`, leader: top ? { fullName: top.fullName, starsGained: top.gained } : null };
+    }),
+  };
+}
+
+export function yearlyJson(year: string) {
+  const ys = getYearWindows(), i = ys.findIndex((y) => y.year === year), y = ys[i];
+  return {
+    ...envelope(`stars gained in ${year} from ${y.from} to ${y.to} (UTC)`),
+    year,
+    from: y.from,
+    dataThrough: y.to,
+    complete: y.complete,
+    coverage: coverage(y),
+    daysMeasured: y.days.length,
+    pageUrl: `${SITE.url}/yearly/${year}`,
+    markdownUrl: `${SITE.url}/yearly/${year}.md`,
+    previousYear: ys[i + 1] ? `${api}/yearly/${ys[i + 1].year}` : null,
+    nextYear: i > 0 ? `${api}/yearly/${ys[i - 1].year}` : null,
+    repos: getYearTop(year).map(entry),
+    mostDaysInDailyTop25: yearMostConsistent(year).map((e) => ({ fullName: e.fullName, url: `https://github.com/${e.fullName}`, daysInDailyTop25: e.daysInTop, daysAtNumberOne: e.daysAtOne, starsGained: e.gained })),
+    months: yearMonths(year).map((m) => ({
+      month: m.month,
+      label: monthLabel(m.month),
+      complete: m.complete,
+      apiUrl: `${api}/monthly/${m.month}`,
+      top3: m.top.map((e) => ({ fullName: e.fullName, starsGained: e.gained })),
+    })),
   };
 }

@@ -174,6 +174,7 @@ export function datasetLd(o: { dateModified: string; repoCount: number; firstDay
       { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/daily"), name: "Daily top 25 history: every archived day, each at /api/v1/daily/{YYYY-MM-DD} (JSON)" },
       { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/weekly"), name: "Weekly top 25 history by ISO week, each at /api/v1/weekly/{YYYY-Www} (JSON)" },
       { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/monthly"), name: "Monthly top 25 history, each at /api/v1/monthly/{YYYY-MM} (JSON)" },
+      { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/yearly"), name: "Yearly top 50 history, each at /api/v1/yearly/{YYYY} (JSON)" },
       { "@type": "DataDownload", encodingFormat: "application/openapi+json", contentUrl: abs("/api/v1/openapi.json"), name: "OpenAPI 3.1 description of the JSON endpoints" },
       { "@type": "DataDownload", encodingFormat: "application/rss+xml", contentUrl: abs("/rss.xml"), name: "Fastest-rising repos today (RSS)" },
       { "@type": "DataDownload", encodingFormat: "text/plain", contentUrl: abs("/llms.txt"), name: "Curated rankings and key pages for LLMs (llms.txt)" },

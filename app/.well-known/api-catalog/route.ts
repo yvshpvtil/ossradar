@@ -34,6 +34,7 @@ function linkset() {
           { href: `${api}/daily`, type: "application/json", title: "Archived days; /api/v1/daily/{YYYY-MM-DD} = that day's top 25 by star gain" },
           { href: `${api}/weekly`, type: "application/json", title: "Archived ISO weeks; /api/v1/weekly/{YYYY-Www} = that week's top 25" },
           { href: `${api}/monthly`, type: "application/json", title: "Archived months; /api/v1/monthly/{YYYY-MM} = that month's top 25" },
+          { href: `${api}/yearly`, type: "application/json", title: "Archived years; /api/v1/yearly/{YYYY} = that year's top 50, most days in the daily top 25, monthly top 3" },
         ],
       },
     ],
