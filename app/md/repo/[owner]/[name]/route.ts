@@ -1,6 +1,13 @@
 import { markdownResponse } from "@/lib/agents";
-import { getRepo } from "@/lib/data";
+import { getRepo, getRepos } from "@/lib/data";
 import { repoMarkdown } from "@/lib/repoMd";
+
+// Prerendered from the build-time data like the other twins: the archive facts (daily top 25 days,
+// weekly/monthly/yearly placements) come from data/snapshots, which the Worker runtime can't read,
+// and prerendering also keeps these responses off Worker CPU. Unlisted casings still render on demand.
+export function generateStaticParams() {
+  return getRepos().map((r) => ({ owner: r.owner, name: r.name }));
+}
 
 /**
  * Served at /repo/{owner}/{name}.md (proxy.ts rewrites it here). Canonical points at the HTML page
