@@ -1,0 +1,12 @@
+{
+ "fullName": "microsoft/SkillOpt",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -e \".[webui]\"",
+ "source": "readme",
+ "readmeSummary": "Train agent skills like you train neural networks — with epochs, (mini-)batchsize, learning rates, and validation gates…",
+ "extractor": "heuristic",
+ "readmeHash": "ee3c0dac7ce4",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.237Z"
+}

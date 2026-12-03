@@ -1,0 +1,16 @@
+{
+ "fullName": "PrivateInverter/ComfyUI",
+ "whoItsFor": null,
+ "useCases": [
+  "Node graph — 200+ built-in nodes, drag-and-drop, groups, reroutes, subgraphs",
+  "Model support — SD 1.5, SDXL, SD3, Flux, Chroma, video and audio diffusion models",
+  "Fast local inference — optimized attention, fp8/gguf quantisation, torch.compile"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The node-based engine for local AI generation.",
+ "extractor": "heuristic",
+ "readmeHash": "91dde1299e9b",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.005Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "PaddlePaddle/PaddleOCR",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "PaddleOCR converts PDF documents and images into structured, LLM-ready data (JSON/Markdown) with industry-leading accuracy.",
+ "extractor": "heuristic",
+ "readmeHash": "78ab57eedeb9",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.548Z"
+}

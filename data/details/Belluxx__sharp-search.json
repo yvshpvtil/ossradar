@@ -1,0 +1,12 @@
+{
+ "fullName": "Belluxx/sharp-search",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker pull ghcr.io/belluxx/sharp-search-mcp",
+ "source": "readme",
+ "readmeSummary": "Search hits: queries, out of 30, with the expected page in the top 5 results.",
+ "extractor": "heuristic",
+ "readmeHash": "1adacc05652e",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:53.297Z"
+}

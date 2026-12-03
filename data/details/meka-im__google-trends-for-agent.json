@@ -1,0 +1,12 @@
+{
+ "fullName": "meka-im/google-trends-for-agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx -y -p google-trends-for-agent gtfa snapshot Sora --geo US --json --pretty",
+ "source": "readme",
+ "readmeSummary": "google-trends-for-agent (gtfa) is a modern open-source (MIT) alternative to the archived pytrends library, built for AI agents, CLI…",
+ "extractor": "heuristic",
+ "readmeHash": "dd54774a7a16",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.906Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "wrong-nebula/forma",
+ "whoItsFor": null,
+ "useCases": [
+  "Declarative `Forma-Pipe` Language: Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_",
+  "Fast, Watertight Pure-Rust Kernel: Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans ",
+  "Spatial Constraints & Queries: Relational placement (`| on(base)`, `| align(axis, min|center|max, val)`), exact 3D `clearance(a, b)`, 2D `se"
+ ],
+ "installCommand": "npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
+ "source": "readme",
+ "readmeSummary": "A 1.7 MB native / 0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.",
+ "extractor": "heuristic",
+ "readmeHash": "ab3a1f9c27c0",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:51.974Z"
+}

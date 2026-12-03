@@ -1,0 +1,12 @@
+{
+ "fullName": "genalyu/office-cursor",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "在 PowerPoint 里预览下一步修改，按 Tab 采纳。",
+ "extractor": "heuristic",
+ "readmeHash": "635605c20011",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.804Z"
+}

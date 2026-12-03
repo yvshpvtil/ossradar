@@ -1,0 +1,12 @@
+{
+ "fullName": "anandapurva55/agentic-claims-adjudication-aws",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx aws-cdk@2 bootstrap aws://<account>/us-east-1 --qualifier claimsadj --toolkit-stack-name CDKToolkit-claimsadj",
+ "source": "readme",
+ "readmeSummary": "When a car is damaged, a claims adjuster at the insurance company (the person who checks the claim) decides what to pay.",
+ "extractor": "heuristic",
+ "readmeHash": "aca813e014af",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.662Z"
+}

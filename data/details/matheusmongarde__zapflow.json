@@ -1,0 +1,12 @@
+{
+ "fullName": "matheusmongarde/zapflow",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d --name zapflow --restart unless-stopped -p 4180:4180 -v zapflow-data:/app/data zapflow",
+ "source": "readme",
+ "readmeSummary": "Seu WhatsApp virou CRM. Grátis, aberto e rodando no seu PC ou VPS.",
+ "extractor": "heuristic",
+ "readmeHash": "1d1a29fe10af",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:51.979Z"
+}

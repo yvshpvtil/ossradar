@@ -1,0 +1,12 @@
+{
+ "fullName": "microsoft/FreeHand",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "An agent harness that leaves the decisions to the model.",
+ "extractor": "heuristic",
+ "readmeHash": "477be693c4bd",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.540Z"
+}

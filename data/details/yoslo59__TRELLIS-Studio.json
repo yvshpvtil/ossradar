@@ -1,0 +1,12 @@
+{
+ "fullName": "yoslo59/TRELLIS-Studio",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Generate textured characters, props and architecture. Refine materials and geometry, rig humanoids and creatures, then export to Blender…",
+ "extractor": "heuristic",
+ "readmeHash": "3e9b79231922",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.288Z"
+}

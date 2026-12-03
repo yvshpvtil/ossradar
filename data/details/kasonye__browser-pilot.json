@@ -1,0 +1,12 @@
+{
+ "fullName": "kasonye/browser-pilot",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "English | 简体中文",
+ "extractor": "heuristic",
+ "readmeHash": "cba5b10beb6c",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.263Z"
+}

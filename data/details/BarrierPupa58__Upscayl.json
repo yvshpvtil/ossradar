@@ -1,0 +1,16 @@
+{
+ "fullName": "BarrierPupa58/Upscayl",
+ "whoItsFor": null,
+ "useCases": [
+  "4× upscaling with Real-ESRGAN and community models; double-upscale for 16×",
+  "GPU accelerated — Vulkan on NVIDIA, AMD and Intel GPUs",
+  "Batch mode — drop a folder, upscale every image, keep the folder structure"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Upscale images 4× with AI — free, offline, no watermarks.",
+ "extractor": "heuristic",
+ "readmeHash": "a6c36290d7b7",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:51.924Z"
+}

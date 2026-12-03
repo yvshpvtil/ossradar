@@ -1,0 +1,12 @@
+{
+ "fullName": "StaysUp/agentbus",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/staysup/agentbus/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Control every AI agent in a single place.",
+ "extractor": "heuristic",
+ "readmeHash": "5e21238cca84",
+ "version": 1,
+ "generatedAt": "2026-12-03T19:39:52.312Z"
+}
