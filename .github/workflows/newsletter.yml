@@ -33,7 +33,8 @@ concurrency:
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # 25 min: a stale-data run also collects fresh data in-job (~5-7 min) before building.
+    timeout-minutes: 25
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     steps:
       - uses: actions/checkout@v4
@@ -45,6 +46,25 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      # Dec 2 2026: GitHub fired only one hourly collect all day (17:29 UTC, after the send), so all
+      # four newsletter runs saw Dec 1 data, skipped, and no issue went out. When the committed data
+      # isn't from today (UTC), collect it here (not committed; the next hourly run commits its own),
+      # so any newsletter run that GitHub does fire can still build today's issue.
+      - name: Collect fresh data if the committed data is stale
+        if: github.event_name != 'workflow_dispatch' || !inputs.dry_run
+        timeout-minutes: 12
+        continue-on-error: true
+        run: |
+          d=$(node -p "require('./data/repos.json').snapshotDate")
+          t=$(date -u +%F)
+          if [ "$d" != "$t" ]; then
+            echo "Committed data is from $d, not $t (UTC); collecting fresh data in-job."
+            npm run collect
+          else
+            echo "Committed data is from today ($t); no in-job collect needed."
+          fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Build and send
         run: npx tsx scripts/newsletter.ts
         env:
