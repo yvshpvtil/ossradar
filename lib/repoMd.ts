@@ -10,6 +10,8 @@ import { badgeSnippets } from "@/lib/badgeMd";
 import { SITE } from "@/lib/site";
 import type { Repo } from "@/lib/types";
 import { dropTemplateWhy } from "@/lib/whyNotes";
+import { getDailyAppearances } from "@/lib/daily";
+import { shownPlacements } from "@/lib/placements";
 
 /**
  * Markdown twin of a repo page (/repo/{owner}/{name}.md), for chatbots and agents that prefer
@@ -60,6 +62,14 @@ export function repoMarkdown(r: Repo): string {
   if (r.history.length > 1) {
     lines.push("", "## Daily star history (recent)", "", "| Date | Stars |", "| --- | --- |");
     for (const h of r.history.slice(-14)) lines.push(`| ${h.date} | ${h.stars} |`);
+  }
+  // Same archive facts as the HTML page: daily top 25 days and weekly/monthly/yearly roundup placements.
+  const daily = getDailyAppearances(r.fullName);
+  const placements = shownPlacements(r.fullName);
+  if (daily.length || placements.length) {
+    lines.push("", `## In ${SITE.name}'s dated rankings`, "");
+    for (const p of placements) lines.push(`- #${p.rank} in [top GitHub repos of ${p.label}](${SITE.url}${p.href}.md): ${formatDelta(p.gained)} stars`);
+    if (daily.length) lines.push(`- Daily top 25 on ${daily.length} ${daily.length === 1 ? "day" : "days"}; latest: ${daily.slice(0, 5).map((a) => `#${a.rank} on [${a.date}](${SITE.url}/daily/${a.date}.md) (${formatDelta(a.gained)})`).join(", ")}`);
   }
   if (hn?.top) {
     lines.push("", "## Hacker News", "", `- ${hn.count} ${hn.count === 1 ? "story" : "stories"}; top: "${hn.top.title}" (${hn.top.points} points, ${hn.top.comments} comments, ${hn.top.date}) https://news.ycombinator.com/item?id=${hn.top.id}`);

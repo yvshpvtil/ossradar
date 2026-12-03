@@ -20,6 +20,7 @@ import { stripWhy } from "@/lib/blurb";
 import { getHourlyStars } from "@/lib/hourly";
 import { repoLastmod } from "@/lib/lastmod";
 import { getDailyAppearances } from "@/lib/daily";
+import { getPlacements, shownPlacements } from "@/lib/placements";
 import { getHnMentions } from "@/lib/mentions";
 import { repoTopics, topicHref, topicLabel } from "@/lib/topics";
 import { isThinRepo } from "@/lib/thin";
@@ -252,6 +253,8 @@ export default async function RepoPage({ params }: PageProps<"/repo/[owner]/[nam
   const nowMs = Date.parse(getData().generatedAt);
   const details = getDetails(repo.fullName);
   const daily = getDailyAppearances(repo.fullName);
+  const placements = shownPlacements(repo.fullName);
+  const placementCount = getPlacements(repo.fullName).length;
   const site = officialSite(repo.homepage, repo.owner);
   const software = {
     "@type": "SoftwareSourceCode",
@@ -431,6 +434,18 @@ export default async function RepoPage({ params }: PageProps<"/repo/[owner]/[nam
                 </span>
               ))}{" "}
               Browse the full <Link className="underline" href="/daily">daily archive</Link>.
+            </p>
+          )}
+          {placements.length > 0 && (
+            <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
+              In the {SITE.name} roundups{placementCount > placements.length ? " (latest shown)" : ""}:{" "}
+              {placements.map((p, i) => (
+                <span key={p.href}>
+                  #{p.rank} in <Link className="underline" href={p.href}>{p.kind === "year" ? `top repos of ${p.label}` : p.label}</Link> ({formatDelta(p.gained)} stars)
+                  {i < placements.length - 1 ? "; " : "."}
+                </span>
+              ))}{" "}
+              See the <Link className="underline" href="/weekly">weekly</Link>, <Link className="underline" href="/monthly">monthly</Link> and <Link className="underline" href="/yearly">yearly</Link> roundups.
             </p>
           )}
           <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
