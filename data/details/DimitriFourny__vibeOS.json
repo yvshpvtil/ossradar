@@ -1,0 +1,12 @@
+{
+ "fullName": "DimitriFourny/vibeOS",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An operating system for arm64, written from scratch in Rust — by language models.",
+ "extractor": "heuristic",
+ "readmeHash": "610478db12f0",
+ "version": 1,
+ "generatedAt": "2026-12-04T19:49:10.943Z"
+}

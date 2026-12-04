@@ -1,0 +1,12 @@
+{
+ "fullName": "hyscaler/HyScribe",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Point the hyscribe binary at an existing WordPress database and wp-content folder, answer a short setup wizard…",
+ "extractor": "heuristic",
+ "readmeHash": "fb7a34f38343",
+ "version": 1,
+ "generatedAt": "2026-12-04T19:49:11.057Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "Moh4696/inkworks-skill",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add Moh4696/inkworks-skill",
+ "source": "readme",
+ "readmeSummary": "Ask your agent for \"an interactive 3D page that shows how a car engine works\" and it builds a white engineering drawing that moves.",
+ "extractor": "heuristic",
+ "readmeHash": "ed15877aa86d",
+ "version": 1,
+ "generatedAt": "2026-12-04T19:49:10.972Z"
+}
