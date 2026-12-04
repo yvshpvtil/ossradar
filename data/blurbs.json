@@ -869,6 +869,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:13:27.389Z"
  },
+ "sixtysevenlf/dsh-blender-plugin": {
+  "text": "Blender plugin for DeepSeek Harness (DSH) that lets an AI agent model, inspect, render and export 3D scenes in a live or headless Blender session, with 15 model tools and an MCP mode.",
+  "basis": "f54f2e00a3d4",
+  "source": "manual translation",
+  "generatedAt": "2026-12-04T02:22:47.247Z"
+ },
  "siyuan-note/siyuan": {
   "text": "A self-hosted, privacy-first knowledge workspace with block-level references where humans and AI agents work together.",
   "basis": "55a37452046f",
