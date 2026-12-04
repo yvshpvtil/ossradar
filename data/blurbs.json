@@ -923,6 +923,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-25T02:22:00.139Z"
  },
+ "sun168567/cc-desk-tunnel": {
+  "text": "Runs Claude Code on one server and lets it work on all your computers, even ones without a public IP, with sessions shared across desktop, phone and terminal.",
+  "basis": "899232e8c0a4",
+  "source": "manual translation",
+  "generatedAt": "2026-12-04T02:45:00.000Z"
+ },
  "tradecatlabs/vibe-coding-cn": {
   "text": "A Chinese-language Vibe Coding toolbox of guides, prompts, skills and tools built around Pi Agent and OpenAI GPT.",
   "basis": "c26b5071695c",
