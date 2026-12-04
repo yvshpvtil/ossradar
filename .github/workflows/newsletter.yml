@@ -26,6 +26,11 @@ on:
         type: boolean
         default: true
 
+# contents: write to commit in-job collected data; actions: write to dispatch the deploy for it.
+permissions:
+  contents: write
+  actions: write
+
 concurrency:
   group: newsletter
   cancel-in-progress: false
@@ -51,6 +56,7 @@ jobs:
       # isn't from today (UTC), collect it here (not committed; the next hourly run commits its own),
       # so any newsletter run that GitHub does fire can still build today's issue.
       - name: Collect fresh data if the committed data is stale
+        id: fresh
         if: github.event_name != 'workflow_dispatch' || !inputs.dry_run
         timeout-minutes: 12
         continue-on-error: true
@@ -59,7 +65,7 @@ jobs:
           t=$(date -u +%F)
           if [ "$d" != "$t" ]; then
             echo "Committed data is from $d, not $t (UTC); collecting fresh data in-job."
-            npm run collect
+            npm run collect && echo "collected=1" >> "$GITHUB_OUTPUT"
           else
             echo "Committed data is from today ($t); no in-job collect needed."
           fi
@@ -74,6 +80,26 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
           # Chained runs don't start a brand-new send after 15:00 UTC; the cron backups cover that.
           LATEST_NEW_SEND_UTC: ${{ github.event_name == 'workflow_run' && '15:00' || '' }}
+      # Dec 3 2026: the hourly collect again fired once in 24h, so the site sat on day-old data while
+      # this job had today's. Commit the in-job data (after the send, so it never delays it) and
+      # dispatch a deploy: GITHUB_TOKEN pushes don't trigger `push` workflows, but workflow_dispatch does.
+      - name: Publish in-job collected data
+        if: steps.fresh.outputs.collected == '1'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "data: newsletter-job update $(date -u +'%F %H:00Z')"
+            git pull --rebase -X theirs || git pull --rebase
+            git push
+            gh workflow run deploy-cloudflare.yml --ref main
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-artifact@v4
         with:
           name: newsletter
