@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 /**
  * OpenAPI 3.1 description of the free public JSON API, so agent frameworks, custom GPT actions and
- * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name} and the dated /api/v1/daily, /weekly, /monthly, /yearly history without
+ * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name}, the category/topic/language hubs and the dated /api/v1/daily, /weekly, /monthly, /yearly history without
  * reverse-engineering the responses. Static (regenerated each deploy, i.e. hourly).
  * GET /api/v1/openapi.json
  */
@@ -58,6 +58,38 @@ const notArchived = { description: "Not an archived period", content: { "applica
 const ok = (description: string, properties: Record<string, unknown>) => ({ description, content: { "application/json": { schema: { type: "object", properties } } } });
 const indexOp = (operationId: string, summary: string, key: string) => ({
   get: { operationId, summary, responses: { "200": ok("Archived periods, newest first", { source: str, license: str, rankedBy: str, count: num, [key]: { type: "array", items: { type: "object", description: "Period key, apiUrl, pageUrl and its #1 repo (leader)" } } }) } },
+});
+
+const hubLinks = { pageUrl: { ...str, format: "uri", description: "Hub HTML page to cite" }, markdownUrl: { ...str, format: "uri" }, rssUrl: { ...str, format: "uri" }, apiUrl: { ...str, format: "uri" } };
+const notHub = { description: "Not a tracked hub", content: { "application/json": { schema: { type: "object", properties: { error: str } } } } };
+const hubPaths = (kind: "category" | "topic" | "language", noun: string, example: string) => ({
+  [`/api/v1/${kind}`]: {
+    get: {
+      operationId: `list${noun}Hubs`,
+      summary: `Every ${kind} hub ranked by its repos' combined 7-day star gain, with each hub's weekly leader`,
+      responses: {
+        "200": ok("Hubs", {
+          ...envelope, kind: str, rankedBy: str, count: num,
+          hubs: { type: "array", items: { type: "object", properties: { rank: num, slug: str, label: str, ...hubLinks, trackedRepos: num, starsGained7d: num, leader: { type: ["object", "null"], properties: { fullName: str, starsGained7d: num, ossradarUrl: str } } } } },
+        }),
+      },
+    },
+  },
+  [`/api/v1/${kind}/{slug}`]: {
+    get: {
+      operationId: `get${noun}Hub`,
+      summary: `Top 100 tracked repos in one ${kind} hub by stars gained in the last 7 days (same list as /${kind}/{slug})`,
+      parameters: [{ name: "slug", in: "path", required: true, schema: str, example }],
+      responses: {
+        "200": ok("That hub's repos", {
+          ...envelope, kind: str, slug: str, label: str, description: { ...str, description: "Category hubs only" }, ...hubLinks,
+          rankedBy: str, trackedRepos: num, starsGained7d: { ...num, description: "Combined 7-day gain of all the hub's tracked repos" }, count: num,
+          repos: { type: "array", items: { type: "object", properties: { rank: num, ...baseRepo, summary: { ...nstr, description: "Short English one-liner (as shown on the hub)" } } } },
+        }),
+        "404": notHub,
+      },
+    },
+  },
 });
 
 export function GET() {
@@ -198,6 +230,9 @@ export function GET() {
           },
         },
       },
+      ...hubPaths("category", "Category", "mcp"),
+      ...hubPaths("topic", "Topic", "ai-agents"),
+      ...hubPaths("language", "Language", "rust"),
     },
   };
   return new Response(JSON.stringify(spec), {

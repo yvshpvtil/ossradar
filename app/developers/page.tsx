@@ -96,6 +96,17 @@ export default function DevelopersPage() {
             onward). Index: <a className="font-mono underline" href={`${API_PATH}/yearly`}>/api/v1/yearly</a>.
           </li>
           <li>
+            <span className="font-mono">GET /api/v1/category/{"{slug}"}</span>, <span className="font-mono">/api/v1/topic/{"{slug}"}</span> and{" "}
+            <span className="font-mono">/api/v1/language/{"{slug}"}</span>: one hub&apos;s top 100 tracked repos by stars gained in the last 7 days (for example{" "}
+            <a className="font-mono underline" href={`${API_PATH}/category/mcp`}>/api/v1/category/mcp</a>,{" "}
+            <a className="font-mono underline" href={`${API_PATH}/topic/ai-agents`}>/api/v1/topic/ai-agents</a> or{" "}
+            <a className="font-mono underline" href={`${API_PATH}/language/rust`}>/api/v1/language/rust</a>), the same lists as the{" "}
+            <Link className="underline" href="/category">category</Link>, <Link className="underline" href="/topic">topic</Link> and{" "}
+            <Link className="underline" href="/language">language</Link> hubs. Indexes ranking every hub with its weekly leader:{" "}
+            <a className="font-mono underline" href={`${API_PATH}/category`}>/api/v1/category</a>, <a className="font-mono underline" href={`${API_PATH}/topic`}>/api/v1/topic</a>,{" "}
+            <a className="font-mono underline" href={`${API_PATH}/language`}>/api/v1/language</a>.
+          </li>
+          <li>
             <a className="underline" href="/api/v1/openapi.json">OpenAPI 3.1 spec</a> for every endpoint, ready to load as an agent tool or a custom GPT
             action, and an <a className="underline" href="/.well-known/api-catalog">RFC 9727 API catalog</a>.
           </li>
