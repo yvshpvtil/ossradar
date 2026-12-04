@@ -1,0 +1,12 @@
+{
+ "fullName": "sun168567/cc-desk-tunnel",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://github.com/sun168567/cc-desk-tunnel/releases/latest/download/install-ccdt.sh | sh",
+ "source": "readme",
+ "readmeSummary": "一台服务器上的 Claude Code，做你所有电脑共同的大脑",
+ "extractor": "heuristic",
+ "readmeHash": "25c9f66ffd14",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:58.195Z"
+}

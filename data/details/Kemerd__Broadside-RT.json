@@ -1,0 +1,12 @@
+{
+ "fullName": "Kemerd/Broadside-RT",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame…",
+ "extractor": "heuristic",
+ "readmeHash": "f72f2b530561",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:57.968Z"
+}

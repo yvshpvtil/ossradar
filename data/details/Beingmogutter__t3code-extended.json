@@ -1,0 +1,12 @@
+{
+ "fullName": "Beingmogutter/t3code-extended",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Extended community fork of pingdotgg/t3code — the best way to control Claude Code, Codex and more, from any computer or phone.",
+ "extractor": "heuristic",
+ "readmeHash": "373087a6dd81",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:57.752Z"
+}

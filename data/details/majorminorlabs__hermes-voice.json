@@ -1,0 +1,12 @@
+{
+ "fullName": "majorminorlabs/hermes-voice",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Talk to one of your Hermes Agent profiles out loud, through Home Assistant Assist, on an old Amazon Echo running echo-dot-assist.",
+ "extractor": "heuristic",
+ "readmeHash": "8e2490ce035a",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:58.115Z"
+}

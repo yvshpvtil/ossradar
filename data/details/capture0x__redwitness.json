@@ -1,0 +1,12 @@
+{
+ "fullName": "capture0x/redwitness",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "You get findings with the full conversation as evidence, an OWASP LLM Top 10 matrix and a client-ready PDF or Word report. No API key?",
+ "extractor": "heuristic",
+ "readmeHash": "15cc58547fff",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:58.477Z"
+}

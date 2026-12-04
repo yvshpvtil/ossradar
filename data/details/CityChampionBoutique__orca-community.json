@@ -1,0 +1,12 @@
+{
+ "fullName": "CityChampionBoutique/orca-community",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Community fork of stablyai/orca — an open desktop interface for running a fleet of coding agents on your own subscriptions.",
+ "extractor": "heuristic",
+ "readmeHash": "07d558bd66f7",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:57.817Z"
+}

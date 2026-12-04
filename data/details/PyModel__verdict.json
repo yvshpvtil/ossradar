@@ -1,0 +1,16 @@
+{
+ "fullName": "PyModel/verdict",
+ "whoItsFor": null,
+ "useCases": [
+  "Guided first run. Downloads Decider Flash v1.3 from Hugging Face, checks every file against its pinned SHA-256, and starts the server. An op",
+  "Decider v1.3 support. Bundles a llama.cpp server with the protocol v4 changes that v1.3 needs: non-causal attention in the full-attention la",
+  "Text and images. `choice`, `score` and `noul` questions over text, images, or both."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Verdict is a macOS menu bar app that runs Perplexity's Decider v1.3 models (Flash 4B and flagship 27B) on your Mac and serves the Decisions…",
+ "extractor": "heuristic",
+ "readmeHash": "c3673aa6ad2b",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:58.580Z"
+}

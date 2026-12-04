@@ -1,0 +1,12 @@
+{
+ "fullName": "seeARMS/keystone",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install keystone",
+ "source": "readme",
+ "readmeSummary": "A free, virtual AI Key and AI Port for UniFi Protect.",
+ "extractor": "heuristic",
+ "readmeHash": "e269f9b5ed17",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:57.986Z"
+}

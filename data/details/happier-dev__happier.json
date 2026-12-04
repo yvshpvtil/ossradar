@@ -1,0 +1,12 @@
+{
+ "fullName": "happier-dev/happier",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://happier.dev/install | bash",
+ "source": "readme",
+ "readmeSummary": "Claude Code, Codex, OpenCode, Pi and more, working together and in parallel on your own machines.",
+ "extractor": "heuristic",
+ "readmeHash": "14e17c17b019",
+ "version": 1,
+ "generatedAt": "2026-12-04T02:26:57.918Z"
+}
