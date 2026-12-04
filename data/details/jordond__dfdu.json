@@ -1,0 +1,16 @@
+{
+ "fullName": "jordond/dfdu",
+ "whoItsFor": null,
+ "useCases": [
+  "Fast. Parallel scanning tuned to the storage device, and you can start browsing before it finishes.",
+  "Cleanup view. Recognises caches, build folders, SDKs and old installers, says how safe each is to delete and how much it frees. Rules are ex",
+  "Treemap, tree mode, duplicates and largest files, one key away from the list."
+ ],
+ "installCommand": "curl -fsSL https://dfdu.app/install.sh | sh                 # macOS, Linux",
+ "source": "readme",
+ "readmeSummary": "A disk usage browser for the terminal and the desktop. Browse, sort and delete, see what your space is made of (caches, build output…",
+ "extractor": "heuristic",
+ "readmeHash": "ba6cd4af36a6",
+ "version": 1,
+ "generatedAt": "2026-12-04T10:21:26.950Z"
+}

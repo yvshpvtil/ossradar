@@ -1,0 +1,12 @@
+{
+ "fullName": "xuliang2024/wechat-notify-agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "免费开源的企业微信推送与个人微信通知网关（Server酱 / PushPlus 自托管替代）—— 一条 HTTP 请求，让 AI Agent 与自动化脚本的消息推送直达个人微信",
+ "extractor": "heuristic",
+ "readmeHash": "090cf0d19c04",
+ "version": 1,
+ "generatedAt": "2026-12-04T10:21:26.697Z"
+}

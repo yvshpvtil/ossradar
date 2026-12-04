@@ -1,0 +1,12 @@
+{
+ "fullName": "l0K1ngg/how-to-train-your-gpt-zh",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install torch tiktoken datasets numpy matplotlib --index-url https://download.pytorch.org/whl/cpu",
+ "source": "readme",
+ "readmeSummary": "本仓库基于 raiyanyahya/how-to-train-your-gpt（原作者 Raiyan Yahya，MIT 协议，基于 2026-10-26 的版本…",
+ "extractor": "heuristic",
+ "readmeHash": "583eb9f66d93",
+ "version": 1,
+ "generatedAt": "2026-12-04T10:21:26.649Z"
+}

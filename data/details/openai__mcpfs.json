@@ -1,0 +1,12 @@
+{
+ "fullName": "openai/mcpfs",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user…",
+ "extractor": "heuristic",
+ "readmeHash": "6559e7c5075b",
+ "version": 1,
+ "generatedAt": "2026-12-04T10:21:26.739Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "SilverFeit/StikSound",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "Crea stickers con sonido (5 o 10 segundos) y stickers animados 100 % en tu dispositivo: pega una imagen, GIF o video, agrega un audio local…",
+ "extractor": "heuristic",
+ "readmeHash": "30c59db0d62a",
+ "version": 1,
+ "generatedAt": "2026-12-04T10:21:26.661Z"
+}
