@@ -1,7 +1,9 @@
 import { alternativesPath, getAlternatives, hasAlternativesPage } from "@/lib/alternatives";
 import { categoryLabel } from "@/lib/categories";
 import { getData, getRepo, getRepos, rankRepos } from "@/lib/data";
+import { getDailyAppearances } from "@/lib/daily";
 import { getHnMentions } from "@/lib/mentions";
+import { getPlacements } from "@/lib/placements";
 import { SITE } from "@/lib/site";
 import { dropTemplateWhy } from "@/lib/whyNotes";
 
@@ -10,7 +12,42 @@ import { dropTemplateWhy } from "@/lib/whyNotes";
  * can fetch structured numbers instead of scraping the repo page. Static, one file per tracked repo
  * (regenerated each deploy, i.e. hourly); untracked repos get a JSON 404.
  * GET /api/v1/repo/{owner}/{name}
+ *
+ * `rankings` carries the repo's dated, citable placements (the same facts its page and .md twin list):
+ * every weekly/monthly top 25 and yearly top 50 it made, plus each completed UTC day it was in the
+ * daily top 25, each with links to the roundup page, its Markdown twin and its JSON. Agents asked
+ * "was X one of the top repos of November?" get one fetch instead of crawling every roundup.
  */
+const PERIOD_API = { week: "weekly", month: "monthly", year: "yearly" } as const;
+
+function rankings(fullName: string) {
+  const periods = getPlacements(fullName).map((p) => ({
+    period: p.kind,
+    key: p.key,
+    label: p.label,
+    rank: p.rank,
+    outOf: p.kind === "year" ? 50 : 25,
+    starsGained: p.gained,
+    complete: p.complete,
+    url: `${SITE.url}${p.href}`,
+    markdownUrl: `${SITE.url}${p.href}.md`,
+    apiUrl: `${SITE.url}/api/v1/${PERIOD_API[p.kind]}/${p.key}`,
+  }));
+  const days = [...getDailyAppearances(fullName)]
+    .sort((a, b) => (a.date < b.date ? 1 : -1))
+    .map((d) => ({ date: d.date, rank: d.rank, starsGained: d.gained, url: `${SITE.url}/daily/${d.date}`, apiUrl: `${SITE.url}/api/v1/daily/${d.date}` }));
+  const best = (k: "week" | "month" | "year") => periods.filter((p) => p.period === k).reduce<number | null>((m, p) => (m === null || p.rank < m ? p.rank : m), null);
+  return {
+    note: "Placements in OSS Radar's dated roundups, ranked by GitHub stars gained in that period among tracked AI and developer-tool repos. Tracking began Oct 13, 2026; periods marked complete: false are still in progress.",
+    bestWeeklyRank: best("week"),
+    bestMonthlyRank: best("month"),
+    bestYearlyRank: best("year"),
+    daysInDailyTop25: days.length,
+    daysAtNumberOne: days.filter((d) => d.rank === 1).length,
+    periods,
+    dailyTop25: days,
+  };
+}
 
 export function generateStaticParams() {
   return getRepos().map((r) => ({ owner: r.owner, name: r.name }));
@@ -59,6 +96,7 @@ export async function GET(_req: Request, ctx: RouteContext<"/api/v1/repo/[owner]
         alternativesUrl: alts.length ? `${SITE.url}${alternativesPath(r)}` : null,
         alternatives: alts.map((a) => a.repo.fullName),
         badgeUrl: `${SITE.url}/badge/${r.owner}/${r.name}`,
+        rankings: rankings(r.fullName),
       },
     },
     { headers: { "Access-Control-Allow-Origin": "*", "Cache-Control": "public, max-age=600, s-maxage=600" } },

@@ -57,6 +57,9 @@ export const REPO_FIELDS: Field[] = [
   { name: "repo.alternatives / alternativesUrl", type: "string[], string | null", about: "Similar tracked repos and their alternatives page." },
   { name: "repo.license / homepage / language / category / topics", type: "string | null", about: "Repo metadata." },
   { name: "repo.badgeUrl", type: "string", about: "Live README badge SVG for the repo." },
+  { name: "repo.rankings.periods", type: "array", about: "Every weekly/monthly top 25 and yearly top 50 the repo made: period (week | month | year), key, label, rank, outOf, starsGained, complete (false while in progress), url, markdownUrl, apiUrl." },
+  { name: "repo.rankings.dailyTop25", type: "array", about: "Each completed UTC day it was in the daily top 25, newest first (date, rank, starsGained, url, apiUrl)." },
+  { name: "repo.rankings.bestWeeklyRank / bestMonthlyRank / bestYearlyRank / daysInDailyTop25 / daysAtNumberOne", type: "integer | null", about: "Summary of the dated rankings, citable as e.g. '#1 in November 2026 on OSS Radar'." },
 ];
 
 /** A trimmed, real example of each endpoint's response (current data). */

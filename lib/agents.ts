@@ -75,7 +75,7 @@ actions:
     confidence: vendor_authored
   - label: Fetch one tracked repo (JSON)
     url: ${SITE.url}/api/v1/repo/{owner}/{name}
-    description: Stars, 24h/7d gains, ranks, daily star history, top Hacker News story and alternatives for one tracked repo.
+    description: Stars, 24h/7d gains, ranks, daily star history, top Hacker News story, alternatives and dated rankings (every weekly/monthly top 25, yearly top 50 and daily top 25 it made, with links) for one tracked repo.
     confidence: vendor_authored
   - label: Fetch a dated top 25 (JSON)
     url: ${SITE.url}/api/v1/daily/{YYYY-MM-DD}

@@ -75,7 +75,8 @@ export default function DevelopersPage() {
           <li>
             <span className="font-mono">GET /api/v1/repo/{"{owner}/{name}"}</span>: one tracked repo (for example{" "}
             <a className="font-mono underline" href={`/api/v1/repo/${ex}`}>/api/v1/repo/{ex}</a>): stars, gains, rank today and this week, daily star
-            history, top Hacker News story, alternatives and its badge URL. Repos {SITE.name} doesn&apos;t track get a JSON 404.
+            history, top Hacker News story, alternatives, its badge URL and its dated rankings (every weekly, monthly and yearly roundup and daily top 25 it
+            made, with links). Repos {SITE.name} doesn&apos;t track get a JSON 404.
           </li>
           <li>
             <span className="font-mono">GET /api/v1/daily/{"{YYYY-MM-DD}"}</span>, <span className="font-mono">/api/v1/weekly/{"{YYYY-Www}"}</span> and{" "}
