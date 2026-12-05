@@ -1,0 +1,12 @@
+{
+ "fullName": "weavon/weavon",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://weavon.org/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Weavon converts Markdown, HTML, Word, LaTeX, and other document formats.",
+ "extractor": "heuristic",
+ "readmeHash": "615d9f14a796",
+ "version": 1,
+ "generatedAt": "2026-12-05T02:29:09.185Z"
+}

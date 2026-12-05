@@ -1,0 +1,12 @@
+{
+ "fullName": "100yenadmin/hermes-plan-mode",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve.",
+ "extractor": "heuristic",
+ "readmeHash": "5c04f4f9791f",
+ "version": 1,
+ "generatedAt": "2026-12-05T02:29:09.489Z"
+}
