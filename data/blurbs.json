@@ -102,10 +102,10 @@
   "generatedAt": "2026-10-23T02:20:46.583Z"
  },
  "Folkbench/folkbench": {
-  "text": "Rankings and reviews of AI API relay services, plus Folkbench Switch for routing Claude Code, Codex and Gemini CLI through them.",
-  "basis": "476a000f9712",
-  "source": "manual",
-  "generatedAt": "2026-11-18T02:26:58.777Z"
+  "text": "Benchmarks and rankings for third-party AI API relay services (uptime, stability, latency and cost per model), plus Folkbench Switch, a desktop app for switching Claude Code, Codex and Gemini CLI between them.",
+  "basis": "158e03f05992",
+  "source": "manual translation",
+  "generatedAt": "2026-12-05T02:45:00.000Z"
  },
  "HD838A/remote-mic-app": {
   "text": "A macOS app that turns the Xiaomi Bluetooth Remote 2 or 2 Pro into a wireless microphone for voice input on a Mac.",
@@ -629,6 +629,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-17T02:23:46.816Z"
  },
+ "gfydfhcf/wechat-ilink-muse-bridge": {
+  "text": "Connects Muse, Meta's personal AI assistant, to WeChat through Tencent's official iLink protocol, with real-time long polling, merged message bursts, proactive push and resumable media transfers.",
+  "basis": "3303120f065a",
+  "source": "manual translation",
+  "generatedAt": "2026-12-05T02:45:00.000Z"
+ },
  "glanderness/BeefTV": {
   "text": "A desktop video creation workspace where you link ideas, AI models and media on a free canvas alongside an AI agent.",
   "basis": "820778b95e4a",
@@ -718,6 +724,12 @@
   "basis": "fcdaae14076f",
   "source": "claude -p",
   "generatedAt": "2026-10-25T02:21:48.399Z"
+ },
+ "l0K1ngg/how-to-train-your-gpt-zh": {
+  "text": "A Chinese edition of How to Train Your GPT: build a GPT from scratch in notebooks, covering tokenization, attention, training, inference and LoRA/QLoRA/DPO fine-tuning, with every line commented in Chinese.",
+  "basis": "f39bb744beda",
+  "source": "manual translation",
+  "generatedAt": "2026-12-05T02:45:00.000Z"
  },
  "langbot-app/LangBot": {
   "text": "Platform for building agentic chat bots for Discord, Slack, Telegram, WeChat, QQ and more.",
@@ -1000,6 +1012,12 @@
   "basis": "104507dd9a81",
   "source": "claude -p",
   "generatedAt": "2026-10-29T02:22:37.057Z"
+ },
+ "xuliang2024/wechat-notify-agent": {
+  "text": "A self-hosted push gateway (open-source alternative to ServerChan and PushPlus) that lets AI agents like Claude Code, scripts and CI jobs send notifications to personal WeChat through WeCom with one HTTP call.",
+  "basis": "c92ad2f64329",
+  "source": "manual translation",
+  "generatedAt": "2026-12-05T02:45:00.000Z"
  },
  "yibie/claude-best-practices-zh": {
   "text": "Chinese translations of Claude's official best-practice articles, plus a 100-concept wiki, knowledge graph and mind map.",
