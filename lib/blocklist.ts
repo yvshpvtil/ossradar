@@ -7,6 +7,13 @@ export const BLOCKED_REPOS = new Set<string>([
   // Dec 2 2026: commercial Image-Line synth "for Windows 10/11", 0 forks, 20 unrelated image-* topics, README is a
   // "reference page" whose button points to a github.io page (same pattern as the postman-agent block below).
   "quietbig/image-line-sytrus",
+  // Dec 5 2026: bot-forked "Download for Windows" re-uploads of popular projects (repo = README + LICENSE only, the
+  // README's download badge points at a releases/latest binary); also caught by the fork-wave rule in starFarmNames.
+  "privateinverter/comfyui",
+  "barrierpupa58/upscayl",
+  "forcecarpenterhearth/freellmapi-hub",
+  "scarletdonorhovel/kiri-agent-extended",
+  "citychampionboutique/orca-community",
   "eternity4719/howtolivebetter", // Chinese life-advice guide
   // Nov 26 2026: no source code, no releases, a 2-day-old single-repo account, 20 stuffed agent-* topics and a
   // "Status: Working / Windows 10|11" badge row pointing at a github.io download page for Postman's proprietary agent.
@@ -90,6 +97,8 @@ const FARM_STAR_SPREAD = 10;
 const FARM_MIN_STARS = 200;
 /** A clone wave: this many different owners publishing the same repo name on the same day. */
 const CLONE_MIN_OWNERS = 3;
+/** A fork wave: this many repos from the same week with forks >= half their stars and near-identical stars and forks. */
+const FORK_WAVE_MIN = 3;
 
 /**
  * Bot-starred lure campaigns: dozens of throwaway repos created the same day, each with 0-1 forks
@@ -119,6 +128,19 @@ export function starFarmNames(repos: { fullName: string; createdAt?: string | nu
   }
   for (const list of byName.values()) {
     if (new Set(list.map((x) => x.owner)).size >= CLONE_MIN_OWNERS) for (const x of list) out.add(x.name);
+  }
+  // Fork waves (Dec 2-4 2026): throwaway accounts re-upload a popular project (ComfyUI, Upscayl, Orca, kiri...)
+  // as a README + LICENSE repo with a "Download for Windows" binary, then bots give each copy the same ~210
+  // stars AND ~155 forks, so the 0-1-fork check below misses them. Real repos don't have forks >= half their
+  // stars while landing within a few stars and forks of two other repos born the same week.
+  const forky = repos
+    .filter((r) => r.createdAt && r.stars >= FARM_MIN_STARS && (r.forks ?? 0) * 2 >= r.stars)
+    .map((r) => ({ name: r.fullName.toLowerCase(), stars: r.stars, forks: r.forks ?? 0, t: Date.parse(r.createdAt!) }));
+  for (const a of forky) {
+    const near = forky.filter(
+      (b) => Math.abs(b.stars - a.stars) <= FARM_STAR_SPREAD && Math.abs(b.forks - a.forks) <= FARM_STAR_SPREAD && Math.abs(b.t - a.t) <= 7 * 864e5,
+    );
+    if (near.length >= FORK_WAVE_MIN) for (const b of near) out.add(b.name);
   }
   for (const list of byDay.values()) {
     list.sort((a, b) => a.stars - b.stars);
