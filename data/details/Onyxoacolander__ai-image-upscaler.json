@@ -1,0 +1,16 @@
+{
+ "fullName": "Onyxoacolander/ai-image-upscaler",
+ "whoItsFor": null,
+ "useCases": [
+  "2x and 4x upscale",
+  "Local model, no cloud",
+  "Batch mode for whole folders"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Upscale photos and artwork on your own PC. This app runs a local model, so nothing is uploaded and there is no limit on how many images you…",
+ "extractor": "heuristic",
+ "readmeHash": "4213bd4080b1",
+ "version": 1,
+ "generatedAt": "2026-12-05T12:10:46.526Z"
+}

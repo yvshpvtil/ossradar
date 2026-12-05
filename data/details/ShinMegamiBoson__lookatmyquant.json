@@ -1,0 +1,12 @@
+{
+ "fullName": "ShinMegamiBoson/lookatmyquant",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install git+https://github.com/ShinMegamiBoson/lookatmyquant.git",
+ "source": "readme",
+ "readmeSummary": "LookAtMyQuant is a quantization compiler and multi-platform runtime for Apple Silicon (MLX), NVIDIA GPUs (CUDA), and iOS/macOS (Swift).",
+ "extractor": "heuristic",
+ "readmeHash": "092b95bc6dc4",
+ "version": 1,
+ "generatedAt": "2026-12-05T12:10:46.800Z"
+}

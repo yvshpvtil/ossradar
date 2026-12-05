@@ -1,0 +1,12 @@
+{
+ "fullName": "renai-labs/ren",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/renai-labs/ren/main/self-host/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "A factory chains the agents of a space: each agent hands the task to the next, and a person decides where you set it. Learn more.",
+ "extractor": "heuristic",
+ "readmeHash": "4e20d9c9ca0f",
+ "version": 1,
+ "generatedAt": "2026-12-05T12:10:46.603Z"
+}

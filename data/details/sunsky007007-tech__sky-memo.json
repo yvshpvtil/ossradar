@@ -1,0 +1,12 @@
+{
+ "fullName": "sunsky007007-tech/sky-memo",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Hold BOOT, speak, release. The audio goes to Alibaba Bailian, comes back as a transcript, gets classified into a calendar entry…",
+ "extractor": "heuristic",
+ "readmeHash": "bc74073d7794",
+ "version": 1,
+ "generatedAt": "2026-12-05T12:10:46.847Z"
+}

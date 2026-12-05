@@ -1,0 +1,16 @@
+{
+ "fullName": "Oiltheexemplify/ai-crypto-signals",
+ "whoItsFor": null,
+ "useCases": [
+  "Signals for BTC, ETH, SOL and the top 30 alts",
+  "Entry, take profit and stop loss on every call",
+  "Confidence score from 0 to 100"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A Windows app and Telegram bot that sends trading signals for crypto. It reads price, volume and order book data, runs a small local model…",
+ "extractor": "heuristic",
+ "readmeHash": "68c54ecbd3e3",
+ "version": 1,
+ "generatedAt": "2026-12-05T12:10:46.530Z"
+}

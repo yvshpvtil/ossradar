@@ -1,0 +1,12 @@
+{
+ "fullName": "GuqierMcl/MailX",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.",
+ "extractor": "heuristic",
+ "readmeHash": "28a9554cca14",
+ "version": 1,
+ "generatedAt": "2026-12-05T12:10:46.825Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "yungSNAT/reformed-agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install local/reformed/hermes-agent-ultra",
+ "source": "readme",
+ "readmeSummary": "Install · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentation · Development ·…",
+ "extractor": "heuristic",
+ "readmeHash": "2fbccb7c187f",
+ "version": 1,
+ "generatedAt": "2026-12-05T12:10:46.605Z"
+}
