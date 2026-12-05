@@ -1,0 +1,12 @@
+{
+ "fullName": "datamllab/LoopTitan",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "uv pip install 'torch==2.14.0' --index-url https://download.pytorch.org/whl/cpu",
+ "source": "readme",
+ "readmeSummary": "Open PyTorch infrastructure for looped mixture-of-experts (MoE) language models.",
+ "extractor": "heuristic",
+ "readmeHash": "2995253eed3d",
+ "version": 1,
+ "generatedAt": "2026-12-05T20:41:00.416Z"
+}

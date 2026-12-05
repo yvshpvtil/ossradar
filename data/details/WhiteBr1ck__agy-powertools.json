@@ -1,0 +1,12 @@
+{
+ "fullName": "WhiteBr1ck/agy-powertools",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Powertools 提供 稳定版（Stable） 与 测试版（Beta） 两条更新渠道，两者共用同一份本地配置与历史数据。",
+ "extractor": "heuristic",
+ "readmeHash": "74fdf174d985",
+ "version": 1,
+ "generatedAt": "2026-12-05T20:41:00.271Z"
+}

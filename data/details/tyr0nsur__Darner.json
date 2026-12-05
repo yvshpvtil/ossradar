@@ -1,0 +1,12 @@
+{
+ "fullName": "tyr0nsur/Darner",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Darner is an emulator for Xbox Series X|S games on Windows PCs. It runs a game's own code natively and emulates the console's system…",
+ "extractor": "heuristic",
+ "readmeHash": "01e5e3d346e0",
+ "version": 1,
+ "generatedAt": "2026-12-05T20:41:00.198Z"
+}

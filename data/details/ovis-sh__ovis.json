@@ -1,0 +1,16 @@
+{
+ "fullName": "ovis-sh/ovis",
+ "whoItsFor": null,
+ "useCases": [
+  "Agents as a chat. Claude Code, Codex and more, with a turn's commands and edits folded into one line.",
+  "Answers with a tap. Approvals and questions arrive as cards.",
+  "Push alerts. Even with the app closed."
+ ],
+ "installCommand": "curl -fsSL https://ovis.sh/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Ovis runs on the computer where your agents work, and your phone or any browser connects to it.",
+ "extractor": "heuristic",
+ "readmeHash": "607d46f7d8da",
+ "version": 1,
+ "generatedAt": "2026-12-05T20:41:00.361Z"
+}
