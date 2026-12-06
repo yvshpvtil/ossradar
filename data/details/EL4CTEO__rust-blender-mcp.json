@@ -1,0 +1,12 @@
+{
+ "fullName": "EL4CTEO/rust-blender-mcp",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g @el4cteo/rust-blender-mcp   # or: cargo install rust-blender-mcp",
+ "source": "readme",
+ "readmeSummary": "Measured against mcp-for-blender 2.4.1 with both servers on the same Blender 5.3 (Windows 11). Reproduce it with docs/bench.mjs.",
+ "extractor": "heuristic",
+ "readmeHash": "29518529a25b",
+ "version": 1,
+ "generatedAt": "2026-12-06T02:26:50.962Z"
+}

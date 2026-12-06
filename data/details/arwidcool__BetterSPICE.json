@@ -1,0 +1,12 @@
+{
+ "fullName": "arwidcool/BetterSPICE",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "In BetterSPICE the circuit runs from the moment it has a source and a ground.",
+ "extractor": "heuristic",
+ "readmeHash": "ac39531f07d1",
+ "version": 1,
+ "generatedAt": "2026-12-06T02:26:50.968Z"
+}
