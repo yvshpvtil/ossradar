@@ -1,0 +1,12 @@
+{
+ "fullName": "HKUDS/Game-Anything",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "English · 简体中文",
+ "extractor": "heuristic",
+ "readmeHash": "c50eb13a1121",
+ "version": 1,
+ "generatedAt": "2026-12-06T20:42:14.598Z"
+}

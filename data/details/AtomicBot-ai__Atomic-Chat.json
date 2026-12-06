@@ -1,0 +1,16 @@
+{
+ "fullName": "AtomicBot-ai/Atomic-Chat",
+ "whoItsFor": null,
+ "useCases": [
+  "Run open-weight LLMs locally from HuggingFace — Llama, Gemma, Qwen, Mistral, Phi, and others",
+  "Multi-Token Prediction (MTP) speculative decoding — 30–70% throughput boost on supported models, up to 3× on Gemma 4",
+  "DFlash block-diffusion decoding — up to 6× faster on Qwen 3.6, Gemma 4, Kimi K2.5"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Local AI app and inference engine for agents. Run open-weight LLMs locally — private, on your machine.",
+ "extractor": "heuristic",
+ "readmeHash": "95c1ad94080e",
+ "version": 1,
+ "generatedAt": "2026-12-06T20:42:14.610Z"
+}

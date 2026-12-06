@@ -1,0 +1,12 @@
+{
+ "fullName": "ducaale/xh",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -sfL https://raw.githubusercontent.com/ducaale/xh/master/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "xh is a friendly and fast tool for sending HTTP requests. It reimplements as much as possible of HTTPie's excellent design…",
+ "extractor": "heuristic",
+ "readmeHash": "61760af82f29",
+ "version": 1,
+ "generatedAt": "2026-12-06T20:42:14.754Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "mrnote-ai/MRNote",
+ "whoItsFor": null,
+ "useCases": [
+  "Put pages, files and live editor windows on an infinite canvas next to ink, shapes, sticky notes and SmartArt. A Word document, a spreadshee",
+  "Documents, spreadsheets, presentations, PDF and code, built to open and save real Word, Excel and PowerPoint files the way Microsoft Office ",
+  "Tables with typed properties and table, board, calendar, timeline, gallery and list views, forms, relations and automations. Plans, events a"
+ ],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "MRNote is an all-in-one AI workspace, built on open-source editors, for the building blocks of real work: notes and wikis, an edgeless…",
+ "extractor": "heuristic",
+ "readmeHash": "3088bfa958ac",
+ "version": 1,
+ "generatedAt": "2026-12-06T20:42:14.575Z"
+}

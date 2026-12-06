@@ -1,0 +1,12 @@
+{
+ "fullName": "thetahealth/ironm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh   # skip if you already have uv; reopen the terminal afterwards",
+ "source": "readme",
+ "readmeSummary": "The AI fitness coach that sees all your data",
+ "extractor": "heuristic",
+ "readmeHash": "8c24c5fd975f",
+ "version": 1,
+ "generatedAt": "2026-12-06T20:42:14.608Z"
+}
