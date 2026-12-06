@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: PageProps<"/trending/[slug]">
   return {
     title: l.title,
     description,
-    alternates: { ...pageAlternates(url), types: { ...RSS_ALTERNATE, "text/markdown": [{ url: `${url}.md`, title: `${l.title} (Markdown)` }] } },
+    alternates: { ...pageAlternates(url), types: { ...RSS_ALTERNATE, "text/markdown": [{ url: `${url}.md`, title: `${l.title} (Markdown)` }], ...(l.slug === "new-ai-repos" ? { "application/json": [{ url: "/api/v1/new", title: `${l.title} (JSON)` }] } : {}) } },
     // Images come from ./opengraph-image (a per-view card), so the generic site image is left out here.
     openGraph: { siteName: ogDefaults.siteName, locale: ogDefaults.locale, type: ogDefaults.type, title: l.title, description, url },
     twitter: { ...twitterDefaults, title: l.title, description },

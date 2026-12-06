@@ -61,6 +61,7 @@ export function trendingMarkdown(l: Landing): string {
     "",
     "## More",
     "",
+    ...(l.slug === "new-ai-repos" ? [`- This list as JSON (top 100, with creation date and age in days): ${SITE.url}/api/v1/new`] : []),
     `- Live leaderboard: ${SITE.url}/ (also ${SITE.url}/llms.txt and ${SITE.url}/api/v1/trending)`,
     "",
     `Free to cite with a link back to ${page}.`,

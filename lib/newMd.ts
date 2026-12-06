@@ -53,7 +53,7 @@ export function newReposMarkdown(): string {
     "",
     "## More",
     "",
-    `- New repos rising (ranked by star gain): ${SITE.url}/trending/new-ai-repos.md`,
+    `- New repos rising (ranked by star gain): ${SITE.url}/trending/new-ai-repos.md (JSON: ${SITE.url}/api/v1/new)`,
     `- Trending this week: ${SITE.url}/trending/ai-repos-this-week.md`,
     `- Hacker News: ${SITE.url}/hacker-news.md`,
     `- Live leaderboard: ${SITE.url}/ (also ${SITE.url}/llms.txt and ${SITE.url}/api/v1/trending)`,

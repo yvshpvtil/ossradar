@@ -171,6 +171,7 @@ export function datasetLd(o: { dateModified: string; repoCount: number; firstDay
     variableMeasured: ["stars gained in the last 24 hours", "stars gained in the last 7 days", "total stars", "forks"],
     distribution: [
       { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/trending"), name: "Top 100 repos by 24-hour star gain (JSON)" },
+      { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/new"), name: "Brand-new repos (created in the last 30 days) by 7-day star gain (JSON)" },
       { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/daily"), name: "Daily top 25 history: every archived day, each at /api/v1/daily/{YYYY-MM-DD} (JSON)" },
       { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/weekly"), name: "Weekly top 25 history by ISO week, each at /api/v1/weekly/{YYYY-Www} (JSON)" },
       { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: abs("/api/v1/monthly"), name: "Monthly top 25 history, each at /api/v1/monthly/{YYYY-MM} (JSON)" },

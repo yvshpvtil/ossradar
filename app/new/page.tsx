@@ -34,7 +34,7 @@ export function generateMetadata(): Metadata {
   return {
     title,
     description,
-    alternates: { ...pageAlternates("/new"), types: { ...RSS_ALTERNATE, "text/markdown": [{ url: "/new.md", title: `${title} (Markdown)` }] } },
+    alternates: { ...pageAlternates("/new"), types: { ...RSS_ALTERNATE, "text/markdown": [{ url: "/new.md", title: `${title} (Markdown)` }], "application/json": [{ url: "/api/v1/new", title: "New repos from the last 30 days by 7-day star gain (JSON)" }] } },
     openGraph: { siteName: ogDefaults.siteName, locale: ogDefaults.locale, type: ogDefaults.type, title, description, url: "/new" },
     twitter: { ...twitterDefaults, title, description },
   };

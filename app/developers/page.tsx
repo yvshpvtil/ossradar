@@ -97,6 +97,13 @@ export default function DevelopersPage() {
             onward). Index: <a className="font-mono underline" href={`${API_PATH}/yearly`}>/api/v1/yearly</a>.
           </li>
           <li>
+            <a className="font-mono underline" href={`${API_PATH}/new`}>GET /api/v1/new</a>: brand-new repos, i.e. tracked repos created on GitHub in the
+            last 30 days, top 100 by stars gained in the last 7 days (the list on <Link className="underline" href="/trending/new-ai-repos">new AI repos</Link>),
+            each with <span className="font-mono">createdAt</span> and <span className="font-mono">ageDays</span>, plus{" "}
+            <span className="font-mono">launchDays</span> (how many tracked repos launched each day). GitHub search can filter by creation date but cannot
+            sort by star velocity.
+          </li>
+          <li>
             <span className="font-mono">GET /api/v1/category/{"{slug}"}</span>, <span className="font-mono">/api/v1/topic/{"{slug}"}</span> and{" "}
             <span className="font-mono">/api/v1/language/{"{slug}"}</span>: one hub&apos;s top 100 tracked repos by stars gained in the last 7 days (for example{" "}
             <a className="font-mono underline" href={`${API_PATH}/category/mcp`}>/api/v1/category/mcp</a>,{" "}

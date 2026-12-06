@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 /**
  * OpenAPI 3.1 description of the free public JSON API, so agent frameworks, custom GPT actions and
- * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name}, the category/topic/language hubs and the dated /api/v1/daily, /weekly, /monthly, /yearly history without
+ * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name}, /api/v1/new, the category/topic/language hubs and the dated /api/v1/daily, /weekly, /monthly, /yearly history without
  * reverse-engineering the responses. Static (regenerated each deploy, i.e. hourly).
  * GET /api/v1/openapi.json
  */
@@ -261,6 +261,22 @@ export function GET() {
               months: { type: "array", items: { type: "object", properties: { month: str, label: str, complete: { type: "boolean" }, apiUrl: str, top3: { type: "array", items: { type: "object", properties: { fullName: str, starsGained: num } } } } } },
             }),
             "404": notArchived,
+          },
+        },
+      },
+      "/api/v1/new": {
+        get: {
+          operationId: "getNewRepos",
+          summary: "Brand-new repos: tracked repos created on GitHub in the last 30 days, top 100 by stars gained in the last 7 days",
+          description: "Same list as /trending/new-ai-repos, with each repo's GitHub creation date and age in days, plus how many tracked repos launched on each day.",
+          responses: {
+            "200": ok("New repos", {
+              ...envelope, windowDays: num, rankedBy: str, pageUrl: { ...str, format: "uri" }, markdownUrl: { ...str, format: "uri" }, byLaunchDayUrl: { ...str, format: "uri" }, note: str,
+              trackedNewRepos: { ...num, description: "Tracked repos created in the window" }, starsGained7d: { ...num, description: "Their combined 7-day gain" },
+              launchDays: { type: "array", items: { type: "object", properties: { day: { ...str, format: "date" }, repos: num } } },
+              count: num,
+              repos: { type: "array", items: { type: "object", properties: { rank: num, ...baseRepo, summary: { ...nstr, description: "Short English one-liner" }, ageDays: { ...num, description: "Whole days since the repo was created on GitHub" } } } },
+            }),
           },
         },
       },
