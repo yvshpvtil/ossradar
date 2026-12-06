@@ -25,13 +25,17 @@ export const BLOCKED_REPOS = new Set<string>([
   // MCP addon" whose only artifact is a Windows x64 download from releases/latest. Both reached the daily top 10.
   "rinbayconra1977/mit-institute-free-ai-api",
   "okimesem1983/blender-ai-mcp-addon",
+  // Dec 6 2026: README-only "extended community fork" of pingdotgg/t3code whose releases hold a Setup-x64.exe and a
+  // portable zip; 8 KB repo, 208 stars / 54 forks in 2 days. Its account was registered on Nov 21 within 40 minutes
+  // of the two Dec 5 twin accounts above, so all three owners are blocked (11-12 repos each, same campaign).
+  "beingmogutter/t3code-extended",
   "eternity4719/howtolivebetter", // Chinese life-advice guide
   // Nov 26 2026: no source code, no releases, a 2-day-old single-repo account, 20 stuffed agent-* topics and a
   // "Status: Working / Windows 10|11" badge row pointing at a github.io download page for Postman's proprietary agent.
   "lukcla3889/postman-agent",
 ]);
 
-export const BLOCKED_OWNERS = new Set<string>([]);
+export const BLOCKED_OWNERS = new Set<string>(["oiltheexemplify", "onyxoacolander", "beingmogutter"]);
 
 const OFF_TOPIC_TOPICS = new Set([
   "life", "life-advice", "lifestyle", "self-help", "personal-finance-guide", "health", "medicine",
