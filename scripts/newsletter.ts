@@ -15,6 +15,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { cleanBlurb, readmeBlurb, repoBlurb } from "../lib/blurb";
 import { getActiveSponsor } from "../lib/sponsors";
+import { isOffTopic, starFarmNames } from "../lib/blocklist";
 
 type Repo = {
   fullName: string; owner: string; name?: string; topics?: string[]; url: string; description?: string; oneLiner?: string;
@@ -27,7 +28,11 @@ const SITE = "https://ossradar.net";
 const TOP = Number(process.env.NEWSLETTER_TOP ?? 10);
 /** First issue went out 2026-10-14; the issue number counts days from there. */
 const FIRST_ISSUE = "2026-10-14";
-const data = JSON.parse(readFileSync("data/repos.json", "utf8")) as { snapshotDate: string; generatedAt: string; repos: Repo[] };
+const raw = JSON.parse(readFileSync("data/repos.json", "utf8")) as { snapshotDate: string; generatedAt: string; repos: Repo[] };
+// Same drops as the site (lib/data.ts isDropped): collect.ts already filters, but a repo blocked after the last
+// collect (Dec 6 2026: an MIT-impersonating `irm | iex` dropper at #8) would otherwise still go out by email.
+const farm = starFarmNames(raw.repos as unknown as Parameters<typeof starFarmNames>[0]);
+const data = { ...raw, repos: raw.repos.filter((r) => !farm.has(r.fullName.toLowerCase()) && !isOffTopic(r as unknown as Parameters<typeof isOffTopic>[0])) };
 const mentions = (() => {
   try { return (JSON.parse(readFileSync("data/mentions.json", "utf8")) as { repos: Record<string, Mention> }).repos; } catch { return {} as Record<string, Mention>; }
 })();
