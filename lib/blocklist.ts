@@ -14,6 +14,11 @@ export const BLOCKED_REPOS = new Set<string>([
   "forcecarpenterhearth/freellmapi-hub",
   "scarletdonorhovel/kiri-agent-extended",
   "citychampionboutique/orca-community",
+  // Dec 6 2026: next wave of the same campaign, this time new "for Windows" apps (crypto signal bot, image upscaler)
+  // from two 2-week-old accounts, created in the same second with 180/179 stars and 87/87 forks; the README's release
+  // badge points at a third account's releases/latest. Also caught by the twin rule in starFarmNames.
+  "oiltheexemplify/ai-crypto-signals",
+  "onyxoacolander/ai-image-upscaler",
   "eternity4719/howtolivebetter", // Chinese life-advice guide
   // Nov 26 2026: no source code, no releases, a 2-day-old single-repo account, 20 stuffed agent-* topics and a
   // "Status: Working / Windows 10|11" badge row pointing at a github.io download page for Postman's proprietary agent.
@@ -99,6 +104,10 @@ const FARM_MIN_STARS = 200;
 const CLONE_MIN_OWNERS = 3;
 /** A fork wave: this many repos from the same week with forks >= half their stars and near-identical stars and forks. */
 const FORK_WAVE_MIN = 3;
+/** Twin lures: repos from different owners created within this many ms of each other with near-identical stars and forks. */
+const TWIN_WINDOW_MS = 120_000;
+const TWIN_MIN_STARS = 100;
+const TWIN_MIN_FORKS = 10;
 
 /**
  * Bot-starred lure campaigns: dozens of throwaway repos created the same day, each with 0-1 forks
@@ -141,6 +150,20 @@ export function starFarmNames(repos: { fullName: string; createdAt?: string | nu
       (b) => Math.abs(b.stars - a.stars) <= FARM_STAR_SPREAD && Math.abs(b.forks - a.forks) <= FARM_STAR_SPREAD && Math.abs(b.t - a.t) <= 7 * 864e5,
     );
     if (near.length >= FORK_WAVE_MIN) for (const b of near) out.add(b.name);
+  }
+  // Twin lures (Dec 6 2026): the fork-wave campaign shrank to pairs under 200 stars (180/87 and 179/87, both
+  // created at 05:53:18Z by different 2-week-old accounts). Two unrelated owners creating repos within the same
+  // two minutes that then gain the same stars AND forks (within a few) only happens when one bot batch drives both.
+  const twins = repos
+    .filter((r) => r.createdAt && r.stars >= TWIN_MIN_STARS && (r.forks ?? 0) >= TWIN_MIN_FORKS)
+    .map((r) => ({ name: r.fullName.toLowerCase(), owner: r.fullName.toLowerCase().split("/")[0], stars: r.stars, forks: r.forks ?? 0, t: Date.parse(r.createdAt!) }));
+  for (const a of twins) {
+    for (const b of twins) {
+      if (a.owner !== b.owner && Math.abs(a.t - b.t) <= TWIN_WINDOW_MS && Math.abs(a.stars - b.stars) <= FARM_STAR_SPREAD && Math.abs(a.forks - b.forks) <= FARM_STAR_SPREAD) {
+        out.add(a.name);
+        out.add(b.name);
+      }
+    }
   }
   for (const list of byDay.values()) {
     list.sort((a, b) => a.stars - b.stars);
