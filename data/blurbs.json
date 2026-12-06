@@ -305,6 +305,12 @@
   "source": "manual translation",
   "generatedAt": "2026-10-25T20:58:57.867Z"
  },
+ "WhiteBr1ck/agy-powertools": {
+  "text": "A plugin that enhances the Antigravity 2.0 interface: Chinese localization, a compact Codex-style layout with progress reports, context and cache monitoring, session branching and a local usage panel.",
+  "basis": "c850784bd196",
+  "source": "manual",
+  "generatedAt": "2026-12-06T02:42:52.000Z"
+ },
  "XRayLau1/maitaiyi": {
   "text": "A 12-question quiz that finds your McDonald's taste type and issues a mock diagnosis with a meal prescription.",
   "basis": "12bbd0972389",
