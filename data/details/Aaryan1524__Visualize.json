@@ -1,0 +1,12 @@
+{
+ "fullName": "Aaryan1524/Visualize",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "One preview per lesson. Select a linked figure to open its interactive lesson.",
+ "extractor": "heuristic",
+ "readmeHash": "8c9295a5431f",
+ "version": 1,
+ "generatedAt": "2026-12-06T12:07:31.539Z"
+}

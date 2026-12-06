@@ -1,0 +1,12 @@
+{
+ "fullName": "czg86389-hub/muse2api",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "将 muse.ai 网页端的前沿多模态能力逆向工程封装为标准的 OpenAI 兼容 RESTful API。通过无头浏览器 CDP 协议穿透、热备 WebSocket 隧道复用与动态 Session 管理，原生支持文本对话（23…",
+ "extractor": "heuristic",
+ "readmeHash": "3b439b5822c6",
+ "version": 1,
+ "generatedAt": "2026-12-06T12:07:31.565Z"
+}

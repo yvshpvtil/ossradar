@@ -1,0 +1,12 @@
+{
+ "fullName": "ibelick/skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add ibelick/skills",
+ "source": "readme",
+ "readmeSummary": "From a local checkout, run npx skills add . in the repo root.",
+ "extractor": "heuristic",
+ "readmeHash": "3980f501e3e5",
+ "version": 1,
+ "generatedAt": "2026-12-06T12:07:31.492Z"
+}

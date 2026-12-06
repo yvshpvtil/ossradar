@@ -1,0 +1,12 @@
+{
+ "fullName": "zheznanohana/nekodrop",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Intel AX211（v2.4.1+，AX210 家族 A-MPDU 聚合修复后）电脑 → iPhone 社区实测 约 20–58 MB/s（此前 0.3–4 MB/s，见 #133）。",
+ "extractor": "heuristic",
+ "readmeHash": "1f17bd0a2d4d",
+ "version": 1,
+ "generatedAt": "2026-12-06T12:07:31.527Z"
+}
