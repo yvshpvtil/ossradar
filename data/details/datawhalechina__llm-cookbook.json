@@ -1,0 +1,12 @@
+{
+ "fullName": "datawhalechina/llm-cookbook",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "本项目是一个面向开发者的大模型手册，针对国内开发者的实际需求，主打 LLM 全方位入门实践。本项目基于吴恩达老师大模型系列课程内容，对原课程内容进行筛选、翻译、复现和调优，覆盖从 Prompt Engineering 到 RAG…",
+ "extractor": "heuristic",
+ "readmeHash": "5fe8e191646e",
+ "version": 1,
+ "generatedAt": "2026-12-07T13:45:03.438Z"
+}

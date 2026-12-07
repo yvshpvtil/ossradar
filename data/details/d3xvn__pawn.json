@@ -1,0 +1,12 @@
+{
+ "fullName": "d3xvn/pawn",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A 0.94M-parameter chess transformer that plays without search: one forward pass per move, no tree search, no lookahead.",
+ "extractor": "heuristic",
+ "readmeHash": "0363c1884222",
+ "version": 1,
+ "generatedAt": "2026-12-07T13:45:03.168Z"
+}

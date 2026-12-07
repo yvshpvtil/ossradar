@@ -1,0 +1,12 @@
+{
+ "fullName": "sarvarbekabdupattoyev/dictator-win",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Dictator is a free, open-source AI agent for Windows. Ask it to work with desktop apps, Chrome and files, summarize a Telegram chat, or run…",
+ "extractor": "heuristic",
+ "readmeHash": "e6ed20f8f1f0",
+ "version": 1,
+ "generatedAt": "2026-12-07T13:45:03.127Z"
+}

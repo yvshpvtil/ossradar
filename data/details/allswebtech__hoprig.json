@@ -1,0 +1,16 @@
+{
+ "fullName": "allswebtech/hoprig",
+ "whoItsFor": null,
+ "useCases": [
+  "A chat is the way to code. One tap on a project opens a chat with its coding tool: Claude Code, or OpenCode as a second one. Replies as they",
+  "One AI brain for both tools. The same working rules, skills and memory, kept in one git repository and linked into each coding tool.",
+  "Sessions carry on at a usage limit. Subscriptions, API keys and gateways are all \"providers\". A session belongs to its folder, not to a prov"
+ ],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/allswebtech/hoprig/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Windows: press the Windows key, type PowerShell, press Enter, paste this line and press Enter.",
+ "extractor": "heuristic",
+ "readmeHash": "14acf3eab21e",
+ "version": 1,
+ "generatedAt": "2026-12-07T13:45:03.512Z"
+}

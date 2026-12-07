@@ -1,0 +1,12 @@
+{
+ "fullName": "osmates/osmates",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install autoconf automake libtool meson ninja cmake pkgconf python@3.14 llvm spirv-llvm-translator spirv-tools",
+ "source": "readme",
+ "readmeSummary": "Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them.",
+ "extractor": "heuristic",
+ "readmeHash": "4158c66c8bc4",
+ "version": 1,
+ "generatedAt": "2026-12-07T13:45:03.509Z"
+}

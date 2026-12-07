@@ -1,0 +1,16 @@
+{
+ "fullName": "wrong-nebula/sculta",
+ "whoItsFor": null,
+ "useCases": [
+  "Declarative `Sculta-Pipe` Language: Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top",
+  "Fast, Watertight Pure-Rust Kernel: Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans ",
+  "Spatial Constraints, Feature Queries & Deterministic Craftsmanship Lint: Relational placement (`| on(base)`, `| align(axis, min|center|max, "
+ ],
+ "installCommand": "npx -y sculta eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
+ "source": "readme",
+ "readmeSummary": "A 1.7 MB native / 0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.",
+ "extractor": "heuristic",
+ "readmeHash": "8662091b3df2",
+ "version": 1,
+ "generatedAt": "2026-12-07T13:45:03.136Z"
+}

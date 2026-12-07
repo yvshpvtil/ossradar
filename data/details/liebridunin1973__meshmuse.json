@@ -1,0 +1,12 @@
+{
+ "fullName": "liebridunin1973/meshmuse",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The release bundle targets Windows x64 with Blender 4.2 or later. Keep Blender open while you work with the Muse tab or with an external AI…",
+ "extractor": "heuristic",
+ "readmeHash": "6b2f3e8180e2",
+ "version": 1,
+ "generatedAt": "2026-12-07T13:45:03.131Z"
+}
