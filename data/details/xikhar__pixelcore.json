@@ -1,0 +1,12 @@
+{
+ "fullName": "xikhar/pixelcore",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add xikhar/pixelcore            # into the current project",
+ "source": "readme",
+ "readmeSummary": "An Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI screens and animated…",
+ "extractor": "heuristic",
+ "readmeHash": "32a1d6a97903",
+ "version": 1,
+ "generatedAt": "2026-12-07T02:40:29.378Z"
+}
