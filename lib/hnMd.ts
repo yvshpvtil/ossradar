@@ -57,6 +57,7 @@ export function hackerNewsMarkdown(): string {
     "",
     "## More",
     "",
+    `- This list as JSON (HN story, points, comments, stars, 7-day gain): ${SITE.url}/api/v1/hacker-news`,
     `- Trending this week: ${SITE.url}/trending/ai-repos-this-week.md`,
     `- New repos rising: ${SITE.url}/trending/new-ai-repos.md`,
     `- By category: ${SITE.url}/category/{slug}.md (e.g. ${SITE.url}/category/mcp.md)`,

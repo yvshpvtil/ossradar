@@ -22,3 +22,8 @@ export function getRecentHn(days = 30, now = Date.now()): { fullName: string; m:
     .sort((a, b) => b[1].top!.points - a[1].top!.points)
     .map(([fullName, m]) => ({ fullName, m }));
 }
+
+/** When the HN mentions file was last refreshed (ISO). */
+export function hnUpdatedAt(): string {
+  return file.updatedAt;
+}

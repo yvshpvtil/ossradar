@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 /**
  * OpenAPI 3.1 description of the free public JSON API, so agent frameworks, custom GPT actions and
- * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name}, /api/v1/new, the category/topic/language hubs and the dated /api/v1/daily, /weekly, /monthly, /yearly history without
+ * API directories can discover and call /api/v1/trending, /api/v1/repo/{owner}/{name}, /api/v1/new, /api/v1/hacker-news, the category/topic/language hubs and the dated /api/v1/daily, /weekly, /monthly, /yearly history without
  * reverse-engineering the responses. Static (regenerated each deploy, i.e. hourly).
  * GET /api/v1/openapi.json
  */
@@ -276,6 +276,25 @@ export function GET() {
               launchDays: { type: "array", items: { type: "object", properties: { day: { ...str, format: "date" }, repos: num } } },
               count: num,
               repos: { type: "array", items: { type: "object", properties: { rank: num, ...baseRepo, summary: { ...nstr, description: "Short English one-liner" }, ageDays: { ...num, description: "Whole days since the repo was created on GitHub" } } } },
+            }),
+          },
+        },
+      },
+      "/api/v1/hacker-news": {
+        get: {
+          operationId: "getHackerNewsRepos",
+          summary: "Tracked GitHub repos posted to Hacker News in the last 30 days, ranked by their top story's points",
+          description: "Same list as /hacker-news: each repo's most-upvoted HN story (id, title, link, points, comments, date, Show HN flag, how many HN stories link the repo) plus its GitHub stars and 7-day/24h star gains.",
+          responses: {
+            "200": ok("Repos on Hacker News", {
+              ...envelope, hnCheckedAt: str, windowDays: num, rankedBy: str, pageUrl: { ...str, format: "uri" }, markdownUrl: { ...str, format: "uri" }, note: str,
+              count: num, showHnCount: num,
+              mostDiscussed: { type: ["object", "null"], properties: { fullName: str, comments: num, hnUrl: { ...str, format: "uri" } } },
+              repos: { type: "array", items: { type: "object", properties: {
+                rank: num,
+                hn: { type: "object", properties: { id: str, title: str, url: { ...str, format: "uri" }, points: num, comments: num, postedAt: { ...str, format: "date" }, showHn: { type: "boolean" }, storiesLinkingRepo: num, totalPoints: num } },
+                ...baseRepo, summary: { ...nstr, description: "Short English one-liner" }, apiUrl: { ...str, format: "uri" },
+              } } },
             }),
           },
         },

@@ -104,6 +104,12 @@ export default function DevelopersPage() {
             sort by star velocity.
           </li>
           <li>
+            <a className="font-mono underline" href={`${API_PATH}/hacker-news`}>GET /api/v1/hacker-news</a>: tracked repos posted to Hacker News in the last
+            30 days, ranked by their top story&apos;s points (the list on <Link className="underline" href="/hacker-news">Hacker News</Link>), each with the
+            HN story (title, link, points, comments, date, Show HN flag) and the repo&apos;s stars and 7-day and 24-hour star gains. The HN Algolia API has no
+            GitHub star data and GitHub has no HN data; this joins them.
+          </li>
+          <li>
             <span className="font-mono">GET /api/v1/category/{"{slug}"}</span>, <span className="font-mono">/api/v1/topic/{"{slug}"}</span> and{" "}
             <span className="font-mono">/api/v1/language/{"{slug}"}</span>: one hub&apos;s top 100 tracked repos by stars gained in the last 7 days (for example{" "}
             <a className="font-mono underline" href={`${API_PATH}/category/mcp`}>/api/v1/category/mcp</a>,{" "}

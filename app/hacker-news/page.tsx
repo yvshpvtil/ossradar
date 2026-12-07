@@ -43,7 +43,7 @@ export function generateMetadata(): Metadata {
   const title = TITLE;
   const socialTitle = `GitHub repos trending on Hacker News: ${n} open-source projects this month`;
   const description = hnSnippet(n);
-  return { title, description, alternates: { ...pageAlternates("/hacker-news"), types: { ...RSS_ALTERNATE, "text/markdown": [{ url: "/hacker-news.md", title: `${TITLE} (Markdown)` }] } }, openGraph: { siteName: ogDefaults.siteName, locale: ogDefaults.locale, type: ogDefaults.type, title: socialTitle, description, url: "/hacker-news" }, twitter: { ...twitterDefaults, title: socialTitle, description } };
+  return { title, description, alternates: { ...pageAlternates("/hacker-news"), types: { ...RSS_ALTERNATE, "text/markdown": [{ url: "/hacker-news.md", title: `${TITLE} (Markdown)` }], "application/json": [{ url: "/api/v1/hacker-news", title: "Repos on Hacker News in the last 30 days with star growth (JSON)" }] } }, openGraph: { siteName: ogDefaults.siteName, locale: ogDefaults.locale, type: ogDefaults.type, title: socialTitle, description, url: "/hacker-news" }, twitter: { ...twitterDefaults, title: socialTitle, description } };
 }
 
 export default function HackerNewsPage() {
