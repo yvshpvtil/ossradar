@@ -1,0 +1,12 @@
+{
+ "fullName": "morajabi/poo",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL poo.morajabi.com/install | sh",
+ "source": "readme",
+ "readmeSummary": "I got tired of agents getting stuck on \"out of disk space\" while I had 50 GB of unused worktrees and duplicate builds.",
+ "extractor": "heuristic",
+ "readmeHash": "ad7a0d071fbb",
+ "version": 1,
+ "generatedAt": "2026-12-07T02:25:12.526Z"
+}
