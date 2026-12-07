@@ -234,10 +234,10 @@
   "generatedAt": "2026-10-14T05:12:42.420Z"
  },
  "Minglink/dsh-jailbreak-workflow": {
-  "text": "A visual workflow plugin for DeepSeek Harness that turns a canvas into plan prompts for LLM red-teaming and safety research.",
-  "basis": "a8f8cf178f30",
+  "text": "A visual canvas workflow plugin for DeepSeek Harness, Claude Code, Codex and other AI coding hosts that builds and scores jailbreak prompts for LLM red-teaming and safety research.",
+  "basis": "c2be78e1e40f",
   "source": "manual translation",
-  "generatedAt": "2026-11-25T02:24:31.000Z"
+  "generatedAt": "2026-12-07T02:21:52.060Z"
  },
  "MiniMax-AI/MiniMax-H3": {
   "text": "Agent skills for MiniMax H3, including a prompt-writing guide and eight style-specific video generation skills.",
@@ -815,6 +815,12 @@
   "source": "manual translation",
   "generatedAt": "2026-11-21T02:20:34.626Z"
  },
+ "mrnote-ai/MRNote": {
+  "text": "An AI workspace that combines notes, whiteboard drawing, planning and real Word, Excel, PowerPoint and PDF editing in one collaborative app, positioned as an open alternative to Notion, Miro and Office.",
+  "basis": "4871e441bd1d",
+  "source": "manual translation",
+  "generatedAt": "2026-12-07T02:21:52.060Z"
+ },
  "omdsh-dev/DSH-better-sidebar": {
   "text": "Extensible sidebar for DeepSeek Harness: files, terminal, side chat, Git and subagents.",
   "basis": "67fbf77357e4",
@@ -1078,6 +1084,12 @@
   "basis": "f145746f6e38",
   "source": "manual translation",
   "generatedAt": "2026-11-24T02:26:51.000Z"
+ },
+ "zheznanohana/nekodrop": {
+  "text": "Native AirDrop send and receive on Windows using a laptop's built-in Intel, Realtek or MediaTek Wi-Fi card, with normal Wi-Fi kept online and no dongle, VM or Mac needed.",
+  "basis": "fd82e93b8a77",
+  "source": "manual translation",
+  "generatedAt": "2026-12-07T02:21:52.059Z"
  },
  "zhu1090093659/dsh-web": {
   "text": "Plugin ecosystem for the DeepSeek Harness web UI, shared through a Creative Workshop.",
