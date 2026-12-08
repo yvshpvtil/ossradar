@@ -33,9 +33,19 @@ export const BLOCKED_REPOS = new Set<string>([
   // Nov 26 2026: no source code, no releases, a 2-day-old single-repo account, 20 stuffed agent-* topics and a
   // "Status: Working / Windows 10|11" badge row pointing at a github.io download page for Postman's proprietary agent.
   "lukcla3889/postman-agent",
+  // Dec 8 2026: two more Blender lures from the same campaign as okimesem1983 (word + birth-year handles registered
+  // Nov 11 14 minutes apart, 1 repo each): README + LICENSE + docs only, the only artifact is a zip in
+  // releases/latest ("keep it as a ZIP"), 400 and 234 stars with 7 and 2 forks on the day they were created.
+  // meshmuse was #10 by 24h gain. Also caught by the year-handle rule in starFarmNames.
+  "liebridunin1973/meshmuse",
+  "onuncapca1973/patchmind-free-api-for-blender",
 ]);
 
-export const BLOCKED_OWNERS = new Set<string>(["oiltheexemplify", "onyxoacolander", "beingmogutter"]);
+export const BLOCKED_OWNERS = new Set<string>([
+  "oiltheexemplify", "onyxoacolander", "beingmogutter",
+  // Single-repo lure accounts (Dec 4 and Dec 7 Blender / "free AI API" waves); block any repo they publish next.
+  "rinbayconra1977", "okimesem1983", "liebridunin1973", "onuncapca1973",
+]);
 
 const OFF_TOPIC_TOPICS = new Set([
   "life", "life-advice", "lifestyle", "self-help", "personal-finance-guide", "health", "medicine",
@@ -118,6 +128,9 @@ const FORK_WAVE_MIN = 3;
 const TWIN_WINDOW_MS = 120_000;
 const TWIN_MIN_STARS = 100;
 const TWIN_MIN_FORKS = 10;
+/** Year-handle lures: throwaway accounts named letters + a birth year ("liebridunin1973", "okimesem1983"). */
+const YEAR_HANDLE_RE = /^[a-z]{6,}(19[5-9]\d|200\d)$/;
+const YEAR_HANDLE_MIN_STARS = 150;
 
 /**
  * Bot-starred lure campaigns: dozens of throwaway repos created the same day, each with 0-1 forks
@@ -174,6 +187,17 @@ export function starFarmNames(repos: { fullName: string; createdAt?: string | nu
         out.add(b.name);
       }
     }
+  }
+  // Year-handle waves (Nov 12, Nov 19, Dec 4, Dec 7 2026): the Blender-addon / "free AI API" campaign uses fresh
+  // single-repo accounts named letters + a birth year, README + docs repos whose only artifact is a release
+  // zip/exe, bot-starred to 150-2,300 with almost no forks (under 1 per 20 stars). Two such accounts publishing
+  // within a week of each other drop together. Over the last 80 data commits this matched only those waves
+  // (blender-ai-copilot-*, blender-ai-mcp-*, mit-institute-free-ai-api, meshmuse, patchmind) and nothing real.
+  const yearHandles = repos
+    .filter((r) => r.createdAt && r.stars >= YEAR_HANDLE_MIN_STARS && (r.forks ?? 0) * 20 <= r.stars && YEAR_HANDLE_RE.test(r.fullName.toLowerCase().split("/")[0]))
+    .map((r) => ({ name: r.fullName.toLowerCase(), owner: r.fullName.toLowerCase().split("/")[0], t: Date.parse(r.createdAt!) }));
+  for (const a of yearHandles) {
+    if (yearHandles.some((b) => b.owner !== a.owner && Math.abs(b.t - a.t) <= 7 * 864e5)) out.add(a.name);
   }
   for (const list of byDay.values()) {
     list.sort((a, b) => a.stars - b.stars);
