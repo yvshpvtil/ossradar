@@ -1,0 +1,12 @@
+{
+ "fullName": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Running a 35B MoE model on an 8 GB card. Day-to-day decode sits around 70 tok/s, reaches 80.5 tok/s with 100K tokens in context, and peaks…",
+ "extractor": "heuristic",
+ "readmeHash": "032660ba5252",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.282Z"
+}

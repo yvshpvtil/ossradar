@@ -1,0 +1,12 @@
+{
+ "fullName": "QwinkleTee/fastsh",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Run AI coding agents on Windows at Linux speed — in one standalone .exe.",
+ "extractor": "heuristic",
+ "readmeHash": "9b7bcd6f53d1",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:08.793Z"
+}

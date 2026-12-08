@@ -1,0 +1,16 @@
+{
+ "fullName": "tajirhas9/pdf2epub-ai",
+ "whoItsFor": null,
+ "useCases": [
+  "Two ways to use it — a browser app with guided setup, a queue and pause/resume, or a scriptable CLI with live progress.",
+  "Hardware-aware OCR — PaddleOCR with the CUDA build matching your NVIDIA driver (or CPU), and Apple's Vision framework on the Neural Engine o",
+  "Optional AI page review — any OpenAI-compatible vision model (llama.cpp, LM Studio, Ollama, OpenAI, Gemini, OpenRouter, DeepSeek…) compares "
+ ],
+ "installCommand": "uv tool install --python 3.11 \"pdf2epub @ git+https://github.com/tajirhas9/pdf2epub-ai\"",
+ "source": "readme",
+ "readmeSummary": "Convert PDFs (born-digital or scanned) into reflowable EPUB 3 books that read well on a phone, tablet or e-reader.",
+ "extractor": "heuristic",
+ "readmeHash": "ab02d2e8bcf3",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.258Z"
+}

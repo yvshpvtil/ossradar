@@ -1,0 +1,16 @@
+{
+ "fullName": "synvia-corp/Open-Higgsfield",
+ "whoItsFor": null,
+ "useCases": [
+  "Video: text, image and reference to video; edit, extend, upscale; motion control; remix (put the person or object from your photos into a cl",
+  "Image: text to image, edit with reference images, upscale",
+  "Camera: on the Image and Video pages, pick a camera, lens, focal length and aperture. The choice is added to the prompt that is sent; what y"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Try it online &nbsp;·&nbsp; Download &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Docs &nbsp;·&nbsp; CLI &amp; MCP",
+ "extractor": "heuristic",
+ "readmeHash": "54497ab4b6f7",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.056Z"
+}

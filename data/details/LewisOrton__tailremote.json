@@ -1,0 +1,12 @@
+{
+ "fullName": "LewisOrton/tailremote",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "0.5 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.",
+ "extractor": "heuristic",
+ "readmeHash": "56ffa0598148",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:08.797Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "onuncapca1973/patchmind-free-api-for-blender",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The release bundle targets Windows x64 with Blender 4.2 or later. Keep an internet connection while generating: the AI runs on the free…",
+ "extractor": "heuristic",
+ "readmeHash": "8ce6b2bb3ff8",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:08.788Z"
+}

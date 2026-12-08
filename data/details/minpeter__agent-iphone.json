@@ -1,0 +1,12 @@
+{
+ "fullName": "minpeter/agent-iphone",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Linux-native CLI & MCP server for controlling a physical iPhone over USB or no-root Wi-Fi CoreDevice.",
+ "extractor": "heuristic",
+ "readmeHash": "5a19f2685fd6",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.028Z"
+}

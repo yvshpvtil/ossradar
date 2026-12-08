@@ -1,0 +1,12 @@
+{
+ "fullName": "askvalet/valet",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d --name valet -p 127.0.0.1:7575:7575 \\",
+ "source": "readme",
+ "readmeSummary": "A self-hosted, open-source, AI-native homepage.",
+ "extractor": "heuristic",
+ "readmeHash": "33b0356f5539",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.474Z"
+}

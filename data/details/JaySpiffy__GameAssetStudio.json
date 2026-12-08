@@ -1,0 +1,12 @@
+{
+ "fullName": "JaySpiffy/GameAssetStudio",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Generate a character, turn it into animated sprites, and export it straight to Godot 4 or Unity — 100% locally on your own GPU (MIT license…",
+ "extractor": "heuristic",
+ "readmeHash": "949c5a58f895",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.019Z"
+}

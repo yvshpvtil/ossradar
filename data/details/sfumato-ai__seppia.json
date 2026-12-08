@@ -1,0 +1,12 @@
+{
+ "fullName": "sfumato-ai/seppia",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/sfumato-ai/seppia/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "You should not need a $30,000 datacenter GPU or a Python stack to run frontier MoEs at hardware speed.",
+ "extractor": "heuristic",
+ "readmeHash": "083b003aedae",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.399Z"
+}

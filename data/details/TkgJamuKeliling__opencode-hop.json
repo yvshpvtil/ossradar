@@ -1,0 +1,12 @@
+{
+ "fullName": "TkgJamuKeliling/opencode-hop",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://github.com/TkgJamuKeliling/opencode-hop/releases/latest/download/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "An unofficial opencode build that keeps a free-tier turn moving. It prepares a free account for you on first run and then keeps working…",
+ "extractor": "heuristic",
+ "readmeHash": "de66a9a6fd04",
+ "version": 1,
+ "generatedAt": "2026-12-08T02:31:09.052Z"
+}
