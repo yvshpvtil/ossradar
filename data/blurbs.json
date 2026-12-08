@@ -341,6 +341,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-25T02:21:43.463Z"
  },
+ "ZWD11/house-plan-designer": {
+  "text": "An agent skill that turns a floor-plan image and one sentence into a single-file, offline HTML interior designer with 2D and 3D views.",
+  "basis": "397bb71894ab",
+  "source": "manual translation",
+  "generatedAt": "2026-12-08T02:25:29.000Z"
+ },
  "ZiChuanLan/freebie-radar": {
   "text": "A self-hosted radar that collects freebies, deals and news from 100+ sources, filters fake offers with AI and pushes them to Telegram.",
   "basis": "49927952b073",
@@ -395,6 +401,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-31T02:21:35.924Z"
  },
+ "aporiafox/AI-Xue": {
+  "text": "Typst source and PDFs of a two-volume Chinese high-school textbook introducing artificial intelligence, licensed CC BY-NC-SA 4.0.",
+  "basis": "e2c4ce2b7c76",
+  "source": "manual translation",
+  "generatedAt": "2026-12-08T02:25:29.000Z"
+ },
  "ardeyouxipianyi/workbuddy2api-hub": {
   "text": "Multi-account proxy gateway that exposes Tencent WorkBuddy and CodeBuddy as OpenAI- and Anthropic-compatible APIs.",
   "basis": "68904c5459a8",
@@ -448,6 +460,12 @@
   "basis": "3a8d9364bece",
   "source": "manual",
   "generatedAt": "2026-11-18T02:26:58.776Z"
+ },
+ "bugu6601/phone-workbench": {
+  "text": "A Windows 11 desktop workbench for Android phones with a control panel, app mirroring, file transfer, notification sync and MCP tools for AI agents.",
+  "basis": "88aa9d74caa6",
+  "source": "manual translation",
+  "generatedAt": "2026-12-08T02:25:29.000Z"
  },
  "calmsprite2001/mcd-mailu": {
   "text": "A skill using McDonald's official MCP that reads your past orders and turns them into a shareable story card.",
@@ -730,6 +748,12 @@
   "basis": "fcdaae14076f",
   "source": "claude -p",
   "generatedAt": "2026-10-25T02:21:48.399Z"
+ },
+ "kuraneko1/gemini-desktop-commander-mcp": {
+  "text": "An OAuth authentication proxy and setup guide for connecting Gemini to Desktop Commander over MCP, with 30-day tokens and one-click approval.",
+  "basis": "397d46e3ea01",
+  "source": "manual translation",
+  "generatedAt": "2026-12-08T02:25:29.000Z"
  },
  "l0K1ngg/how-to-train-your-gpt-zh": {
   "text": "A Chinese edition of How to Train Your GPT: build a GPT from scratch in notebooks, covering tokenization, attention, training, inference and LoRA/QLoRA/DPO fine-tuning, with every line commented in Chinese.",
