@@ -1,0 +1,12 @@
+{
+ "fullName": "NVlabs/nanolize",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "uv tool install --python 3.12 git+https://github.com/NVlabs/nanolize.git",
+ "source": "readme",
+ "readmeSummary": "Agents write more of our code every day, and codebases bloat. Bloat is cognitive load.",
+ "extractor": "heuristic",
+ "readmeHash": "737811a3c1f6",
+ "version": 1,
+ "generatedAt": "2026-12-08T15:40:33.717Z"
+}

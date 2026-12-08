@@ -1,0 +1,12 @@
+{
+ "fullName": "chengqing198-lang/paper-ai-detector",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "中文说明 — paper-ai-detector v2.1.0 在纯 CPU 离线词盲一维流形检测引擎 HoloCadence-1D 基础上，正式合入基于 2,520 篇（210 篇 2005–2020 真实全文 × 12 种改写比例与拓扑结构、75 本期刊、6 大学科 × 5…",
+ "extractor": "heuristic",
+ "readmeHash": "85f6b266cdec",
+ "version": 1,
+ "generatedAt": "2026-12-08T15:40:33.469Z"
+}

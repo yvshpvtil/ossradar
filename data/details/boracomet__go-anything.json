@@ -1,0 +1,12 @@
+{
+ "fullName": "boracomet/go-anything",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "go install github.com/boracomet/go-anything/cmd/go-anything@latest   # needs Go 1.25+ and a C compiler",
+ "source": "readme",
+ "readmeSummary": "Or install it yourself, then run go-anything setup (adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode) and go-anything doctor…",
+ "extractor": "heuristic",
+ "readmeHash": "46a4d8ed0e26",
+ "version": 1,
+ "generatedAt": "2026-12-08T15:40:33.647Z"
+}

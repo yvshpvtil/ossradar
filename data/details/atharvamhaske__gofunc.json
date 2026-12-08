@@ -1,0 +1,12 @@
+{
+ "fullName": "atharvamhaske/gofunc",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install atharvamhaske/tap/gofunc",
+ "source": "readme",
+ "readmeSummary": "Install the CLI on macOS or Linux with Homebrew. The formula also installs Go for compiling workloads.",
+ "extractor": "heuristic",
+ "readmeHash": "db723046c0b8",
+ "version": 1,
+ "generatedAt": "2026-12-08T15:40:33.736Z"
+}

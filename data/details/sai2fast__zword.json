@@ -1,0 +1,12 @@
+{
+ "fullName": "sai2fast/zword",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "cargo install --locked --path . --bin zword --bin zword-mcp",
+ "source": "readme",
+ "readmeSummary": "Zword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code…",
+ "extractor": "heuristic",
+ "readmeHash": "510526554ec6",
+ "version": 1,
+ "generatedAt": "2026-12-08T15:40:33.424Z"
+}

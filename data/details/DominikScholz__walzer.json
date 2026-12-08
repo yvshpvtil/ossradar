@@ -1,0 +1,16 @@
+{
+ "fullName": "DominikScholz/walzer",
+ "whoItsFor": null,
+ "useCases": [
+  "Patterns: Cycle-based mini-notation and a Strudel-compatible function library (time, structure, conditions, layering, arithmetic and samplin",
+  "Harmony: scales, chord symbols (`\" \"`) voiced by Walzer's own voicing rules (open jazz voicings, rootless left hand, triads, guide tones), a",
+  "Sounds: synths (supersaw, pulse, FM, additive, noise, ZzFX), the uzu-drumkit as the default drums, a sampled grand piano, orchestral percuss"
+ ],
+ "installCommand": "npm install walzerjs",
+ "source": "readme",
+ "readmeSummary": "Most apps that want music either ship large audio files or play them through a stock General MIDI synth.",
+ "extractor": "heuristic",
+ "readmeHash": "2c299269db7b",
+ "version": 1,
+ "generatedAt": "2026-12-08T15:40:33.396Z"
+}

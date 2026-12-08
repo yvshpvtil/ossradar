@@ -1,0 +1,16 @@
+{
+ "fullName": "onekb/OpenUU",
+ "whoItsFor": null,
+ "useCases": [
+  "60 FPS hardware video and remote audio. H.264 / HEVC hardware encode and decode up to 60 FPS, with no paid tiers. 48 kHz stereo audio withou",
+  "5-layer connection fallback. Hosts on the same LAN are discovered automatically. Over the internet OpenUU tries LAN QUIC → public IPv6 / por",
+  "No server of your own required. There is no account to create, and connections work out of the box through the default public coordination a"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Most remote desktop tools show the other computer's entire screen inside one window.",
+ "extractor": "heuristic",
+ "readmeHash": "9b4101fcfd61",
+ "version": 1,
+ "generatedAt": "2026-12-08T15:40:33.373Z"
+}
