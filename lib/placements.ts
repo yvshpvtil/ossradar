@@ -39,3 +39,18 @@ export function shownPlacements(fullName: string, weeks = 3): Placement[] {
   return [...all.filter((p) => p.kind !== "week"), ...all.filter((p) => p.kind === "week").slice(0, weeks)];
 }
 
+
+/**
+ * Completed placements as plain award strings for schema.org `award` on the repo's JSON-LD
+ * ("#1 of 25 top GitHub repos by stars gained in November 2026 (OSS Radar monthly roundup, +41,200 stars)").
+ * Partial periods are left out because their ranks still move; weeks are capped at the latest 8.
+ */
+export function placementAwards(all: Placement[], weeks = 8): string[] {
+  const done = all.filter((p) => p.complete);
+  const pick = [...done.filter((p) => p.kind !== "week"), ...done.filter((p) => p.kind === "week").slice(0, weeks)];
+  const what = { year: "yearly", month: "monthly", week: "weekly" } as const;
+  return pick.map(
+    (p) =>
+      `#${p.rank} of ${p.kind === "year" ? 50 : 25} top GitHub repos by stars gained in ${p.label} (OSS Radar ${what[p.kind]} roundup, +${p.gained.toLocaleString("en-US")} stars)`,
+  );
+}

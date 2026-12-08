@@ -20,7 +20,7 @@ import { stripWhy } from "@/lib/blurb";
 import { getHourlyStars } from "@/lib/hourly";
 import { repoLastmod } from "@/lib/lastmod";
 import { getDailyAppearances } from "@/lib/daily";
-import { getPlacements, shownPlacements } from "@/lib/placements";
+import { getPlacements, placementAwards, shownPlacements } from "@/lib/placements";
 import { getHnMentions } from "@/lib/mentions";
 import { repoTopics, topicHref, topicLabel } from "@/lib/topics";
 import { isThinRepo } from "@/lib/thin";
@@ -254,7 +254,9 @@ export default async function RepoPage({ params }: PageProps<"/repo/[owner]/[nam
   const details = getDetails(repo.fullName);
   const daily = getDailyAppearances(repo.fullName);
   const placements = shownPlacements(repo.fullName);
-  const placementCount = getPlacements(repo.fullName).length;
+  const allPlacements = getPlacements(repo.fullName);
+  const placementCount = allPlacements.length;
+  const awards = placementAwards(allPlacements);
   const site = officialSite(repo.homepage, repo.owner);
   const software = {
     "@type": "SoftwareSourceCode",
@@ -289,6 +291,18 @@ export default async function RepoPage({ params }: PageProps<"/repo/[owner]/[nam
     },
     softwareVersion: releaseVersion(release?.tag, repo.name),
     license: repo.license?.spdx ? `https://spdx.org/licenses/${repo.license.spdx}.html` : undefined,
+    // Roundup placements as structured facts: `award` carries the finished ones (a completed week, month or
+    // year can't change, so "#1 in November 2026" is citable), `subjectOf` links every roundup page that
+    // features the repo, including the current partial periods. Search engines and LLM crawlers that read
+    // JSON-LD get the ranking history without parsing the page text.
+    award: awards.length ? awards : undefined,
+    subjectOf: allPlacements.length
+      ? allPlacements.slice(0, 12).map((p) => ({
+          "@type": "CollectionPage",
+          name: `Top GitHub repos by stars gained in ${p.label}`,
+          url: `${SITE.url}${p.href}`,
+        }))
+      : undefined,
   };
   // The page itself (an OSS Radar profile of the repo, rebuilt hourly) is a separate thing from the
   // repo it describes: say so, with when its numbers last changed (the same day the sitemap gives as lastmod,
