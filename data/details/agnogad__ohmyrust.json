@@ -1,0 +1,12 @@
+{
+ "fullName": "agnogad/ohmyrust",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Requires Node.js 18+. Zero runtime dependencies.",
+ "extractor": "heuristic",
+ "readmeHash": "acfc3ca611a7",
+ "version": 1,
+ "generatedAt": "2026-12-08T03:38:53.292Z"
+}
