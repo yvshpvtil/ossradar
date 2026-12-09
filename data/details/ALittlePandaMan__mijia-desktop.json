@@ -1,0 +1,12 @@
+{
+ "fullName": "ALittlePandaMan/mijia-desktop",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "米家 Desktop 是为 Xiaomi Home（Mi Home）用户开发的第三方开源米家客户端。用手机米家 App 扫码，就能在电脑上管理同一账号的家庭和设备，也可以通过内置的 MCP 服务连接 AI 助手。",
+ "extractor": "heuristic",
+ "readmeHash": "6a2518416b66",
+ "version": 1,
+ "generatedAt": "2026-12-09T15:03:19.245Z"
+}

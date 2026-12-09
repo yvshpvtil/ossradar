@@ -1,0 +1,16 @@
+{
+ "fullName": "dominikbraun/openlune",
+ "whoItsFor": null,
+ "useCases": [
+  "Shared manifest: One declarative file defines your AI setup, and developers apply it to their preferred client.",
+  "MCP provisioning: OpenLune installs MCP servers and their runtimes, and configures your client to use them.",
+  "Secrets management: Credentials stay in your OS credential store, never in the manifest or generated config."
+ ],
+ "installCommand": "curl -fsSL https://openlune.io/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Declare your instructions, agents, skills, and MCP servers in one manifest. OpenLune sets them up in the AI client of your choice.",
+ "extractor": "heuristic",
+ "readmeHash": "e4c85043b6c2",
+ "version": 1,
+ "generatedAt": "2026-12-09T15:03:19.307Z"
+}

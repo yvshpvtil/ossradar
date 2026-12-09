@@ -1,0 +1,12 @@
+{
+ "fullName": "EvolvingLMMs-Lab/the-harness",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g @lmmslab/harness   # or: pip install the-harness",
+ "source": "readme",
+ "readmeSummary": "Most agents wait for a prompt, run on a fixed cron script, or drown you in approval dialogs.",
+ "extractor": "heuristic",
+ "readmeHash": "c877b10354b1",
+ "version": 1,
+ "generatedAt": "2026-12-09T15:03:19.274Z"
+}

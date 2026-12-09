@@ -1,0 +1,12 @@
+{
+ "fullName": "OtterMind/Chat2DB",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run --detach \\",
+ "source": "readme",
+ "readmeSummary": "Chat2DB Community is a free, cross-platform database client for Windows, macOS, and Linux.",
+ "extractor": "heuristic",
+ "readmeHash": "f9bb86abbc03",
+ "version": 1,
+ "generatedAt": "2026-12-09T15:03:19.811Z"
+}

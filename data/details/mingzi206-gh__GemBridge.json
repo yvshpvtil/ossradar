@@ -1,0 +1,16 @@
+{
+ "fullName": "mingzi206-gh/GemBridge",
+ "whoItsFor": null,
+ "useCases": [
+  "Native Remote MCP (`/mcp`): Streamable HTTP (`2025-11-25`, including `notifications/progress` SSE keepalive streaming when `progressToken` i",
+  "Built for Cloud-Web Speed: Atomic edit + inline verify + optional auto-rollback (`files_patch(..., verify=\"pytest ...\", rollback_on_fail=tru",
+  "Persistent Local Memory & Multi-Client Coordination: Zero-dependency SQLite WAL + FTS5 shared memory (`memory_manage`, 3-layer progressive d"
+ ],
+ "installCommand": "pip install gembridge",
+ "source": "readme",
+ "readmeSummary": "GemBridge is a local MCP server (/mcp, OAuth 2.1 + Bearer) and async task gateway (/v1/, /jobs) that lets cloud AI clients like Gemini Web…",
+ "extractor": "heuristic",
+ "readmeHash": "ff306d58688d",
+ "version": 1,
+ "generatedAt": "2026-12-09T15:03:19.286Z"
+}
