@@ -551,6 +551,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:12:04.388Z"
  },
+ "datawhalechina/how-agentic": {
+  "text": "A Chinese handbook from Datawhale on designing AI agents from scratch: tools, context, memory, multi-agent and agentic RL, with labs.",
+  "basis": "c4af9532a680",
+  "source": "manual translation",
+  "generatedAt": "2026-12-09T02:22:23.695Z"
+ },
  "datawhalechina/self-llm": {
   "text": "Chinese-language tutorials for setting up, deploying and fine-tuning (full or LoRA) open-source LLMs and multimodal models on Linux.",
   "basis": "14b6c140bed7",
