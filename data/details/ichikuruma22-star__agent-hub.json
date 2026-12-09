@@ -1,0 +1,12 @@
+{
+ "fullName": "ichikuruma22-star/agent-hub",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install ichikuruma22-star/tap/agent-hub",
+ "source": "readme",
+ "readmeSummary": "Agent Hub v3.5.0 is one private, local chat room and engineering control plane on your computer (127.0.0.1:18790) for all your AI tools.",
+ "extractor": "heuristic",
+ "readmeHash": "bee396b087d5",
+ "version": 1,
+ "generatedAt": "2026-12-09T01:57:56.161Z"
+}

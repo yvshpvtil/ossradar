@@ -1,0 +1,12 @@
+{
+ "fullName": "lhz56/bento",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "Ask “How does Uber find a driver?” and get the real idea: code you can run, a picture that moves, every line in plain English.",
+ "extractor": "heuristic",
+ "readmeHash": "c9161f137977",
+ "version": 1,
+ "generatedAt": "2026-12-09T01:57:56.155Z"
+}

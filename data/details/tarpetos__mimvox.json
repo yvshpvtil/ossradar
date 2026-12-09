@@ -1,0 +1,12 @@
+{
+ "fullName": "tarpetos/mimvox",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Mimvox is a desktop app. You drop in recordings you already have, or read a short guided text into your microphone…",
+ "extractor": "heuristic",
+ "readmeHash": "d9778412219b",
+ "version": 1,
+ "generatedAt": "2026-12-09T01:57:55.926Z"
+}

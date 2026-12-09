@@ -1,0 +1,12 @@
+{
+ "fullName": "erkamyaman/sleepytoken",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g sleepytoken     # or: cargo install sleepytoken",
+ "source": "readme",
+ "readmeSummary": "Your subscriptions reset whether you used them or not. Claude Pro and Max, ChatGPT Plus and Pro (Codex), Gemini, Grok, Cursor and Copilot…",
+ "extractor": "heuristic",
+ "readmeHash": "6b0a44fe213f",
+ "version": 1,
+ "generatedAt": "2026-12-09T01:57:55.912Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "deemo0666/pallas-agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Each of your devices has its own Pallas. You talk to it in one Main Chat that carries on from day to day, and the work you hand it shows up…",
+ "extractor": "heuristic",
+ "readmeHash": "d2d9782d4493",
+ "version": 1,
+ "generatedAt": "2026-12-09T01:57:55.936Z"
+}

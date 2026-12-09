@@ -1,0 +1,12 @@
+{
+ "fullName": "mocasus/relay-hub",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "Self-hosted multi-platform auto-post hub built on Node.js 24 (node:sqlite), Express, React, and a native terminal console.",
+ "extractor": "heuristic",
+ "readmeHash": "5f6fe2ffbf57",
+ "version": 1,
+ "generatedAt": "2026-12-09T01:57:55.928Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "mifsopo1/MifBlender",
+ "whoItsFor": null,
+ "useCases": [
+  "Checked before it runs. Unknown keys and bad values are refused with the reason.",
+  "Read back after it runs. Each tool answers with what it reads from the scene, so a miss shows.",
+  "One call, one undo step. Ctrl+Z or the `undo` tool takes a call back. Files written to disk are not undone."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "MifBlender lets your AI assistant work inside a running Blender, through 737 typed, checked tools.",
+ "extractor": "heuristic",
+ "readmeHash": "11bc3f45dcc4",
+ "version": 1,
+ "generatedAt": "2026-12-09T01:57:56.117Z"
+}
