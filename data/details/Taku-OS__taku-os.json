@@ -1,0 +1,12 @@
+{
+ "fullName": "Taku-OS/taku-os",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Taku OS is built on Android 17 and runs regular Android apps. Connect your own model API key (BYOK) or sign in with a ChatGPT subscription…",
+ "extractor": "heuristic",
+ "readmeHash": "a7ec931048f9",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:06.859Z"
+}

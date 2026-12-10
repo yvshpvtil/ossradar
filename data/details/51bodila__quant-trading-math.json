@@ -1,0 +1,12 @@
+{
+ "fullName": "51bodila/quant-trading-math",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install git+https://github.com/51bodila/quant-trading-math",
+ "source": "readme",
+ "readmeSummary": "Every number on the sheet is reproduced by a unit test. 226 tests, 152 functions, numpy + scipy only.",
+ "extractor": "heuristic",
+ "readmeHash": "dac353820e17",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:06.354Z"
+}

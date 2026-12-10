@@ -1,0 +1,12 @@
+{
+ "fullName": "51bodila/all-uncensored-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Measured on an RTX 3060 12 GB with Windows 11 and Ollama 0.40.21: Qwen3.5-9B-heretic-v2 Q4KM ran at 38.5 to 41 tokens/s with a 32K context…",
+ "extractor": "heuristic",
+ "readmeHash": "62ff92b25261",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:06.372Z"
+}

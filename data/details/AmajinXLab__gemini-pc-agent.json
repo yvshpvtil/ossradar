@@ -1,0 +1,16 @@
+{
+ "fullName": "AmajinXLab/gemini-pc-agent",
+ "whoItsFor": null,
+ "useCases": [
+  "62 Built-in MCP Tools (Windows) / 60 (Linux) + 4 Resources + 3 Prompts *(inspect live via `GET /health` or `--doctor`)*:",
+  "Shell & Background Jobs: `run_command` (PowerShell/cmd on Windows; bash/sh on Linux), `start_job`, `get_job_output`, `list_jobs`, `stop_job`",
+  "Files & Images: `read_file` (line ranges + mtime cache), `edit_file` (partial patch), `write_file`, `write_template_file`, `read_image`, `li"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An MCP (Model Context Protocol) server + offline-first Local Admin Dashboard that lets Gemini Web (gemini.google.com) safely control…",
+ "extractor": "heuristic",
+ "readmeHash": "96f07f2ece57",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:07.130Z"
+}

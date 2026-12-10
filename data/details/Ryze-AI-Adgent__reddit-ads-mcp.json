@@ -1,0 +1,12 @@
+{
+ "fullName": "Ryze-AI-Adgent/reddit-ads-mcp",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "These skills review Reddit Ads placements and performance from exports without Ryze.",
+ "extractor": "heuristic",
+ "readmeHash": "29bde56139fb",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:07.016Z"
+}

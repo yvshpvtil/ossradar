@@ -1,0 +1,12 @@
+{
+ "fullName": "lusor-ai/lusor",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install @lusor/sdk",
+ "source": "readme",
+ "readmeSummary": "The API for AI agents to use real phone apps. Lusor agents use real apps on a real phone: your own iPhone or Android…",
+ "extractor": "heuristic",
+ "readmeHash": "be421e573a78",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:06.741Z"
+}

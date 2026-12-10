@@ -1,0 +1,12 @@
+{
+ "fullName": "Misakago/langcore-live2d-studio",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "1 Character Sheet → 47-Part Live2D Rig with Nano Banana 3 · Zero-SDK WebGL2 · Local ARKit 52 Face Tracking",
+ "extractor": "heuristic",
+ "readmeHash": "e91ac5d1b88b",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:06.370Z"
+}

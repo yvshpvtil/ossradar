@@ -1,0 +1,16 @@
+{
+ "fullName": "3dneweraai/3d-new-era-ai",
+ "whoItsFor": null,
+ "useCases": [
+  "Draw a home from scratch, or from a picture of a plan. Walls, rooms, doors, windows, stairs, roofs and several storeys. Drop in a scanned pl",
+  "Furnish it at true size. A bed of 158 × 208 cm is exactly that in the plan and in 3D, so what fits on screen fits in the room.",
+  "Design made-to-measure furniture. Kitchens, wardrobes, TV walls and countertops, with the cut list a workshop needs to build them."
+ ],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/3dneweraai/3d-new-era-ai/main/scripts/install-macos.sh | bash",
+ "source": "readme",
+ "readmeSummary": "The AI draws the walls, places the furniture, builds the cabinets, checks the lighting and the room to move around, and renders the picture.",
+ "extractor": "heuristic",
+ "readmeHash": "73e07fb5c0b2",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:06.600Z"
+}

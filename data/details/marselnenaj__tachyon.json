@@ -1,0 +1,12 @@
+{
+ "fullName": "marselnenaj/tachyon",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install marselnenaj/tap/tachyon",
+ "source": "readme",
+ "readmeSummary": "A world geocoder in a single Rust binary. No JVM, no OpenSearch, no database beside it. Drop-in Photon API.",
+ "extractor": "heuristic",
+ "readmeHash": "cb21f1e8c299",
+ "version": 1,
+ "generatedAt": "2026-12-10T23:01:06.349Z"
+}
