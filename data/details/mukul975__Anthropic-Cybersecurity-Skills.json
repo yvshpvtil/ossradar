@@ -1,0 +1,12 @@
+{
+ "fullName": "mukul975/Anthropic-Cybersecurity-Skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add mukul975/Anthropic-Cybersecurity-Skills",
+ "source": "readme",
+ "readmeSummary": "818 production-grade cybersecurity skills · 34 security domains · 6 framework mappings · 26+ AI platforms",
+ "extractor": "heuristic",
+ "readmeHash": "6df27f09ebdd",
+ "version": 1,
+ "generatedAt": "2026-12-10T05:48:43.821Z"
+}

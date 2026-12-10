@@ -1,0 +1,12 @@
+{
+ "fullName": "Ryze-AI-Adgent/shopify-mcp",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add Ryze-AI-Adgent/ryze-ai-agent-shopify-mcp -a claude-code",
+ "source": "readme",
+ "readmeSummary": "These skills analyze Shopify orders, refunds, and cohorts from exports without Ryze.",
+ "extractor": "heuristic",
+ "readmeHash": "6d6e0887f2fb",
+ "version": 1,
+ "generatedAt": "2026-12-10T05:48:43.895Z"
+}
