@@ -16,9 +16,9 @@ import { isThinRepo } from "@/lib/thin";
 /**
  * Image sitemap: every page that has its own Open Graph card lists it as <image:image>, so Google
  * Images (and crawlers that build link previews from sitemaps) find the 1200x630 cards: repo, hub,
- * daily and alternatives cards are static files written by scripts/cf-postbuild.mjs, index cards are
- * prerendered by Next. Pages that reuse the site-wide card (weekly/monthly/yearly roundups, text
- * files) list none. URLs omit the ?hash cache-buster that og:image carries; both serve the same PNG.
+ * daily, weekly/monthly/yearly roundup and alternatives cards are static files written by
+ * scripts/cf-postbuild.mjs, index cards are prerendered by Next. Pages that reuse the site-wide card
+ * (roundup indexes, text files) list none. URLs omit the ?hash cache-buster that og:image carries; both serve the same PNG.
  */
 const card = (path: string) => [`${SITE.url}${path}/opengraph-image/card`];
 const indexCard = (path: string) => [`${SITE.url}${path}/opengraph-image`];
@@ -33,11 +33,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/daily`, lastModified, changeFrequency: "daily", priority: 0.7, images: indexCard("/daily") },
     ...getArchiveDays().map((d) => ({ url: `${SITE.url}/daily/${d}`, lastModified: new Date(`${d}T23:59:59Z`), changeFrequency: "yearly" as const, priority: 0.5, images: card(`/daily/${d}`) })),
     { url: `${SITE.url}/monthly`, lastModified, changeFrequency: "daily", priority: 0.6 },
-    ...getMonthWindows().map((w) => ({ url: `${SITE.url}/monthly/${w.month}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.6 })),
+    ...getMonthWindows().map((w) => ({ url: `${SITE.url}/monthly/${w.month}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.6, images: card(`/monthly/${w.month}`) })),
     { url: `${SITE.url}/yearly`, lastModified, changeFrequency: "daily", priority: 0.6 },
-    ...getYearWindows().map((w) => ({ url: `${SITE.url}/yearly/${w.year}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.7 })),
+    ...getYearWindows().map((w) => ({ url: `${SITE.url}/yearly/${w.year}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.7, images: card(`/yearly/${w.year}`) })),
     { url: `${SITE.url}/weekly`, lastModified, changeFrequency: "daily", priority: 0.6 },
-    ...getWeekWindows().map((w) => ({ url: `${SITE.url}/weekly/${w.week}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.6 })),
+    ...getWeekWindows().map((w) => ({ url: `${SITE.url}/weekly/${w.week}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.6, images: card(`/weekly/${w.week}`) })),
     { url: `${SITE.url}/hacker-news`, lastModified, changeFrequency: "daily", priority: 0.7, images: indexCard("/hacker-news") },
     { url: `${SITE.url}/alternatives`, lastModified, changeFrequency: "daily", priority: 0.6, images: indexCard("/alternatives") },
     { url: `${SITE.url}/topic`, lastModified, changeFrequency: "daily", priority: 0.6, images: indexCard("/topic") },

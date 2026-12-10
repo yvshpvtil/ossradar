@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ year: str
   const title = titleFor(year, w.complete);
   const description = yearDescription(year);
   const path = `/yearly/${year}`;
-  return { title, description, alternates: { canonical: path, types: { ...RSS_ALTERNATE, "text/markdown": [{ url: `${path}.md`, title: `${title} (Markdown)` }] } }, openGraph: { ...ogDefaults, title, description, url: path }, twitter: { ...twitterDefaults, title, description } };
+  return { title, description, alternates: { canonical: path, types: { ...RSS_ALTERNATE, "text/markdown": [{ url: `${path}.md`, title: `${title} (Markdown)` }] } }, openGraph: { siteName: ogDefaults.siteName, locale: ogDefaults.locale, type: ogDefaults.type, title, description, url: path }, twitter: { ...twitterDefaults, title, description } };
 }
 
 export default async function YearlyPage({ params }: { params: Promise<{ year: string }> }) {

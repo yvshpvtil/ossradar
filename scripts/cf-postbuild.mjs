@@ -2,7 +2,7 @@
  * Cloudflare-only step, run after `opennextjs-cloudflare build` (npm run cf:build).
  *
  * 1. Pre-renders every per-page Open Graph card (/repo/x/y/opengraph-image/card, hubs, daily,
- *    alternatives) into .open-next/assets, so Cloudflare serves them as static files.
+ *    weekly/monthly/yearly roundups, alternatives) into .open-next/assets, so Cloudflare serves them as static files.
  *    Next only renders these cards on first request (they are not in the prerender manifest), and
  *    on Workers that on-demand render fails (Cache Components flags @vercel/og's async WASM setup
  *    as uncached IO) and would blow the free plan's 10 ms CPU budget anyway. The PNGs come from
@@ -24,7 +24,7 @@ if (!existsSync(handler)) throw new Error("run `opennextjs-cloudflare build` fir
 
 // ---- 1. per-page OG cards -> static assets
 const manifest = JSON.parse(readFileSync(join(root, ".next", "prerender-manifest.json"), "utf8"));
-const CARD_PAGE = /^\/(repo\/[^/]+\/[^/]+|alternatives\/[^/]+\/[^/]+|(category|topic|language|trending|daily)\/[^/]+)$/;
+const CARD_PAGE = /^\/(repo\/[^/]+\/[^/]+|alternatives\/[^/]+\/[^/]+|(category|topic|language|trending|daily|weekly|monthly|yearly)\/[^/]+)$/;
 const cards = Object.keys(manifest.routes)
   .filter((p) => CARD_PAGE.test(p) && !p.endsWith("/opengraph-image") && !p.endsWith(".xml")) // feeds like /daily/rss.xml have no card
   .map((p) => `${p}/opengraph-image/card`);

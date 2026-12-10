@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ week: str
   const title = titleFor(w);
   const description = weekDescription(w);
   const path = `/weekly/${week}`;
-  return { title, description, alternates: { canonical: path, types: { ...RSS_ALTERNATE, "application/rss+xml": [{ url: "/weekly/rss.xml", title: `${SITE.name} weekly roundups (RSS)` }, ...RSS_ALTERNATE["application/rss+xml"]], "text/markdown": [{ url: `${path}.md`, title: `${title} (Markdown)` }] } }, openGraph: { ...ogDefaults, title, description, url: path }, twitter: { ...twitterDefaults, title, description } };
+  return { title, description, alternates: { canonical: path, types: { ...RSS_ALTERNATE, "application/rss+xml": [{ url: "/weekly/rss.xml", title: `${SITE.name} weekly roundups (RSS)` }, ...RSS_ALTERNATE["application/rss+xml"]], "text/markdown": [{ url: `${path}.md`, title: `${title} (Markdown)` }] } }, openGraph: { siteName: ogDefaults.siteName, locale: ogDefaults.locale, type: ogDefaults.type, title, description, url: path }, twitter: { ...twitterDefaults, title, description } };
 }
 
 const link = "text-indigo-600 hover:underline dark:text-indigo-400";

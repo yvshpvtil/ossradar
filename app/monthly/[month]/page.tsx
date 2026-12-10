@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ month: st
   const title = titleFor(month, w.complete);
   const description = monthDescription(month);
   const path = `/monthly/${month}`;
-  return { title, description, alternates: { canonical: path, types: { ...RSS_ALTERNATE, "application/rss+xml": [{ url: "/monthly/rss.xml", title: `${SITE.name} monthly roundups (RSS)` }, ...RSS_ALTERNATE["application/rss+xml"]], "text/markdown": [{ url: `${path}.md`, title: `${title} (Markdown)` }] } }, openGraph: { ...ogDefaults, title, description, url: path }, twitter: { ...twitterDefaults, title, description } };
+  return { title, description, alternates: { canonical: path, types: { ...RSS_ALTERNATE, "application/rss+xml": [{ url: "/monthly/rss.xml", title: `${SITE.name} monthly roundups (RSS)` }, ...RSS_ALTERNATE["application/rss+xml"]], "text/markdown": [{ url: `${path}.md`, title: `${title} (Markdown)` }] } }, openGraph: { siteName: ogDefaults.siteName, locale: ogDefaults.locale, type: ogDefaults.type, title, description, url: path }, twitter: { ...twitterDefaults, title, description } };
 }
 
 export default async function MonthlyPage({ params }: { params: Promise<{ month: string }> }) {

@@ -35,3 +35,14 @@ export function dailyCardAlt(date: string, top: { fullName: string; gained: numb
   const names = top.slice(0, 3).map((e, i) => `${dayLabel(e)} (+${formatNumber(e.gained)}${i ? "" : " stars"})`);
   return names.length ? `${base}, led by ${joinNames(names)}` : base;
 }
+
+/**
+ * Alt text for a weekly/monthly/yearly roundup card: the period and its top three gainers with stars
+ * gained ("OSS Radar card: top GitHub repos of the week of Nov 30, 2026 by stars gained, led by …").
+ * `soFar` marks a period still in progress, matching the page title's "(so far)".
+ */
+export function roundupCardAlt(period: string, top: { fullName: string; gained: number; repo?: Repo }[], soFar: boolean): string {
+  const base = `OSS Radar card: top GitHub repos of ${period}${soFar ? " so far" : ""} by stars gained`;
+  const names = top.slice(0, 3).map((e, i) => `${dayLabel(e)} (+${formatNumber(e.gained)}${i ? "" : " stars"})`);
+  return names.length ? `${base}, led by ${joinNames(names)}` : base;
+}

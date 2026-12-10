@@ -208,6 +208,17 @@ function route(req: NextRequest) {
     if (![...DAILY_DAYS].some((d) => d.startsWith(raw[1]))) return notFound();
     return negotiate(`/md/monthly/${raw[1]}`);
   }
+  // Roundup cards: /{weekly|monthly|yearly}/{known period}/opengraph-image/card (per-period alt text via
+  // generateImageMetadata); the bare /opengraph-image path redirects to it. Period checks match the pages below.
+  if ((section === "weekly" || section === "monthly" || section === "yearly") && (raw.length === 3 || raw.length === 4) && raw[2] === "opengraph-image") {
+    const known =
+      section === "monthly" ? /^\d{4}-\d{2}$/.test(raw[1]) && [...DAILY_DAYS].some((d) => d.startsWith(raw[1]))
+      : section === "weekly" ? WEEKS.has(raw[1])
+      : /^\d{4}$/.test(raw[1]) && YEARS.has(raw[1]);
+    if (!known || (raw.length === 4 && raw[3] !== "card")) return notFound();
+    if (raw.length === 3) return redirectTo(`/${section}/${raw[1]}/opengraph-image/card`);
+    return NextResponse.next();
+  }
   if (raw[0] === "monthly" && raw.length >= 2) {
     // Only /monthly/{known YYYY-MM}.md passes through (to the next.config rewrite); anything else under /monthly 404s.
     const m = raw.length === 2 ? /^(\d{4}-\d{2})\.md$/.exec(raw[1]) : null;
