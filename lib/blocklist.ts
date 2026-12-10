@@ -39,12 +39,18 @@ export const BLOCKED_REPOS = new Set<string>([
   // meshmuse was #10 by 24h gain. Also caught by the year-handle rule in starFarmNames.
   "liebridunin1973/meshmuse",
   "onuncapca1973/patchmind-free-api-for-blender",
+  // Dec 10 2026: same "Download for Windows" campaign as t3code-extended / VIctory-Plus (the owner's other repos):
+  // README + LICENSE only (7 KB, no detected language), releases hold OllamaDesktop-Setup-0.9.4.exe and a portable
+  // zip, 592 stars / 173 forks within 3 hours of creation. Owner registered Nov 21 2026 16:03Z, same hour as the
+  // Dec 4 twin accounts. Also caught by the README-only rule in starFarmNames.
+  "fiendpelicanmarch/ollamadesktop",
 ]);
 
 export const BLOCKED_OWNERS = new Set<string>([
   "oiltheexemplify", "onyxoacolander", "beingmogutter",
   // Single-repo lure accounts (Dec 4 and Dec 7 Blender / "free AI API" waves); block any repo they publish next.
   "rinbayconra1977", "okimesem1983", "liebridunin1973", "onuncapca1973",
+  "fiendpelicanmarch", // Dec 10 2026 OllamaDesktop lure; also owns t3code-extended, VIctory-Plus, OBS-Studio-Windows-Portable copies
 ]);
 
 const OFF_TOPIC_TOPICS = new Set([
@@ -131,6 +137,9 @@ const TWIN_MIN_FORKS = 10;
 /** Year-handle lures: throwaway accounts named letters + a birth year ("liebridunin1973", "okimesem1983"). */
 const YEAR_HANDLE_RE = /^[a-z]{6,}(19[5-9]\d|200\d)$/;
 const YEAR_HANDLE_MIN_STARS = 150;
+/** README-only lures: no detected language, this many stars, forks >= 1/4 of stars, at most this many days old when found. */
+const README_ONLY_MIN_STARS = 150;
+const README_ONLY_MAX_AGE_DAYS = 7;
 
 /**
  * Bot-starred lure campaigns: dozens of throwaway repos created the same day, each with 0-1 forks
@@ -139,7 +148,10 @@ const YEAR_HANDLE_MIN_STARS = 150;
  * never land within a few stars of four others born the same day, so the whole wave drops even
  * when one listing's wording slips past isPiracy. Returns lowercased full names.
  */
-export function starFarmNames(repos: { fullName: string; createdAt?: string | null; forks?: number | null; stars: number }[]): Set<string> {
+export function starFarmNames(
+  repos: { fullName: string; createdAt?: string | null; forks?: number | null; stars: number; language?: string | null; firstSeen?: string | null }[],
+  now = Date.now(),
+): Set<string> {
   const byDay = new Map<string, { name: string; stars: number }[]>();
   for (const r of repos) {
     if (!r.createdAt || (r.forks ?? 0) > 1 || r.stars < FARM_MIN_STARS) continue;
@@ -198,6 +210,21 @@ export function starFarmNames(repos: { fullName: string; createdAt?: string | nu
     .map((r) => ({ name: r.fullName.toLowerCase(), owner: r.fullName.toLowerCase().split("/")[0], t: Date.parse(r.createdAt!) }));
   for (const a of yearHandles) {
     if (yearHandles.some((b) => b.owner !== a.owner && Math.abs(b.t - a.t) <= 7 * 864e5)) out.add(a.name);
+  }
+  // README-only lures (Dec 10 2026: fiendpelicanmarch/OllamaDesktop, 592 stars / 173 forks 3 hours after creation):
+  // the "Download for Windows" campaign's repos hold only README + LICENSE, so GitHub detects no language, and bots
+  // add forks as well as stars (forks >= 1/4 of stars) within days of creation. Real projects with 150+ stars that
+  // young have code. Age is measured at first sighting (firstSeen) when known, so a lure stays dropped as it ages;
+  // without it (the collector's raw search results) the repo must be at most a week old. Over all 749 data commits
+  // to Dec 10 this matched only the lure waves (GitHub-Copilot-app, ai--manus2.0, ComfyUI/Upscayl/orca-community
+  // copies, t3code-extended, ai-crypto-signals, Capri-AI, OllamaDesktop) and NabilRFG12/Reverse-Engineer-anything,
+  // a real repo first seen 11 days after creation, which the age limit leaves out. language must be an explicit
+  // null: callers that don't pass it (undefined) skip this rule.
+  for (const r of repos) {
+    if (r.language !== null || !r.createdAt || r.stars < README_ONLY_MIN_STARS || (r.forks ?? 0) * 4 < r.stars) continue;
+    const created = Date.parse(r.createdAt);
+    const seen = r.firstSeen ? Date.parse(`${r.firstSeen.slice(0, 10)}T23:59:59Z`) : now;
+    if (seen - created <= README_ONLY_MAX_AGE_DAYS * 864e5) out.add(r.fullName.toLowerCase());
   }
   for (const list of byDay.values()) {
     list.sort((a, b) => a.stars - b.stars);

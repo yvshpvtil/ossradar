@@ -402,7 +402,7 @@ async function main() {
   });
   candidates.sort((a, b) => b.v.delta7d - a.v.delta7d || b.item.stargazers_count - a.item.stargazers_count);
   const starFarm = starFarmNames(
-    candidates.map(({ item }) => ({ fullName: item.full_name, createdAt: item.created_at, forks: item.forks_count, stars: item.stargazers_count })),
+    candidates.map(({ item }) => ({ fullName: item.full_name, createdAt: item.created_at, forks: item.forks_count, stars: item.stargazers_count, language: item.language ?? null })),
   );
   const selected = candidates
     .filter(({ item }) => !starFarm.has(item.full_name.toLowerCase()))
