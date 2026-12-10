@@ -1,0 +1,12 @@
+{
+ "fullName": "adramelech/MyXterm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A free, open-source SSH client and connection manager for macOS, Windows and Linux.",
+ "extractor": "heuristic",
+ "readmeHash": "98a34f99759e",
+ "version": 1,
+ "generatedAt": "2026-12-10T02:33:21.941Z"
+}

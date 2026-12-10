@@ -1,0 +1,12 @@
+{
+ "fullName": "ConnectChats/ConnectChats",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "ConnectChats is a plugin for your AI assistant. Link WhatsApp, Telegram, or Slack, choose which chats to share, and ask what you missed.",
+ "extractor": "heuristic",
+ "readmeHash": "9a5bc10ca898",
+ "version": 1,
+ "generatedAt": "2026-12-10T02:33:21.961Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "finiteloop/truss",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Truss is a programming language optimized for agent-written software. Truss aims to make software more reliable, secure…",
+ "extractor": "heuristic",
+ "readmeHash": "a5b7f735be16",
+ "version": 1,
+ "generatedAt": "2026-12-10T02:33:21.726Z"
+}

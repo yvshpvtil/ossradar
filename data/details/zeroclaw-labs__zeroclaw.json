@@ -1,0 +1,12 @@
+{
+ "fullName": "zeroclaw-labs/zeroclaw",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/zeroclaw-labs/zeroclaw/master/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "ZeroClaw is an agent runtime — a single Rust binary you configure and run.",
+ "extractor": "heuristic",
+ "readmeHash": "7d3973f21af7",
+ "version": 1,
+ "generatedAt": "2026-12-10T02:33:21.745Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "fiendpelicanmarch/OllamaDesktop",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Clean desktop interface for running local large language models with Ollama",
+ "extractor": "heuristic",
+ "readmeHash": "482e7d62f569",
+ "version": 1,
+ "generatedAt": "2026-12-10T02:33:21.732Z"
+}

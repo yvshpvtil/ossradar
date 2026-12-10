@@ -1,0 +1,12 @@
+{
+ "fullName": "banbanzhige/zeqi",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "公司招人有专业系统自动筛简历、看数据、做背调；择栖把这套能力反过来装到求职者自己的电脑上，帮你从“盲刷撞运气”切换为“有数据、有标尺、有背调的清醒反选”。",
+ "extractor": "heuristic",
+ "readmeHash": "7e5dc743ed7e",
+ "version": 1,
+ "generatedAt": "2026-12-10T02:33:21.925Z"
+}
