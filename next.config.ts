@@ -86,6 +86,8 @@ const nextConfig: NextConfig = {
       { source: "/api/v1", destination: "/api/v1/openapi.json", permanent: true },
       // Common OpenAPI probe paths (API crawlers, agent frameworks, GPT action builders) -> the real spec.
       ...["/openapi.json", "/.well-known/openapi.json", "/swagger.json", "/api/openapi.json", "/api/v1/swagger.json"].map((source) => ({ source, destination: "/api/v1/openapi.json", permanent: true })),
+      // CSV guesses (spreadsheet users, data tools) -> the all-repos CSV export.
+      ...["/repos.csv", "/data.csv", "/leaderboard.csv", "/api/v1/trending.csv", "/api/v1/repos"].map((source) => ({ source, destination: "/api/v1/repos.csv", permanent: true })),
       // API docs: /api and the usual docs guesses (/docs, /api-docs, /api/docs, /developer) -> the developer page.
       ...["/api", "/docs", "/api-docs", "/api/docs", "/developer", "/api-reference"].map((source) => ({ source, destination: "/developers", permanent: true })),
       ...Object.entries(TOPIC_ALIASES).map(([alias, slug]) => ({ source: `/topic/${alias}`, destination: `/topic/${slug}`, permanent: true })),

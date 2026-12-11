@@ -264,6 +264,14 @@ export function GET() {
           },
         },
       },
+      "/api/v1/repos.csv": {
+        get: {
+          operationId: "getReposCsv",
+          summary: "Every tracked repo as one CSV table, ranked by stars gained in the last 24 hours",
+          description: "UTF-8 CSV with a header row: rank_24h, full_name, github_url, ossradar_url, stars, stars_gained_24h, stars_gained_7d, estimated, forks, language, category, license, created_at, pushed_at, first_seen, summary, data_generated_at. For spreadsheets (Google Sheets =IMPORTDATA), pandas and code tools.",
+          responses: { "200": { description: "CSV table", content: { "text/csv": { schema: { type: "string" } } } } },
+        },
+      },
       "/api/v1/new": {
         get: {
           operationId: "getNewRepos",

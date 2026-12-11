@@ -97,6 +97,12 @@ export default function DevelopersPage() {
             onward). Index: <a className="font-mono underline" href={`${API_PATH}/yearly`}>/api/v1/yearly</a>.
           </li>
           <li>
+            <a className="font-mono underline" href={`${API_PATH}/repos.csv`}>GET /api/v1/repos.csv</a>: every tracked repo as one CSV table (UTF-8, header
+            row), ranked by 24-hour star gain, with stars, 24h and 7-day gains, forks, language, category, license, creation and first-seen dates and an
+            English summary. Load it in Google Sheets with <span className="font-mono">=IMPORTDATA(&quot;{SITE.url}/api/v1/repos.csv&quot;)</span>, in pandas
+            with <span className="font-mono">read_csv</span>, or hand the URL to a chatbot&apos;s code tool.
+          </li>
+          <li>
             <a className="font-mono underline" href={`${API_PATH}/new`}>GET /api/v1/new</a>: brand-new repos, i.e. tracked repos created on GitHub in the
             last 30 days, top 100 by stars gained in the last 7 days (the list on <Link className="underline" href="/trending/new-ai-repos">new AI repos</Link>),
             each with <span className="font-mono">createdAt</span> and <span className="font-mono">ageDays</span>, plus{" "}

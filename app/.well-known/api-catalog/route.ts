@@ -31,6 +31,7 @@ function linkset() {
         item: [
           { href: `${api}/trending`, type: "application/json", title: "Top 100 tracked repos by 24h GitHub star gain" },
           { href: `${api}/repo/${example}`, type: "application/json", title: "One tracked repo (/api/v1/repo/{owner}/{name})" },
+          { href: `${api}/repos.csv`, type: "text/csv", title: "Every tracked repo as one CSV table (spreadsheets, pandas), ranked by 24h star gain" },
           { href: `${api}/new`, type: "application/json", title: "Brand-new repos: created in the last 30 days, top 100 by 7-day star gain" },
           { href: `${api}/hacker-news`, type: "application/json", title: "Tracked repos on Hacker News in the last 30 days, by top story points, with star growth" },
           { href: `${api}/daily`, type: "application/json", title: "Archived days; /api/v1/daily/{YYYY-MM-DD} = that day's top 25 by star gain" },
