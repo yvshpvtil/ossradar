@@ -1,0 +1,16 @@
+{
+ "fullName": "givemotion/givemotion",
+ "whoItsFor": null,
+ "useCases": [
+  "No cloud rendering (it renders on your machine or your server) and no visual editor (`givemotion dev` is a preview; your agent is the editor",
+  "No built-in voice or transcription tools (bring your own voice-over and a word-timed captions file or `.srt`) and no HDR or HLS output.",
+  "Slow on heavy 3D/filter pages without a GPU, and speed on a Mac is not fully benchmarked yet."
+ ],
+ "installCommand": "npx givemotion init my-video",
+ "source": "readme",
+ "readmeSummary": "Ask your AI agent for a video and get a finished MP4. givemotion is a free, open-source (MIT) video engine that lets AI coding agents like…",
+ "extractor": "heuristic",
+ "readmeHash": "ba0ecc3d006e",
+ "version": 1,
+ "generatedAt": "2026-12-11T12:08:42.274Z"
+}
