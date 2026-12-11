@@ -1,0 +1,12 @@
+{
+ "fullName": "Covex-Code/covex-neuron",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install --extra-index-url=https://pip.repos.neuron.amazonaws.com -e .",
+ "source": "readme",
+ "readmeSummary": "An open-source inference engine for AWS Trainium, built on vLLM (vllm-neuron).",
+ "extractor": "heuristic",
+ "readmeHash": "3d417b16c1b5",
+ "version": 1,
+ "generatedAt": "2026-12-11T02:25:43.689Z"
+}

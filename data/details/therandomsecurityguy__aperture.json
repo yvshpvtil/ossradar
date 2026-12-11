@@ -1,0 +1,12 @@
+{
+ "fullName": "therandomsecurityguy/aperture",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "See what your agents are doing.",
+ "extractor": "heuristic",
+ "readmeHash": "ec34a757eef7",
+ "version": 1,
+ "generatedAt": "2026-12-11T02:25:43.673Z"
+}

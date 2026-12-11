@@ -1,0 +1,12 @@
+{
+ "fullName": "warpdotdev/open-factory-spec",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An open specification for defining software factories as code.",
+ "extractor": "heuristic",
+ "readmeHash": "79ab4f7f456c",
+ "version": 1,
+ "generatedAt": "2026-12-11T02:25:43.730Z"
+}

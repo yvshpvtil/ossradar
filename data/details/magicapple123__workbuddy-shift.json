@@ -1,0 +1,12 @@
+{
+ "fullName": "magicapple123/workbuddy-shift",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm i -g workbuddy-shift",
+ "source": "readme",
+ "readmeSummary": "WorkBuddy 原生项目可在「关联会话 → 项目同步」中复制到同档位账号。预览显示项目名称、指令、专家、技能和可复制的本机会话。首次可创建目标项目，也可指定已有项目。项目关联后，两端都可以作为以后同步的来源。",
+ "extractor": "heuristic",
+ "readmeHash": "80e563073456",
+ "version": 1,
+ "generatedAt": "2026-12-11T02:25:43.977Z"
+}

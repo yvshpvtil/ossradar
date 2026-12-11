@@ -1,0 +1,12 @@
+{
+ "fullName": "AIFansX/Antigravity-Chrome",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "一款 <1MB、零外部依赖、免 npm install、不拉起独立重型浏览器进程 的轻量化 Chrome 自动化 MCP 扩展——让 Antigravity（反重力）、Gemini、Codex、Claude Desktop、Cursor 安全直连你电脑上已经登录好的主力…",
+ "extractor": "heuristic",
+ "readmeHash": "0a86a0d91468",
+ "version": 1,
+ "generatedAt": "2026-12-11T02:25:44.039Z"
+}

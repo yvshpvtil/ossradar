@@ -1,0 +1,12 @@
+{
+ "fullName": "AntigmaLabs/ante",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://ante.run/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "A ghost in your shell. One 15 MB Rust binary from Antigma Labs with zero runtime dependencies, built to get the most out of any model…",
+ "extractor": "heuristic",
+ "readmeHash": "1d9ed321a9ac",
+ "version": 1,
+ "generatedAt": "2026-12-11T02:25:43.926Z"
+}
