@@ -297,6 +297,18 @@ async function main() {
   }
 
   const existing = await kit("/broadcasts?per_page=50");
+  // Ops visibility: log delivery stats for the last two issues whose send time has passed, so a
+  // daily check can confirm "sent, N recipients, M opens" from the Actions log alone.
+  try {
+    type S = { id: number; description?: string; send_at?: string | null };
+    const sent = ((existing.broadcasts as S[] | undefined) ?? [])
+      .filter((b) => b.send_at && Date.parse(b.send_at) < Date.now() && /Daily digest/.test(b.description ?? ""))
+      .sort((a, b) => Date.parse(b.send_at!) - Date.parse(a.send_at!)).slice(0, 2);
+    for (const b of sent) {
+      const st = (await kit(`/broadcasts/${b.id}/stats`))?.broadcast?.stats ?? {};
+      console.log(`Kit stats ${b.id} (${b.description}, send_at ${b.send_at}): status=${st.status} recipients=${st.recipients} opened=${st.emails_opened} open_rate=${st.open_rate} clicks=${st.total_clicks} unsubscribes=${st.unsubscribes}`);
+    }
+  } catch (e) { console.log(`Kit stats unavailable: ${(e as Error).message}`); }
   // Dedupe: one broadcast per data date, matched on description "Daily digest <date>" (older issues also had it in the subject). Test sends must not put a date in subject/description.
   type B = { id: number; subject?: string; description?: string; send_at?: string | null };
   const mine = (existing.broadcasts as B[] | undefined)?.find((b) => b.subject?.includes(date) || b.description?.includes(date));
