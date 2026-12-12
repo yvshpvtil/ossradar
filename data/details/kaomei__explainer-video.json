@@ -1,0 +1,12 @@
+{
+ "fullName": "kaomei/explainer-video",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx github:kaomei/explainer-video vercel/ai",
+ "source": "readme",
+ "readmeSummary": "Motion graphics and 3D worlds, written entirely in code.",
+ "extractor": "heuristic",
+ "readmeHash": "0a4ff3477c16",
+ "version": 1,
+ "generatedAt": "2026-12-12T22:24:38.106Z"
+}

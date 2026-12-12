@@ -1,0 +1,12 @@
+{
+ "fullName": "kurbaitaev/ghost-editor",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Same raw recording. The human edit on the left, ghost-editor on the right.",
+ "extractor": "heuristic",
+ "readmeHash": "72c1f5e0d472",
+ "version": 1,
+ "generatedAt": "2026-12-12T22:24:38.124Z"
+}

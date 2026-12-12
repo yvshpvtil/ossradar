@@ -1,0 +1,15 @@
+{
+ "fullName": "sherwinvishesh/Intelligent-Model-Router",
+ "whoItsFor": null,
+ "useCases": [
+  "A score from 0 to 1, spread evenly. 0.8 means \"harder than 80% of a broad mix of prompts\". So a line is a share of your traffic you can reas",
+  "A type, one of 24, with how sure the model is: `debugging`, `security`, `architecture_planning`, `writing_editing`, `translation`, `conversa"
+ ],
+ "installCommand": "pip install intelligent-model-router      # or: uv tool install intelligent-model-router",
+ "source": "readme",
+ "readmeSummary": "Stop paying Opus prices for easy prompts.",
+ "extractor": "heuristic",
+ "readmeHash": "f1984ce20951",
+ "version": 1,
+ "generatedAt": "2026-12-12T22:24:38.108Z"
+}

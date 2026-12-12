@@ -1,0 +1,12 @@
+{
+ "fullName": "tensorpass/aiconnect",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install @tensorpass/aiconnect @tensorpass/aiconnect-react",
+ "source": "readme",
+ "readmeSummary": "Add an AI chat to your website that answers on each visitor's own ChatGPT, Claude or Gemini plan.",
+ "extractor": "heuristic",
+ "readmeHash": "99a4573c09fa",
+ "version": 1,
+ "generatedAt": "2026-12-12T22:24:37.926Z"
+}

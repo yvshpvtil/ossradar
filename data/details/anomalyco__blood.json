@@ -1,0 +1,12 @@
+{
+ "fullName": "anomalyco/blood",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install anomalyco/tap/blood-tools",
+ "source": "readme",
+ "readmeSummary": "A safe systems programming language with zero unsafe, typed effects, ownership & value semantics, and a self-hosting compiler.",
+ "extractor": "heuristic",
+ "readmeHash": "4750fa3e6881",
+ "version": 1,
+ "generatedAt": "2026-12-12T22:24:37.904Z"
+}

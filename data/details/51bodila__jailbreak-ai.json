@@ -1,0 +1,12 @@
+{
+ "fullName": "51bodila/jailbreak-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/51bodila/jailbreak-ai/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working…",
+ "extractor": "heuristic",
+ "readmeHash": "a247d97b56e4",
+ "version": 1,
+ "generatedAt": "2026-12-12T22:24:37.920Z"
+}

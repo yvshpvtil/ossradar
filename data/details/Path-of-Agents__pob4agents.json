@@ -1,0 +1,12 @@
+{
+ "fullName": "Path-of-Agents/pob4agents",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/Path-of-Agents/pob4agents/main/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "简体中文 | English",
+ "extractor": "heuristic",
+ "readmeHash": "9029dcfac233",
+ "version": 1,
+ "generatedAt": "2026-12-12T22:24:38.099Z"
+}
