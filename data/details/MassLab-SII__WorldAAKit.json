@@ -1,0 +1,16 @@
+{
+ "fullName": "MassLab-SII/WorldAAKit",
+ "whoItsFor": null,
+ "useCases": [
+  "One interface across four evaluation tracks. Visual understanding, media generation, interactive world response, and closed-loop robotics co",
+  "Decoupled, protocol-driven integration. Models and benchmarks integrate independently in their own adapters. Adding a new protocol requires ",
+  "Official evaluation semantics preserved. Benchmarks can reuse official simulators, evaluators, and judges inside their own backends and isol"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Quickstart · Tracks · Protocols · Catalog · Examples · Documentation · Citation",
+ "extractor": "heuristic",
+ "readmeHash": "c7fa317414bc",
+ "version": 1,
+ "generatedAt": "2026-12-12T05:59:16.130Z"
+}

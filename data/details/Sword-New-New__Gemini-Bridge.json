@@ -1,0 +1,16 @@
+{
+ "fullName": "Sword-New-New/Gemini-Bridge",
+ "whoItsFor": null,
+ "useCases": [
+  "Native-Feeling Gemini Web UI: Injects an isolated Shadow DOM control island and compact approval cards that match Gemini's light and dark th",
+  "Local-First Security Boundary:",
+  "All permission changes and approval decisions run strictly over browser Native Messaging—no public control port is ever exposed."
+ ],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/Sword-New-New/Gemini-Bridge/main/scripts/bootstrap.sh | bash",
+ "source": "readme",
+ "readmeSummary": "English | 简体中文",
+ "extractor": "heuristic",
+ "readmeHash": "fea3ada45d5e",
+ "version": 1,
+ "generatedAt": "2026-12-12T05:59:16.122Z"
+}

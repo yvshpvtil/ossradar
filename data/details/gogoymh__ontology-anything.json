@@ -1,0 +1,12 @@
+{
+ "fullName": "gogoymh/ontology-anything",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "cargo install --git https://github.com/gogoymh/ontology-anything   # or download a binary from Releases",
+ "source": "readme",
+ "readmeSummary": "Text, documents, images, audio, and video become schema-grounded entities and relations, with provenance for every fact, from one stateless…",
+ "extractor": "heuristic",
+ "readmeHash": "84ba11279f89",
+ "version": 1,
+ "generatedAt": "2026-12-12T05:59:16.133Z"
+}

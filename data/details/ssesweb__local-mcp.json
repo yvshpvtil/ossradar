@@ -1,0 +1,12 @@
+{
+ "fullName": "ssesweb/local-mcp",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Open App > Click Ring > Copy Connector URL · Mobile: Workbench > Scan QR",
+ "extractor": "heuristic",
+ "readmeHash": "870fc1505b7b",
+ "version": 1,
+ "generatedAt": "2026-12-12T05:59:16.128Z"
+}
