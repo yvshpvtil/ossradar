@@ -29,6 +29,12 @@
   "source": "manual translation",
   "generatedAt": "2026-11-28T02:26:26.757Z"
  },
+ "AIFansX/Antigravity-Chrome": {
+  "text": "A lightweight Chrome extension and local MCP server that lets AI agents like Antigravity automate your signed-in Chrome.",
+  "basis": "784f458ac64d",
+  "source": "manual translation",
+  "generatedAt": "2026-12-12T02:32:51.632Z"
+ },
  "Adkid-Zephyr/anti-defensive-writing-Skill": {
   "text": "Skill and prompt pack in Chinese and English that helps AI tools rewrite academic papers to avoid defensive writing.",
   "basis": "4fe2965a58f1",
