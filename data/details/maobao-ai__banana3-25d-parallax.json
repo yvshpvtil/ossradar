@@ -1,0 +1,12 @@
+{
+ "fullName": "maobao-ai/banana3-25d-parallax",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "简体中文 | English",
+ "extractor": "heuristic",
+ "readmeHash": "162a93af6fd3",
+ "version": 1,
+ "generatedAt": "2026-12-12T02:29:52.658Z"
+}

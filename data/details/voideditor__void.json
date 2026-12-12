@@ -1,0 +1,12 @@
+{
+ "fullName": "voideditor/void",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Use AI agents on your codebase, checkpoint and visualize changes, and bring any model or host locally.",
+ "extractor": "heuristic",
+ "readmeHash": "b5b96cf6e8f1",
+ "version": 1,
+ "generatedAt": "2026-12-12T02:29:52.680Z"
+}

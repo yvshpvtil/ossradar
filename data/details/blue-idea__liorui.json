@@ -1,0 +1,12 @@
+{
+ "fullName": "blue-idea/liorui",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "First run: pick your platform (Web / Desktop / Mobile) → choose a model provider → describe the product you want.",
+ "extractor": "heuristic",
+ "readmeHash": "a18c6ea59cf1",
+ "version": 1,
+ "generatedAt": "2026-12-12T02:29:52.854Z"
+}

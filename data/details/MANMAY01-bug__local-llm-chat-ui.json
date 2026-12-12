@@ -1,0 +1,12 @@
+{
+ "fullName": "MANMAY01-bug/local-llm-chat-ui",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A portable Windows .exe that turns any .gguf model into a browser chat — no install, no cloud, no API keys.",
+ "extractor": "heuristic",
+ "readmeHash": "5e876d9b3f9a",
+ "version": 1,
+ "generatedAt": "2026-12-12T02:29:52.664Z"
+}
