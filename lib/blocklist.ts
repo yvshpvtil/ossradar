@@ -44,12 +44,18 @@ export const BLOCKED_REPOS = new Set<string>([
   // zip, 592 stars / 173 forks within 3 hours of creation. Owner registered Nov 21 2026 16:03Z, same hour as the
   // Dec 4 twin accounts. Also caught by the README-only rule in starFarmNames.
   "fiendpelicanmarch/ollamadesktop",
+  // Dec 12 2026: "Portable Windows exe for chatting with local GGUF models": no source code, the repo root holds
+  // llm-win1.0.exe + libcurl.dll + gup.xml (the WinGUp updater layout used for DLL side-loading) and the release is a
+  // .7z; single-repo account with 0 followers, 223 stars / 50 forks within 7 hours of creation (Dec 11 19:20Z).
+  // Also caught by the README-only rule in starFarmNames (forks >= 1/5 of stars since this block).
+  "manmay01-bug/local-llm-chat-ui",
 ]);
 
 export const BLOCKED_OWNERS = new Set<string>([
   "oiltheexemplify", "onyxoacolander", "beingmogutter",
   // Single-repo lure accounts (Dec 4 and Dec 7 Blender / "free AI API" waves); block any repo they publish next.
   "rinbayconra1977", "okimesem1983", "liebridunin1973", "onuncapca1973",
+  "manmay01-bug", // Dec 12 2026 local-llm-chat-ui binary-only lure (single-repo account)
   "fiendpelicanmarch", // Dec 10 2026 OllamaDesktop lure; also owns t3code-extended, VIctory-Plus, OBS-Studio-Windows-Portable copies
 ]);
 
@@ -137,7 +143,7 @@ const TWIN_MIN_FORKS = 10;
 /** Year-handle lures: throwaway accounts named letters + a birth year ("liebridunin1973", "okimesem1983"). */
 const YEAR_HANDLE_RE = /^[a-z]{6,}(19[5-9]\d|200\d)$/;
 const YEAR_HANDLE_MIN_STARS = 150;
-/** README-only lures: no detected language, this many stars, forks >= 1/4 of stars, at most this many days old when found. */
+/** README-only lures: no detected language, this many stars, forks >= 1/5 of stars, at most this many days old when found. */
 const README_ONLY_MIN_STARS = 150;
 const README_ONLY_MAX_AGE_DAYS = 7;
 
@@ -213,15 +219,17 @@ export function starFarmNames(
   }
   // README-only lures (Dec 10 2026: fiendpelicanmarch/OllamaDesktop, 592 stars / 173 forks 3 hours after creation):
   // the "Download for Windows" campaign's repos hold only README + LICENSE, so GitHub detects no language, and bots
-  // add forks as well as stars (forks >= 1/4 of stars) within days of creation. Real projects with 150+ stars that
+  // add forks as well as stars (forks >= 1/5 of stars) within days of creation. Real projects with 150+ stars that
   // young have code. Age is measured at first sighting (firstSeen) when known, so a lure stays dropped as it ages;
   // without it (the collector's raw search results) the repo must be at most a week old. Over all 749 data commits
   // to Dec 10 this matched only the lure waves (GitHub-Copilot-app, ai--manus2.0, ComfyUI/Upscayl/orca-community
   // copies, t3code-extended, ai-crypto-signals, Capri-AI, OllamaDesktop) and NabilRFG12/Reverse-Engineer-anything,
   // a real repo first seen 11 days after creation, which the age limit leaves out. language must be an explicit
-  // null: callers that don't pass it (undefined) skip this rule.
+  // null: callers that don't pass it (undefined) skip this rule. Dec 12 2026: forks >= 1/5 (was 1/4) to catch
+  // MANMAY01-bug/local-llm-chat-ui (223 stars / 50 forks, binary-only); over the last 120 data commits the looser
+  // ratio adds only that repo.
   for (const r of repos) {
-    if (r.language !== null || !r.createdAt || r.stars < README_ONLY_MIN_STARS || (r.forks ?? 0) * 4 < r.stars) continue;
+    if (r.language !== null || !r.createdAt || r.stars < README_ONLY_MIN_STARS || (r.forks ?? 0) * 5 < r.stars) continue;
     const created = Date.parse(r.createdAt);
     const seen = r.firstSeen ? Date.parse(`${r.firstSeen.slice(0, 10)}T23:59:59Z`) : now;
     if (seen - created <= README_ONLY_MAX_AGE_DAYS * 864e5) out.add(r.fullName.toLowerCase());
