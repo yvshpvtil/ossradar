@@ -33,6 +33,7 @@ import { getLanguage, languageSlug } from "@/lib/languages";
 import { RepoDetailsView } from "@/components/RepoDetailsView";
 import { InlineSignup } from "@/components/InlineSignup";
 import { ShareButton } from "@/components/ShareButton";
+import { repoFaq, repoFaqLd } from "@/lib/repoFaq";
 
 function ageText(iso: string): string {
   const d = Math.max(0, Math.round((new Date(getData().generatedAt).getTime() - new Date(iso).getTime()) / 86_400_000));
@@ -328,10 +329,13 @@ export default async function RepoPage({ params }: PageProps<"/repo/[owner]/[nam
     { name: altLabel(repo), path: repoPath(repo) },
   ]);
 
+  const faq = repoFaq(repo);
+
   return (
     <article className="grid gap-8 lg:grid-cols-[1fr_260px]">
       <JsonLd data={jsonLd} />
       <JsonLd data={crumbs} />
+      {faq.length > 0 && <JsonLd data={repoFaqLd(faq, `${SITE.url}${pagePath}`)} />}
       <div className="min-w-0">
         <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2">
           <BackButton fallbackHref="/" />
@@ -517,6 +521,20 @@ export default async function RepoPage({ params }: PageProps<"/repo/[owner]/[nam
               </li>
             ))}
           </ul>
+        )}
+
+        {faq.length > 0 && (
+          <section id="faq" className="mt-10">
+            <h2 className="mb-3 text-xl font-semibold tracking-tight">{altLabel(repo)} FAQ</h2>
+            <dl className="space-y-4">
+              {faq.map((f) => (
+                <div key={f.q}>
+                  <dt className="font-medium">{f.q}</dt>
+                  <dd className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{f.a}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
         )}
 
         {fromOwner.length > 0 && (

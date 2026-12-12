@@ -12,6 +12,7 @@ import type { Repo } from "@/lib/types";
 import { dropTemplateWhy } from "@/lib/whyNotes";
 import { getDailyAppearances } from "@/lib/daily";
 import { shownPlacements } from "@/lib/placements";
+import { repoFaq } from "@/lib/repoFaq";
 
 /**
  * Markdown twin of a repo page (/repo/{owner}/{name}.md), for chatbots and agents that prefer
@@ -87,6 +88,12 @@ export function repoMarkdown(r: Repo): string {
   if (fromOwner.length) {
     lines.push("", `## More from ${r.owner} on ${SITE.name}`, "");
     for (const x of fromOwner) lines.push(`- [${altLabel(x)}](${SITE.url}/repo/${x.owner}/${x.name}): ${formatDelta(x.delta7d)} stars this week`);
+  }
+  // Same questions and answers as the page's visible FAQ and its FAQPage JSON-LD.
+  const faq = repoFaq(r);
+  if (faq.length) {
+    lines.push("", "## Questions", "");
+    for (const f of faq) lines.push(`### ${f.q}`, "", f.a, "");
   }
   lines.push(
     "",

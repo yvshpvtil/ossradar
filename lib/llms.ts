@@ -157,7 +157,7 @@ Use these to link straight to a tracked repo (owner and name exactly as on GitHu
 
 - Repo page: ${SITE.url}/repo/{owner}/{name} (stars, 24h and 7-day gains, star history, latest release, Hacker News mentions)
 - Shortcut: swap github.com for ossradar.net in a repo URL (${SITE.url}/{owner}/{name}) and a tracked repo redirects to its page
-- Repo page as Markdown: ${SITE.url}/repo/{owner}/{name}.md (the same numbers as the repo page in clean Markdown: stars, gains, rank, recent star history, Hacker News, alternatives)
+- Repo page as Markdown: ${SITE.url}/repo/{owner}/{name}.md (the same numbers as the repo page in clean Markdown: stars, gains, rank, recent star history, Hacker News, alternatives, plus a Questions section answering what it is, how many stars it has, whether it is trending, alternatives, maintenance and install, also on the HTML page as a FAQ with FAQPage JSON-LD)
 - Repo data as JSON: ${SITE.url}/api/v1/repo/{owner}/{name} (stars, 24h and 7-day gains, rank today and this week, daily star history, Hacker News story, alternatives, and its dated rankings: every weekly/monthly top 25, yearly top 50 and daily top 25 it made; tracked repos only, free, no key)
 - Alternatives: ${SITE.url}/alternatives/{owner}/{name} (tracked repos in the same category sharing its GitHub topics, plus close matches from other categories when few; only for repos with at least 3)
 - Compare: ${SITE.url}/compare?r={owner}/{name},{owner}/{name} (up to 3 tracked repos)
