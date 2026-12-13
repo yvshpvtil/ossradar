@@ -1,0 +1,12 @@
+{
+ "fullName": "VoltAgent/claude-code-skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Unlike many bulk-generated skill repositories, this collection focuses on real-world Agent Skills created and used by actual engineering…",
+ "extractor": "heuristic",
+ "readmeHash": "8147ebf78109",
+ "version": 1,
+ "generatedAt": "2026-12-13T10:04:10.498Z"
+}

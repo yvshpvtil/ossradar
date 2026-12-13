@@ -1,0 +1,12 @@
+{
+ "fullName": "gosuda/The-Dalcom-Skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/gosuda/The-Dalcom-Skills/main/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Agent skills for agentic engineering, installable as plugin modules in Claude Code, Codex, Cursor, Grok, Kimi Code, Hermes Agent…",
+ "extractor": "heuristic",
+ "readmeHash": "0a769ed31568",
+ "version": 1,
+ "generatedAt": "2026-12-13T10:04:10.452Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "xsser/agx",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Your Google account has two separate quota pools: your IDE/CLI quota (Antigravity / API) and your Gemini Web Agent sandbox…",
+ "extractor": "heuristic",
+ "readmeHash": "762b7121b25e",
+ "version": 1,
+ "generatedAt": "2026-12-13T10:04:10.437Z"
+}
