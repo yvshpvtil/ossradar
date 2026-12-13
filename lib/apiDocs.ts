@@ -101,6 +101,18 @@ export const jsTrending = `const res = await fetch("${API_BASE}/trending");
 const { generatedAt, repos } = await res.json();
 console.log(generatedAt, repos.slice(0, 10).map((r) => \`\${r.fullName} +\${r.starsGained24h}\`));`;
 
+/** The remote MCP server's tools (app/mcp/route.ts), for /developers and its Markdown twin. */
+export const MCP_TOOLS = [
+  { name: "trending_repos", about: "today's top repos by stars gained in the last 24 hours (limit 1-100)" },
+  { name: "repo_stats", about: "one tracked repo's stars, 24h/7-day gains, rank today and this week, star history, Hacker News story, alternatives and roundup placements (owner/name or GitHub URL)" },
+  { name: "new_repos", about: "repos created in the last 30 days, by 7-day star gain" },
+  { name: "top_repos_for_period", about: "top repos of a UTC day, ISO week, month or year (period + optional key; omit key for the latest)" },
+  { name: "hub_repos", about: "top repos in a category, topic or language hub by 7-day gain (omit slug to list hubs)" },
+  { name: "hacker_news_repos", about: "tracked repos on Hacker News in the last 30 days, by story points" },
+];
+
+export const MCP_CONFIG = JSON.stringify({ mcpServers: { ossradar: { type: "http", url: `${SITE.url}/mcp` } } }, null, 2);
+
 export const API_TERMS = [
   "Free, no API key, no sign-up. Please link back to https://ossradar.net where you show the data.",
   "Data refreshes about once an hour (responses are cached for up to 10 minutes); polling more often than every 10 minutes gains nothing.",
@@ -137,6 +149,16 @@ export function apiDocsMarkdown(): string {
     `- \`GET ${API_BASE}/hacker-news\`: tracked repos posted to Hacker News in the last 30 days, ranked by their top story's points (the list on ${SITE.url}/hacker-news), each with the HN story (title, link, points, comments, date, Show HN flag) and the repo's stars and 7-day/24h star gains. The HN Algolia API has no GitHub star data and GitHub has no HN data; this joins them`,
     `- \`GET ${API_BASE}/category/{slug}\`, \`${API_BASE}/topic/{slug}\` and \`${API_BASE}/language/{slug}\`: one hub's top 100 tracked repos ranked by stars gained in the last 7 days (the lists on ${SITE.url}/category/{slug}, /topic/{slug} and /language/{slug}), e.g. ${API_BASE}/category/mcp, ${API_BASE}/topic/ai-agents or ${API_BASE}/language/rust, with the hub's tracked-repo count and combined 7-day gain. Indexes ranking every hub with its weekly leader: ${API_BASE}/category, ${API_BASE}/topic, ${API_BASE}/language`,
     `- OpenAPI 3.1 spec: ${API_BASE}/openapi.json (load it as an agent tool or custom GPT action). API catalog (RFC 9727): ${SITE.url}/.well-known/api-catalog`,
+    "",
+    "## MCP server",
+    "",
+    `${SITE.name} is also a remote MCP (Model Context Protocol) server at \`${SITE.url}/mcp\` (Streamable HTTP transport, stateless, no key, read-only). Add that URL as a remote/custom connector in Claude, ChatGPT, Cursor, VS Code, Grok or any MCP client, then ask \"what's trending on GitHub today?\" or \"how fast is owner/name growing?\". Tools:`,
+    "",
+    ...MCP_TOOLS.map((t) => `- \`${t.name}\`: ${t.about}`),
+    "",
+    "```json",
+    MCP_CONFIG,
+    "```",
     "",
     "## Quick start",
     "",

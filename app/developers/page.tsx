@@ -3,7 +3,7 @@ import Link from "next/link";
 import { breadcrumbLd, staticPageLd, ogDefaults, pageAlternates, RSS_ALTERNATE, twitterDefaults } from "@/lib/seo";
 import { PageNav } from "@/components/PageNav";
 import { JsonLd } from "@/components/JsonLd";
-import { API_BASE, API_TERMS, HISTORY_EXAMPLE, HISTORY_FIELDS, REPO_FIELDS, TRENDING_FIELDS, apiExamples, curlTrending, jsTrending, pythonTrending, type Field } from "@/lib/apiDocs";
+import { API_BASE, API_TERMS, MCP_CONFIG, MCP_TOOLS, HISTORY_EXAMPLE, HISTORY_FIELDS, REPO_FIELDS, TRENDING_FIELDS, apiExamples, curlTrending, jsTrending, pythonTrending, type Field } from "@/lib/apiDocs";
 import { SITE } from "@/lib/site";
 
 // <title> gets the " · OSS Radar" suffix from the root template; social cards carry the brand themselves.
@@ -131,6 +131,25 @@ export default function DevelopersPage() {
             action, and an <a className="underline" href="/.well-known/api-catalog">RFC 9727 API catalog</a>.
           </li>
         </ul>
+      </section>
+
+      <section aria-labelledby="mcp" className="mt-10 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+        <h2 id="mcp" className={h2}>MCP server</h2>
+        <p>
+          {SITE.name} is also a remote MCP (Model Context Protocol) server at <span className="font-mono">{SITE.url}/mcp</span> (Streamable HTTP,
+          stateless, no key, read-only). Add that URL as a remote or custom connector in Claude, ChatGPT, Cursor, VS Code, Grok or any MCP client, then ask
+          &quot;what&apos;s trending on GitHub today?&quot; or &quot;how fast is owner/name growing?&quot; and get answers from the same hourly data, with
+          ossradar.net links to cite. Tools:
+        </p>
+        <ul className="list-disc space-y-1 pl-5">
+          {MCP_TOOLS.map((t) => (
+            <li key={t.name}>
+              <span className="font-mono">{t.name}</span>: {t.about}
+            </li>
+          ))}
+        </ul>
+        <p>Client config (mcp.json / claude_desktop_config.json style):</p>
+        <pre className={pre}>{MCP_CONFIG}</pre>
       </section>
 
       <section aria-labelledby="quick-start" className="mt-10 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">

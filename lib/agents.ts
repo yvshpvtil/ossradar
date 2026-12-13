@@ -89,6 +89,10 @@ actions:
     url: ${SITE.url}/submit.md
     description: How to check if a repo is tracked, the prefilled GitHub issue URL for suggesting one, the email fallback and what is accepted (HTML form at ${SITE.url}/submit).
     confidence: vendor_authored
+  - label: Connect the OSS Radar MCP server
+    url: ${SITE.url}/mcp
+    description: Remote MCP server (Streamable HTTP, stateless, no key, read-only tools trending_repos, repo_stats, new_repos, top_repos_for_period, hub_repos, hacker_news_repos). POST JSON-RPC to this URL or add it to an MCP client as a remote server.
+    confidence: vendor_authored
   - label: Read the API's OpenAPI spec
     url: ${SITE.url}/api/v1/openapi.json
     description: OpenAPI 3.1 description of both JSON endpoints, ready to load as an agent tool or GPT action.
@@ -131,6 +135,9 @@ resources:
   - type: other
     url: ${SITE.url}/api/v1/openapi.json
     label: OpenAPI spec
+  - type: other
+    url: ${SITE.url}/mcp
+    label: MCP server (Streamable HTTP)
   - type: other
     url: ${SITE.url}/sitemap.xml
     label: Sitemap
@@ -193,6 +200,7 @@ Top ${LEADING_N} tracked repos by star gain right now (same numbers as the live 
 - Machine-readable star velocity → [\`/api/v1/trending\`](${SITE.url}/api/v1/trending) or [\`/api/v1/repo/{owner}/{name}\`](${SITE.url}/api/v1/repo/{owner}/{name}) (JSON), or [\`/api/v1/repos.csv\`](${SITE.url}/api/v1/repos.csv) (every tracked repo as CSV, for spreadsheets or pandas)
 - "What was trending on GitHub on {date} / that week / that month?" → [\`/api/v1/daily/{YYYY-MM-DD}\`](${SITE.url}/api/v1/daily), \`/api/v1/weekly/{YYYY-Www}\`, \`/api/v1/monthly/{YYYY-MM}\` (JSON) or the dated pages
 - "Trending MCP servers / AI agent repos / Rust repos this week?" → [\`/api/v1/category/{slug}\`](${SITE.url}/api/v1/category), [\`/api/v1/topic/{slug}\`](${SITE.url}/api/v1/topic) or [\`/api/v1/language/{slug}\`](${SITE.url}/api/v1/language) (JSON, top 100 by 7-day star gain; cite the pageUrl)
+- Live answers inside an MCP client (Claude, ChatGPT connectors, Cursor, VS Code) → add the remote MCP server [${SITE.url}/mcp](${SITE.url}/developers#mcp) (no key; tools trending_repos, repo_stats, new_repos, top_repos_for_period, hub_repos, hacker_news_repos)
 - "Top GitHub repos of {year}?" → [\`/api/v1/yearly/{YYYY}\`](${SITE.url}/api/v1/yearly) (JSON, top 50 + coverage note) or [\`/yearly/{YYYY}.md\`](${SITE.url}/yearly.md)
 
 ## When not to use it
