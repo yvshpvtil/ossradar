@@ -1,0 +1,12 @@
+{
+ "fullName": "scrolltide/ai-studio-skill",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm i -D playwright && npx playwright install chromium",
+ "source": "readme",
+ "readmeSummary": "A free Claude skill for websites that do something when you scroll.",
+ "extractor": "heuristic",
+ "readmeHash": "292ceee03320",
+ "version": 1,
+ "generatedAt": "2026-12-13T02:31:25.991Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "codeWithNitish01/OpenUltron",
+ "whoItsFor": null,
+ "useCases": [
+  "Hands-free voice. Offline \"Ultron\" wake word + faster-whisper speech-to-text, a deep metallic voice (Edge neural TTS, or fully offline SAPI)",
+  "Floating orb + holographic HUD. An always-on-top neural orb on your desktop, and a full-screen sci-fi HUD with live transcript at `/ultron`.",
+  "Sub-second replies. Instant local path for time, volume, media, brightness, lock and app launching (~0.1 s, no model call). Cloud replies st"
+ ],
+ "installCommand": "npm install -g omniroute",
+ "source": "readme",
+ "readmeSummary": "Say \"Ultron\". Ask anything. Get a spoken answer in under a second. Free cloud models when they're faster, a local model when you're offline…",
+ "extractor": "heuristic",
+ "readmeHash": "935fd42f3af3",
+ "version": 1,
+ "generatedAt": "2026-12-13T02:31:26.007Z"
+}

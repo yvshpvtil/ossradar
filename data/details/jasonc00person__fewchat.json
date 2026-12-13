@@ -1,0 +1,16 @@
+{
+ "fullName": "jasonc00person/fewchat",
+ "whoItsFor": null,
+ "useCases": [
+  "Comment-to-DM. Someone comments your keyword on a post or reel and gets your DM, plus an optional public reply under their comment. Works on",
+  "Story and DM automations. Trigger on a reply to your story, a story mention, a keyword in a DM, or someone's first message.",
+  "A visual flow builder. Messages with buttons and quick replies, delays, conditions, A/B splits and tags, drawn as cards on a canvas. Drafts "
+ ],
+ "installCommand": "npx wrangler tail   # live logs",
+ "source": "readme",
+ "readmeSummary": "Instagram DM automation you own. Someone comments a keyword on your reel, and they get your DM with the link, in about a second.",
+ "extractor": "heuristic",
+ "readmeHash": "abee9f8ace73",
+ "version": 1,
+ "generatedAt": "2026-12-13T02:31:26.010Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "anomalyco/baku",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://anoma.ly/release/baku/cli/stable/install | sh",
+ "source": "readme",
+ "readmeSummary": "Agents write Psychoscript. Blender does the rest.",
+ "extractor": "heuristic",
+ "readmeHash": "9c0fea1ec1a6",
+ "version": 1,
+ "generatedAt": "2026-12-13T02:31:26.002Z"
+}

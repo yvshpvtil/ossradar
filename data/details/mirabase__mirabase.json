@@ -1,0 +1,12 @@
+{
+ "fullName": "mirabase/mirabase",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/mirabase/mirabase/main/scripts/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Mirabase is the open-source agentic Dropbox: one engine that gives AI agents a file system, a knowledge base and long-term memory.",
+ "extractor": "heuristic",
+ "readmeHash": "4d270b2e6b4a",
+ "version": 1,
+ "generatedAt": "2026-12-13T02:31:26.212Z"
+}
