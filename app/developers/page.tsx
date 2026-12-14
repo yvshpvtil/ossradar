@@ -150,6 +150,14 @@ export default function DevelopersPage() {
         </ul>
         <p>Client config (mcp.json / claude_desktop_config.json style):</p>
         <pre className={pre}>{MCP_CONFIG}</pre>
+        <p>
+          Discovery: the{" "}
+          <a className="underline" href="/mcp/server-card">MCP Server Card</a> (SEP-2127) is at{" "}
+          <span className="font-mono">{SITE.url}/mcp/server-card</span> and the domain&apos;s{" "}
+          <a className="underline" href="/.well-known/ai-catalog.json">AI Catalog</a> at{" "}
+          <span className="font-mono">{SITE.url}/.well-known/ai-catalog.json</span>, so MCP clients and registries can find and configure the
+          server from the domain alone.
+        </p>
       </section>
 
       <section aria-labelledby="quick-start" className="mt-10 space-y-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">

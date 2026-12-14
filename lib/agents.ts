@@ -93,6 +93,10 @@ actions:
     url: ${SITE.url}/mcp
     description: Remote MCP server (Streamable HTTP, stateless, no key, read-only tools trending_repos, repo_stats, new_repos, top_repos_for_period, hub_repos, hacker_news_repos). POST JSON-RPC to this URL or add it to an MCP client as a remote server.
     confidence: vendor_authored
+  - label: Discover the MCP server (Server Card + AI Catalog)
+    url: ${SITE.url}/mcp/server-card
+    description: SEP-2127 MCP Server Card (name, version, streamable-http remote, supported protocol versions); listed in the domain AI Catalog at ${SITE.url}/.well-known/ai-catalog.json.
+    confidence: vendor_authored
   - label: Read the API's OpenAPI spec
     url: ${SITE.url}/api/v1/openapi.json
     description: OpenAPI 3.1 description of both JSON endpoints, ready to load as an agent tool or GPT action.

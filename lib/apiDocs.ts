@@ -160,6 +160,8 @@ export function apiDocsMarkdown(): string {
     MCP_CONFIG,
     "```",
     "",
+    `Discovery: the MCP Server Card (SEP-2127, \`application/mcp-server-card+json\`) is at ${SITE.url}/mcp/server-card and the domain's AI Catalog at ${SITE.url}/.well-known/ai-catalog.json, so MCP clients and registries can find and configure the server from the domain alone.`,
+    "",
     "## Quick start",
     "",
     "```bash",

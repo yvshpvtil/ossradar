@@ -13,6 +13,7 @@ import { SITE } from "@/lib/site";
  * binding (an edge-cached static response) and only slices it, so a call costs a few ms of CPU.
  */
 
+// Keep in sync with the static Server Card in public/mcp/server-card (+ public/.well-known/mcp/server-card.json).
 const PROTOCOL_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
 const SERVER_INFO = { name: "ossradar", title: "OSS Radar", version: "1.0.0", websiteUrl: SITE.url };
 const CORS: Record<string, string> = {

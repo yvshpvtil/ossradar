@@ -1,0 +1,19 @@
+{
+  "specVersion": "0.9",
+  "entries": [
+    {
+      "identifier": "urn:air:ossradar.net:mcp:oss-radar",
+      "displayName": "OSS Radar MCP server",
+      "type": "application/mcp-server-card+json",
+      "description": "Live GitHub trending data for open-source AI and developer-tool repos, updated hourly.",
+      "tags": [
+        "github",
+        "trending",
+        "open-source",
+        "ai",
+        "mcp"
+      ],
+      "url": "https://ossradar.net/mcp/server-card"
+    }
+  ]
+}
