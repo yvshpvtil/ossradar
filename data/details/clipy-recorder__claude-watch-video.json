@@ -1,0 +1,12 @@
+{
+ "fullName": "clipy-recorder/claude-watch-video",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/clipy-recorder/claude-watch-video/main/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Can Claude watch videos? Not on its own: Claude Code can't open a YouTube link or play a video file.",
+ "extractor": "heuristic",
+ "readmeHash": "65796efa7135",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:26.930Z"
+}

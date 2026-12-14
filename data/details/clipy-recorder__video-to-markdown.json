@@ -1,0 +1,12 @@
+{
+ "fullName": "clipy-recorder/video-to-markdown",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/clipy-recorder/video-to-markdown/main/video-to-markdown | bash -s -- \"https://www.youtube.com/watch?v=<id>\"",
+ "source": "readme",
+ "readmeSummary": "It is a small wrapper around the open-source Clipy CLI (npx @clipy/cli context import), which writes an AREC file: Markdown with a fixed…",
+ "extractor": "heuristic",
+ "readmeHash": "bf2ba73b3e02",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:26.595Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "mikutyan4/P-Accept",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Blind, peer-anchored acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML, CVPR, ACL) — and technically works…",
+ "extractor": "heuristic",
+ "readmeHash": "0f25329e990b",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:26.613Z"
+}

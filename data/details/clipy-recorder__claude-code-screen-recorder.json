@@ -1,0 +1,12 @@
+{
+ "fullName": "clipy-recorder/claude-code-screen-recorder",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/clipy-recorder/claude-code-screen-recorder/main/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "No prompt to write and no screenshots to paste. It works in the Claude Code terminal, the desktop app and VS Code, on macOS and Windows.",
+ "extractor": "heuristic",
+ "readmeHash": "99e56624c894",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:26.821Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "doorlessai/explainer-video",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx github:doorlessai/explainer-video vercel/ai",
+ "source": "readme",
+ "readmeSummary": "EN · 简中 · 日本語 · 한국어 · FR · PT-BR · TR · ID · ES",
+ "extractor": "heuristic",
+ "readmeHash": "560fdff4db53",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:26.698Z"
+}

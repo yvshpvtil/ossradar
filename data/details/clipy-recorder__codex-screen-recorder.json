@@ -1,0 +1,12 @@
+{
+ "fullName": "clipy-recorder/codex-screen-recorder",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/clipy-recorder/codex-screen-recorder/main/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "It is powered by Clipy, the open-source, AI-native screen recorder (Apache-2.0). This repo is the setup kit: installers, docs and tests.",
+ "extractor": "heuristic",
+ "readmeHash": "b7a3652a7c73",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:26.945Z"
+}

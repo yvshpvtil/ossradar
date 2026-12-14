@@ -1,0 +1,12 @@
+{
+ "fullName": "taskdeskdev/taskdesk",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Agents in a terminal stop all the time (\"should I continue?\"), need you to watch them and end when you close the laptop.",
+ "extractor": "heuristic",
+ "readmeHash": "22dcbaa75fd1",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:26.961Z"
+}

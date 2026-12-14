@@ -1,0 +1,12 @@
+{
+ "fullName": "corpdock-ai/corpdock",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "很多 10～100 人的中小企业想用 AI 提效，往往会掉进以下 三个真实大坑：",
+ "extractor": "heuristic",
+ "readmeHash": "540792f540cb",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:27.187Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "hi-harness/hi-harness",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Codex, Pi, and OpenClaw can already do a lot once you ask. But between conversations, it’s usually up to you to spot a change, remember…",
+ "extractor": "heuristic",
+ "readmeHash": "0385af29a48a",
+ "version": 1,
+ "generatedAt": "2026-12-14T17:38:27.192Z"
+}
