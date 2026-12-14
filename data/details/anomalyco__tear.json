@@ -1,0 +1,12 @@
+{
+ "fullName": "anomalyco/tear",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install --save-dev @anomaly/tear     # or: bun add -d / pnpm add -D / yarn add -D @anomaly/tear",
+ "source": "readme",
+ "readmeSummary": "tear is a toolkit for finding concurrency, state, and protocol bugs in real software—combining deterministic tests that drive real apps (one…",
+ "extractor": "heuristic",
+ "readmeHash": "f63f3e5ee74b",
+ "version": 1,
+ "generatedAt": "2026-12-14T02:02:19.797Z"
+}

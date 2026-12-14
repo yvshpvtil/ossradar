@@ -1,0 +1,12 @@
+{
+ "fullName": "egotv/open-cascade",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Open-source humanlike speech-to-speech, fully local alternative to GPT-Live (beat it 17 to 9 in blind calls)",
+ "extractor": "heuristic",
+ "readmeHash": "468b99ad0b29",
+ "version": 1,
+ "generatedAt": "2026-12-14T02:02:19.988Z"
+}

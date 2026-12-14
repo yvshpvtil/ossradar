@@ -1,0 +1,12 @@
+{
+ "fullName": "Generated-Computers/GCPU",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Every computer you have used puts the CPU in charge, with the GPU as its helper.",
+ "extractor": "heuristic",
+ "readmeHash": "7b3117d35b5c",
+ "version": 1,
+ "generatedAt": "2026-12-14T02:02:19.996Z"
+}

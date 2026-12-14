@@ -1,0 +1,12 @@
+{
+ "fullName": "HyunSeob/droidpod",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Turn a spare Android phone into a remote MCP server. Your agent can open native apps, read the screen and reply to notifications.",
+ "extractor": "heuristic",
+ "readmeHash": "88d1dfc502b2",
+ "version": 1,
+ "generatedAt": "2026-12-14T02:02:19.990Z"
+}
