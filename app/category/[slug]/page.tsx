@@ -4,6 +4,7 @@ import { EstimateNote } from "@/components/EstBadge";
 import { Leaderboard } from "@/components/Leaderboard";
 import { HubIndex } from "@/components/HubIndex";
 import { HubAlternatives } from "@/components/HubAlternatives";
+import { HubFaq } from "@/components/HubFaq";
 import { CATEGORIES, getCategory } from "@/lib/categories";
 import Link from "next/link";
 import { LeaderLinks } from "@/components/LeaderLinks";
@@ -147,6 +148,7 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
       <Leaderboard {...hubLeaderProps(repos, "week", Date.parse(getData().generatedAt))} showCategoryFilter={false} defaultPeriod="week" />
       <HubIndex repos={repos} label={category.label} />
       <HubAlternatives repos={repos} label={category.label} />
+      {category.slug !== "other" && <HubFaq path={path} label={category.label} kind="category" repos={repos} />}
       </div>
       </div>
     </>

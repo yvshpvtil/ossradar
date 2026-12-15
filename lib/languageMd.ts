@@ -3,6 +3,7 @@ import { repoBlurb } from "@/lib/blurb";
 import { getData, rankRepos } from "@/lib/data";
 import { formatNumber } from "@/lib/format";
 import { getLanguages, getReposByLanguage } from "@/lib/languages";
+import { hubFaq, hubFaqMarkdown } from "@/lib/hubFaq";
 import { SITE } from "@/lib/site";
 
 /**
@@ -37,6 +38,7 @@ export function languageMarkdown(lang: { slug: string; name: string; count: numb
   lines.push(
     "",
     "Gains marked est. are estimates for repos first seen less than a week ago. Each repo also has a Markdown page: append .md to its repo URL.",
+    ...hubFaqMarkdown(hubFaq({ label: lang.name, kind: "language", repos: ranked })),
     "",
     "## Other languages",
     "",

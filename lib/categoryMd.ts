@@ -3,6 +3,7 @@ import { repoBlurb } from "@/lib/blurb";
 import { CATEGORIES, type Category } from "@/lib/categories";
 import { getData, getReposByCategory, rankRepos } from "@/lib/data";
 import { formatNumber } from "@/lib/format";
+import { hubFaq, hubFaqMarkdown } from "@/lib/hubFaq";
 import { SITE } from "@/lib/site";
 
 /**
@@ -37,6 +38,7 @@ export function categoryMarkdown(c: Category): string {
   lines.push(
     "",
     "Gains marked est. are estimates for repos first seen less than a week ago. Each repo also has a Markdown page: append .md to its repo URL.",
+    ...(c.slug !== "other" ? hubFaqMarkdown(hubFaq({ label: c.label, kind: "category", repos: ranked })) : []),
     "",
     "## Other categories",
     "",

@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { EstimateNote } from "@/components/EstBadge";
 import { Leaderboard } from "@/components/Leaderboard";
 import { HubIndex } from "@/components/HubIndex";
+import { HubFaq } from "@/components/HubFaq";
 import { HubAlternatives } from "@/components/HubAlternatives";
 import { JsonLd } from "@/components/JsonLd";
 import { getData, rankRepos } from "@/lib/data";
@@ -83,6 +84,7 @@ export default async function TopicPage({ params }: PageProps<"/topic/[slug]">) 
       <Leaderboard {...hubLeaderProps(repos, "week", Date.parse(getData().generatedAt))} defaultPeriod="week" />
       <HubIndex repos={repos} label={label} />
       <HubAlternatives repos={repos} label={label} sameCategory={false} />
+      <HubFaq path={`/topic/${slug}`} label={label} kind="topic" repos={repos} />
     </>
   );
 }

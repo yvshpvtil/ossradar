@@ -3,6 +3,7 @@ import { repoBlurb } from "@/lib/blurb";
 import { categoryLabel } from "@/lib/categories";
 import { getData, rankRepos } from "@/lib/data";
 import { formatNumber } from "@/lib/format";
+import { hubFaq, hubFaqMarkdown } from "@/lib/hubFaq";
 import { SITE } from "@/lib/site";
 import { getReposByTopic, getTopics, relatedTopics, topicLabel, topicVariants } from "@/lib/topics";
 
@@ -39,6 +40,7 @@ export function topicMarkdown(slug: string): string {
   });
   const related = relatedTopics(repos, { exclude: slug, limit: 12 });
   lines.push("", "Gains marked est. are estimates for repos first seen less than a week ago. Each repo also has a Markdown page: append .md to its repo URL.");
+  lines.push(...hubFaqMarkdown(hubFaq({ label, kind: "topic", repos })));
   if (related.length) {
     lines.push("", "## Related topics", "", ...related.map((t) => `- ${topicLabel(t.slug)} (${t.overlap} shared repos): ${SITE.url}/topic/${t.slug}.md`));
   }

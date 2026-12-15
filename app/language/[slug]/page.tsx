@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { EstimateNote } from "@/components/EstBadge";
 import { Leaderboard } from "@/components/Leaderboard";
 import { HubIndex } from "@/components/HubIndex";
+import { HubFaq } from "@/components/HubFaq";
 import { HubAlternatives } from "@/components/HubAlternatives";
 import { JsonLd } from "@/components/JsonLd";
 import { getData, rankRepos } from "@/lib/data";
@@ -108,6 +109,7 @@ export default async function LanguagePage({ params }: PageProps<"/language/[slu
       <Leaderboard {...hubLeaderProps(repos, "week", Date.parse(getData().generatedAt))} defaultPeriod="week" />
       <HubIndex repos={repos} label={lang.name} />
       <HubAlternatives repos={repos} label={lang.name} sameCategory={false} />
+      <HubFaq path={path} label={lang.name} kind="language" repos={repos} />
     </>
   );
 }
