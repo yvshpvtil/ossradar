@@ -1,0 +1,12 @@
+{
+ "fullName": "JJordan0C/owlr-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "cargo install --locked --git https://github.com/JJordan0C/owlr-ai",
+ "source": "readme",
+ "readmeSummary": "Watch your coding agent work. owlr follows Claude Code and Codex live in VS Code: every file the agent edits opens and is replayed as it…",
+ "extractor": "heuristic",
+ "readmeHash": "cb53d730161b",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.375Z"
+}

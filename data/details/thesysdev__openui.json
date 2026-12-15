@@ -1,0 +1,12 @@
+{
+ "fullName": "thesysdev/openui",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx @openuidev/cli@latest create --name genui-chat-app",
+ "source": "readme",
+ "readmeSummary": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language.",
+ "extractor": "heuristic",
+ "readmeHash": "c67fef8af05a",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.591Z"
+}

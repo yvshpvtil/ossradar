@@ -1,0 +1,12 @@
+{
+ "fullName": "bubugx/lumo",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "一个本地优先的 AI 工作台，连接你熟悉的 Agent、项目资料与专业工具，陪你完成从需求、设计到开发、验证与交付的工作，也让例行任务的结果送达你常用的消息工具。",
+ "extractor": "heuristic",
+ "readmeHash": "29a0f84000cb",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.348Z"
+}

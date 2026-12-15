@@ -1,0 +1,12 @@
+{
+ "fullName": "gulucaptain/Best-Paper-Writing-Skill",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Distilled from 60 CVPR / ICCV / NeurIPS award papers | Works with Claude, Codex, Gemini and other agents",
+ "extractor": "heuristic",
+ "readmeHash": "8a13a172b255",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.661Z"
+}

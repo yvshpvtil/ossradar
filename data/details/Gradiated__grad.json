@@ -1,0 +1,12 @@
+{
+ "fullName": "Gradiated/grad",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install gradiated/tap/grad",
+ "source": "readme",
+ "readmeSummary": "grad is an open-source post-training stack for building task-specific models.",
+ "extractor": "heuristic",
+ "readmeHash": "abba1dc0f847",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.338Z"
+}

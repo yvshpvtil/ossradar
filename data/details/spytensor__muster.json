@@ -1,0 +1,12 @@
+{
+ "fullName": "spytensor/muster",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Muster is an open-source, self-hosted alternative to Tencent WorkBuddy (the agent workspace employees use) and Microsoft Agent 365 (the…",
+ "extractor": "heuristic",
+ "readmeHash": "f0691f54a9db",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.822Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "future-agi/omega",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm i -g @future-agi/omega",
+ "source": "readme",
+ "readmeSummary": "Docs · Install TUI · Quickstart · Code Examples · Sealed internal evaluations · Comparisons · Architecture · Why Always Omega · Cookbook",
+ "extractor": "heuristic",
+ "readmeHash": "4c22154e0321",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.358Z"
+}

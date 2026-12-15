@@ -1,0 +1,12 @@
+{
+ "fullName": "AetherLabsAI/GameAnything",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "uv tool install git+https://github.com/AetherLabsAI/GameAnything    # 1. the gameanything command",
+ "source": "readme",
+ "readmeSummary": "English | 简体中文",
+ "extractor": "heuristic",
+ "readmeHash": "a6dadad1ba71",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.817Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "brunnojob/stackatlas",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx stackatlas",
+ "source": "readme",
+ "readmeSummary": "StackAtlas is the first tab you open before touching code. See where each project stopped, what its next step is, and which domains…",
+ "extractor": "heuristic",
+ "readmeHash": "375357c10330",
+ "version": 1,
+ "generatedAt": "2026-12-15T02:27:55.599Z"
+}
