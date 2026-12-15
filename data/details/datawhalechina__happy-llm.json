@@ -1,0 +1,12 @@
+{
+ "fullName": "datawhalechina/happy-llm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "&emsp;&emsp;本项目是一个系统性的 LLM 学习教程，将从 NLP 的基本研究方法出发，根据 LLM 的思路及原理逐层深入，依次为读者剖析 LLM 的架构基础和训练过程。",
+ "extractor": "heuristic",
+ "readmeHash": "1a15e20adffe",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.893Z"
+}

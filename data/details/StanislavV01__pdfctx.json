@@ -1,0 +1,12 @@
+{
+ "fullName": "StanislavV01/pdfctx",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install pdfctx                      # or run without installing: uvx pdfctx …",
+ "source": "readme",
+ "readmeSummary": "Document retrieval for AI agents: PDF, Word, PowerPoint, HTML and Markdown.",
+ "extractor": "heuristic",
+ "readmeHash": "e25cce6cc1f4",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.687Z"
+}

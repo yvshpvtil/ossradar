@@ -1,0 +1,12 @@
+{
+ "fullName": "saadkamal/opensky",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Opensky lets you control your desktop by voice or text on macOS, Windows and Linux.",
+ "extractor": "heuristic",
+ "readmeHash": "ccb99c629360",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.481Z"
+}

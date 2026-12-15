@@ -1,0 +1,12 @@
+{
+ "fullName": "crispens/fanqiecli",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://api.fanqiecli.com/api/cli/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "番茄小说下载器 & 免费在线阅读器 —— 网页书城阅读器 + 免依赖跨平台单文件 CLI + AI Agent 原生 Skill。 支持番茄免费小说搜书、看目录、在线沉浸阅读与整本批量导出 TXT；不依赖模拟器、不装 App、不做字体反混淆，全部接口直出明文。",
+ "extractor": "heuristic",
+ "readmeHash": "21629ff1e0ab",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.468Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "walidboulanouar/freefall",
+ "whoItsFor": null,
+ "useCases": [
+  "Native macOS app. A menu-bar app with push to talk (hold ⌃Space), an on-screen companion that shows where it is about to act, and four input",
+  "Spoken replies. Every reply is spoken as it arrives, on your Mac with no key and no network. An OpenAI voice is optional. ⌃Space or Esc stop",
+  "Any model. One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, vLLM or any OpenAI-compati"
+ ],
+ "installCommand": "pip install -e \".[dev]\"            # add ,voice for the microphone: \".[dev,voice]\"",
+ "source": "readme",
+ "readmeSummary": "Freefall is a voice and screen agent for macOS that works with any model: OpenAI, Anthropic, Google Gemini…",
+ "extractor": "heuristic",
+ "readmeHash": "7e3628b7258f",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.511Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "yzsind/wodenbase",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d --name wodenbase \\",
+ "source": "readme",
+ "readmeSummary": "A high-performance MySQL-compatible database for HTAP and AI agents",
+ "extractor": "heuristic",
+ "readmeHash": "6c509152de10",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.745Z"
+}

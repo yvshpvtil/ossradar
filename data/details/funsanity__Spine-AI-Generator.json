@@ -1,0 +1,12 @@
+{
+ "fullName": "funsanity/Spine-AI-Generator",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "把一张 2D 立绘自动拆成部件、生成骨架、导出成 Spine 工程的本地工具。",
+ "extractor": "heuristic",
+ "readmeHash": "9997dcbeb43e",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:07.027Z"
+}

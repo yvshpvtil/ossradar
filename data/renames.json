@@ -11,6 +11,7 @@
   "advisorswitch/fl-studio": "2026-11-11",
   "aetherlabsai/video2world": "2026-12-15",
   "agdinis/manus--ai": "2026-11-13",
+  "agentscope-ai/qwenpaw": "2026-12-15",
   "agentscope-ai/reme": "2026-12-09",
   "ahmadhassan-bted/autoswarm-shadow-adapter": "2026-11-23",
   "ahmadhassan-bted/openopc-shadow-adapter": "2026-11-23",
@@ -241,7 +242,7 @@
   "josefchen/muster": "2026-12-15",
   "josssphzhou/groki-bot": "2026-12-02",
   "jsabguy1-cpu/ai--manus": "2026-11-13",
-  "juliobsz/skills": "2026-11-25",
+  "juliobsz/skills": "2026-12-15",
   "kaomei/explainer-video": "2026-12-14",
   "kaomei/stickman-video-director": "2026-12-12",
   "kayraucklnc/beluga": "2026-11-11",
@@ -302,7 +303,7 @@
   "minglink/dsh-workflows": "2026-12-13",
   "minimax-ai/minimax-h3": "2026-11-11",
   "minimax-ai/openagentcore": "2026-11-11",
-  "miuuyy/codex-chatgpt-web": "2026-12-08",
+  "miuuyy/codex-chatgpt-web": "2026-12-15",
   "miuuyy/octopus-si-os": "2026-11-11",
   "mocasus/unprompted": "2026-12-11",
   "moh4696/inkworks-skill": "2026-12-12",
@@ -509,6 +510,7 @@
   "yetone/cumora": "2026-12-10",
   "youw/ai--manus": "2026-11-14",
   "ysunyang4/webagent": "2026-11-19",
+  "yzsind/mydb": "2026-12-15",
   "zeekk0/opensakura": "2026-12-06",
   "zephyr4123/speakmore": "2026-12-07",
   "zichuanlan/agent-purge": "2026-12-01",
@@ -557,6 +559,7 @@
   "ucs-care-group/mailcraft": "UCSLabs/mailcraft",
   "vecszn/polystrata": "simplexai-labs/PolyStrata",
   "wrong-nebula/forma": "wrong-nebula/sculta",
-  "xevrion/breakscale": "workersio/breakscale"
+  "xevrion/breakscale": "workersio/breakscale",
+  "yzsind/mydb": "yzsind/wodenbase"
  }
 }

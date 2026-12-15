@@ -1,0 +1,12 @@
+{
+ "fullName": "Elfonie/TypePatchLLM",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Recover types locally. Ask your agent about the code that matters.",
+ "extractor": "heuristic",
+ "readmeHash": "3b53d9cfb98e",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:07.101Z"
+}

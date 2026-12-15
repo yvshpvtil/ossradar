@@ -1,0 +1,16 @@
+{
+ "fullName": "EschatiaLabs/localdive",
+ "whoItsFor": null,
+ "useCases": [
+  "Decision loop picks each action with one forward pass and a probability. The optional brain writes replies, text to type and spoken status l",
+  "Do mode carries out a task. It can click, type, scroll, drag, open apps and press keys.",
+  "Show me mode points at the right control, draws a ring or box and explains the next step. It never clicks in this mode."
+ ],
+ "installCommand": "brew install eschatialabs/tap/localdive",
+ "source": "readme",
+ "readmeSummary": "Install and start Ollama 0.12.11 or newer for the default model profiles. The decider reads first-token logprobs. Then install localdive.",
+ "extractor": "heuristic",
+ "readmeHash": "08a606afb1f3",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.702Z"
+}

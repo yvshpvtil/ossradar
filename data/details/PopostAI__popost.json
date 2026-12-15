@@ -1,0 +1,12 @@
+{
+ "fullName": "PopostAI/popost",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g popost && popost install — help me install Popost and remake viral content.",
+ "source": "readme",
+ "readmeSummary": "Popost is a social content remake and creation Skill for 20+ AI agents, including Codex, Claude Code (CC), DSH, and WorkBuddy.",
+ "extractor": "heuristic",
+ "readmeHash": "9a44eba12bbe",
+ "version": 1,
+ "generatedAt": "2026-12-15T14:06:06.934Z"
+}
