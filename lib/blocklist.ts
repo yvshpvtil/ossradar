@@ -49,6 +49,10 @@ export const BLOCKED_REPOS = new Set<string>([
   // .7z; single-repo account with 0 followers, 223 stars / 50 forks within 7 hours of creation (Dec 11 19:20Z).
   // Also caught by the README-only rule in starFarmNames (forks >= 1/5 of stars since this block).
   "manmay01-bug/local-llm-chat-ui",
+  // Dec 15 2026: advertising list, not software: a "ranking" of 84 paid OpenAI/Claude API relay/reseller sites whose
+  // description is a keyword-stuffed SEO string ("OpenAI API reseller · Claude API discount · cheapest ..."); repo is
+  // README + index.html + data, 479 stars / 33 forks within 4 days of creation (Dec 11).
+  "lmdk321321/ai-api-gateway-rankings",
 ]);
 
 export const BLOCKED_OWNERS = new Set<string>([

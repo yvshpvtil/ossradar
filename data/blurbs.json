@@ -251,6 +251,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:12:55.805Z"
  },
+ "Misakago/langcore-live2d-studio": {
+  "text": "A browser studio for animating Live2D characters with WebGL2, physics and local ARKit-style face tracking.",
+  "basis": "76f314cfd981",
+  "source": "manual translation",
+  "generatedAt": "2026-12-15T02:21:46.313Z"
+ },
  "NerverDevs/nervecenter": {
   "text": "Dashboard for managing new-api / sub2api relay accounts: balances, API keys, usage, rate multipliers and model price comparison.",
   "basis": "cb052b214cf2",
@@ -527,6 +533,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:13:29.506Z"
  },
+ "corpdock-ai/corpdock": {
+  "text": "A self-hosted AI agent workbench for small businesses, deployed with Docker and linked to Feishu, DingTalk and WeCom.",
+  "basis": "4e2ef6bda4cb",
+  "source": "manual translation",
+  "generatedAt": "2026-12-15T02:21:46.312Z"
+ },
  "cporter202/API-mega-list": {
   "text": "A directory of 11,860 APIs in 24 categories, such as AI, agents and automation, for building apps and automations.",
   "basis": "a1500baad311",
@@ -784,6 +796,12 @@
   "basis": "8af897a81ff5",
   "source": "manual translation",
   "generatedAt": "2026-10-20T16:57:10.014Z"
+ },
+ "ldjx7/multi-agent-account-manager": {
+  "text": "A Tauri desktop and mobile app for isolating multiple AI assistant accounts and orchestrating multi-agent group chats.",
+  "basis": "6df57951eb84",
+  "source": "manual translation",
+  "generatedAt": "2026-12-15T02:21:46.313Z"
  },
  "leopard627/fire-your-seo-agency": {
   "text": "Claude Code skill that audits and optimizes a site for search and AI answers (SEO, AEO, GEO, LLMO and Naver).",
