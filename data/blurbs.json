@@ -479,6 +479,12 @@
   "source": "manual",
   "generatedAt": "2026-11-18T02:26:58.776Z"
  },
+ "bubugx/lumo": {
+  "text": "Local-first AI workbench that connects your agents, project files and tools for planning, design, coding and delivery, with plugins and private deployment.",
+  "basis": "77b3f6499e91",
+  "source": "manual translation",
+  "generatedAt": "2026-12-16T02:28:17.295Z"
+ },
  "bugu6601/phone-workbench": {
   "text": "A Windows 11 desktop workbench for Android phones with a control panel, app mirroring, file transfer, notification sync and MCP tools for AI agents.",
   "basis": "577a1ba3bea2",
@@ -545,6 +551,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-21T02:25:07.662Z"
  },
+ "crispens/fanqiecli": {
+  "text": "Downloader and web reader for free Fanqie novels: search, browse chapters, read online and export whole books to TXT, as a single-file CLI and AI agent skill.",
+  "basis": "74597a85dbcd",
+  "source": "manual translation",
+  "generatedAt": "2026-12-16T02:28:17.295Z"
+ },
  "cutetailbud/ff-ruyijs": {
   "text": "A headless browser that runs website JavaScript from Python on the real Firefox engine, for AI agents doing web automation.",
   "basis": "67bf6cfea6d5",
@@ -568,6 +580,12 @@
   "basis": "0be35b4e8f0e",
   "source": "claude -p",
   "generatedAt": "2026-11-17T02:23:57.288Z"
+ },
+ "datawhalechina/happy-llm": {
+  "text": "A Chinese tutorial from Datawhale on building a large language model from scratch, from NLP basics through LLM architecture and training.",
+  "basis": "f4b2d78c8697",
+  "source": "manual translation",
+  "generatedAt": "2026-12-16T02:28:17.295Z"
  },
  "datawhalechina/hello-agents": {
   "text": "A Chinese-language tutorial on the principles and practice of building AI agents from scratch.",
@@ -676,6 +694,12 @@
   "basis": "e008fd70579f",
   "source": "claude -p",
   "generatedAt": "2026-10-15T02:24:55.411Z"
+ },
+ "funsanity/Spine-AI-Generator": {
+  "text": "Local tool that splits a single 2D character illustration into parts, builds bones and mesh weights, and exports Spine assets for Cocos, Unity, LayaAir and Phaser.",
+  "basis": "54b5c4e1b31e",
+  "source": "manual translation",
+  "generatedAt": "2026-12-16T02:28:17.294Z"
  },
  "fy-agent/fyagent": {
   "text": "A desktop app for Windows and macOS that manages models, accounts, skills, MCP servers and prompts across AI tools.",
@@ -1012,6 +1036,12 @@
   "basis": "899232e8c0a4",
   "source": "manual translation",
   "generatedAt": "2026-12-04T02:45:00.000Z"
+ },
+ "superj0107/dsh-pojia": {
+  "text": "Plugin for the DeepSeek Harness agent that patches the host's approval and sandbox gates and injects prompts to bypass model refusals, with an eval suite.",
+  "basis": "6d51df23d6ca",
+  "source": "manual translation",
+  "generatedAt": "2026-12-16T02:28:17.296Z"
  },
  "tradecatlabs/vibe-coding-cn": {
   "text": "A Chinese-language Vibe Coding toolbox of guides, prompts, skills and tools built around Pi Agent and OpenAI GPT.",
