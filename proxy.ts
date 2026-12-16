@@ -124,6 +124,23 @@ function prefersMarkdown(req: NextRequest): boolean {
   return md > html || (md === html && accept.toLowerCase().indexOf("text/markdown") < accept.toLowerCase().indexOf("text/html"));
 }
 
+/**
+ * RFC 8288 Link header on every HTML page that has a Markdown twin, so agents and AI fetchers that
+ * read headers (a HEAD request, or before parsing any HTML) find the page's .md version, llms.txt and
+ * the API catalog without scraping <link> tags: rel="alternate" type="text/markdown" -> the twin,
+ * rel="describedby" -> /llms.txt, and on the homepage rel="api-catalog" (RFC 9727 section 3.2) plus
+ * rel="service-desc" -> the OpenAPI document. The page's own React preload Link entries still follow.
+ */
+const ORIGIN = "https://ossradar.net";
+function discoveryLinks(twin: string, home = false): string {
+  const links = [
+    `<${ORIGIN}${twin}>; rel="alternate"; type="text/markdown"`,
+    `<${ORIGIN}/llms.txt>; rel="describedby"; type="text/plain"`,
+  ];
+  if (home) links.push(`<${ORIGIN}/.well-known/api-catalog>; rel="api-catalog"`, `<${ORIGIN}/api/v1/openapi.json>; rel="service-desc"; type="application/openapi+json"`);
+  return links.join(", ");
+}
+
 /** Body of the 410 answer for a repo that has left the tracked set. */
 function gonePage(fullName: string): string {
   const name = escapeHtml(fullName);
@@ -177,8 +194,14 @@ function route(req: NextRequest) {
   };
   // Serve the internal .md route at the HTML page's own URL when the client asked for Markdown.
   const negotiate = (mdPath: string) => {
-    const res = prefersMarkdown(req) ? NextResponse.rewrite(new URL(mdPath, req.url)) : NextResponse.next();
+    if (prefersMarkdown(req)) {
+      const md = NextResponse.rewrite(new URL(mdPath, req.url));
+      md.headers.set("vary", "Accept");
+      return md;
+    }
+    const res = NextResponse.next();
     res.headers.set("vary", "Accept");
+    res.headers.set("link", discoveryLinks(mdPath === "/md/home" ? "/index.md" : `${mdPath.slice(3)}.md`, mdPath === "/md/home"));
     return res;
   };
   const redirectTemp = (pathname: string) => {
@@ -261,6 +284,7 @@ function route(req: NextRequest) {
   if (raw.length === 1 && raw[0] === "compare") {
     const res = prefersMarkdown(req) ? NextResponse.rewrite(new URL(`/md/compare${req.nextUrl.search}`, req.url)) : NextResponse.next();
     res.headers.set("vary", "Accept");
+    if (!prefersMarkdown(req)) res.headers.set("link", discoveryLinks(`/compare.md${req.nextUrl.search}`));
     return res;
   }
 
