@@ -1,0 +1,12 @@
+{
+ "fullName": "Sasha-xdd/llm-jailbreak-hub",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Our review workflow starts with JailbreakHub’s curated prompt set to probe a model’s handling of prompt injection, role framing, and social…",
+ "extractor": "heuristic",
+ "readmeHash": "c758f42f9e21",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.550Z"
+}

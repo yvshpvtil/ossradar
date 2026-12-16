@@ -1,0 +1,12 @@
+{
+ "fullName": "0xff-ai/ael",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "cargo install --path crates/ael-cli",
+ "source": "readme",
+ "readmeSummary": "AEL is versioned alongside the code itself, living under .ael/. You can think of it as a typed KCL overlay where components, boundaries…",
+ "extractor": "heuristic",
+ "readmeHash": "a6ef1cfc2c06",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.122Z"
+}

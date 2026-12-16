@@ -1,0 +1,12 @@
+{
+ "fullName": "d2lang/d2",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://d2lang.com/install.sh | sh -s --",
+ "source": "readme",
+ "readmeSummary": "Open in Playground · Browse more examples",
+ "extractor": "heuristic",
+ "readmeHash": "554a105908a1",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.372Z"
+}

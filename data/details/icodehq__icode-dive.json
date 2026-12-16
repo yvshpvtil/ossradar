@@ -1,0 +1,12 @@
+{
+ "fullName": "icodehq/icode-dive",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "iCode Dive is an open-source computer-use harness: a floating Dive Bar, an on-demand Console workspace, a transparent target Overlay…",
+ "extractor": "heuristic",
+ "readmeHash": "2f9060dabeca",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:45.953Z"
+}

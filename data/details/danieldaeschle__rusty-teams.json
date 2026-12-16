@@ -1,0 +1,16 @@
+{
+ "fullName": "danieldaeschle/rusty-teams",
+ "whoItsFor": null,
+ "useCases": [
+  "Pin order, chat folders, hidden teams, Muted and Meeting chats sections",
+  "Channel posts as in Teams: one card per post, latest replies, inline reply, posts with a subject",
+  "Channel tabs, Shared tab, per-channel notifications"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.",
+ "extractor": "heuristic",
+ "readmeHash": "d4b50700d453",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.141Z"
+}

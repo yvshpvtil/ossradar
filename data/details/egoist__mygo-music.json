@@ -1,0 +1,16 @@
+{
+ "fullName": "egoist/mygo-music",
+ "whoItsFor": null,
+ "useCases": [
+  "Local files (MP3, FLAC, Ogg Vorbis, WAV, and ALAC, FLAC or AAC in .m4a and .aac) with tags, covers and `.lrc` lyrics",
+  "Playlists, liked songs, search, albums and artists",
+  "Now Playing with lyric stage styles, cover wall, queue, shuffle and repeat"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A native desktop music player written in Go with MyGo, no WebView. It plays your local files out of the box…",
+ "extractor": "heuristic",
+ "readmeHash": "d144737d48fa",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.169Z"
+}

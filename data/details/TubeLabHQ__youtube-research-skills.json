@@ -1,0 +1,12 @@
+{
+ "fullName": "TubeLabHQ/youtube-research-skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add TubeLabHQ/youtube-research-skills",
+ "source": "readme",
+ "readmeSummary": "Practical AI agent skills for YouTube research, powered by the TubeLab MCP.",
+ "extractor": "heuristic",
+ "readmeHash": "fdfefbf76e6e",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:45.922Z"
+}

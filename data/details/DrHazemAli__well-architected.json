@@ -1,0 +1,12 @@
+{
+ "fullName": "DrHazemAli/well-architected",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g ./well-architected-cli-1.0.2.tgz",
+ "source": "readme",
+ "readmeSummary": "Well Architected is the full architectural set for AI-assisted software work: skills, long-form references, deterministic checks…",
+ "extractor": "heuristic",
+ "readmeHash": "a502219fadf5",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.420Z"
+}

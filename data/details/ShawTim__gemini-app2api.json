@@ -1,0 +1,12 @@
+{
+ "fullName": "ShawTim/gemini-app2api",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d --name gemini-app2api --init --restart unless-stopped \\",
+ "source": "readme",
+ "readmeSummary": "Your coding agents. Your Gemini subscriptions. Zero-dependency native HTTP/2.",
+ "extractor": "heuristic",
+ "readmeHash": "ab9284fbda72",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.199Z"
+}

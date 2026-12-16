@@ -1,0 +1,12 @@
+{
+ "fullName": "realchendahuang/tonenote",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add https://tonenote.chendahuang.com",
+ "source": "readme",
+ "readmeSummary": "Open-source Brand House design system for human engineers and AI coding agents — one zero-drift token schema compiled across React 19, Vue…",
+ "extractor": "heuristic",
+ "readmeHash": "08226fd524a4",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:45.932Z"
+}

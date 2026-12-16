@@ -1,0 +1,16 @@
+{
+ "fullName": "R3DRUN3/loop",
+ "whoItsFor": null,
+ "useCases": [
+  "Authorized external security assessment: nmap scanning (`scand`) and ProjectDiscovery recon (`reconsd`: subfinder, httpx, katana, nuclei) th",
+  "Web investigation: reach and analyze any public host via `fetchd`.",
+  "Your domain: point the worker at a Jira, a repo, a data warehouse, a ticketing system: add a `RemoteMCPServer`, edit the worker prompt, done"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Hand loop a goal. A planner and a pool of workers (LLM agents running on your cluster) explore the problem, take actions and write back…",
+ "extractor": "heuristic",
+ "readmeHash": "1e7c4429c2f7",
+ "version": 1,
+ "generatedAt": "2026-12-16T02:31:46.531Z"
+}
