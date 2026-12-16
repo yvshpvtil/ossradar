@@ -1,0 +1,12 @@
+{
+ "fullName": "daugf2527/maiyulao-cad",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/daugf2527/maiyulao-cad/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "English | 简体中文 (完整中文推广版)",
+ "extractor": "heuristic",
+ "readmeHash": "8a202228fb47",
+ "version": 1,
+ "generatedAt": "2026-12-16T18:06:32.030Z"
+}

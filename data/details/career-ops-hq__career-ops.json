@@ -1,0 +1,12 @@
+{
+ "fullName": "career-ops-hq/career-ops",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx @santifer/career-ops init",
+ "source": "readme",
+ "readmeSummary": "https://github.com/user-attachments/assets/17bd24de-0932-47be-be72-7e9a58c996d4",
+ "extractor": "heuristic",
+ "readmeHash": "3d4bcb386c60",
+ "version": 1,
+ "generatedAt": "2026-12-16T18:06:31.751Z"
+}

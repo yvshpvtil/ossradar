@@ -1,0 +1,16 @@
+{
+ "fullName": "pibotspace/PiBot",
+ "whoItsFor": null,
+ "useCases": [
+  "Bots and roles. Create Bots with a name, a role (developer, researcher, writer, translator, …), their own model, skills, permissions and mem",
+  "Direct and group chats. A group has a coordinator that plans, hands steps to members and collects the results; you confirm the plan before i",
+  "Working folders and changes. Bots work inside folders you choose. Every change is listed, reviewable and, on macOS, restorable from automati"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Tell Pi what you need. A team of AI Bots plans it and does it on your own computer, and every risky step waits for your OK…",
+ "extractor": "heuristic",
+ "readmeHash": "016ee3c5c9d1",
+ "version": 1,
+ "generatedAt": "2026-12-16T18:06:31.985Z"
+}

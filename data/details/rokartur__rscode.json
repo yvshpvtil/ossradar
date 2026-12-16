@@ -1,0 +1,12 @@
+{
+ "fullName": "rokartur/rscode",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install --cask rscode",
+ "source": "readme",
+ "readmeSummary": "Compare RSCode with VS Code and Zed in the latest release notes.",
+ "extractor": "heuristic",
+ "readmeHash": "ab1ca0cf4b1e",
+ "version": 1,
+ "generatedAt": "2026-12-16T18:06:31.728Z"
+}

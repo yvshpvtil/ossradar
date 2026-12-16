@@ -1,0 +1,12 @@
+{
+ "fullName": "joyzhang14-14/STBLarge",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run --rm --gpus all --init --hostname stblarge --user \"$(id -u):$(id -g)\" \\",
+ "source": "readme",
+ "readmeSummary": "Single NVIDIA DGX Spark • 131 GB memory • single stream • cold start",
+ "extractor": "heuristic",
+ "readmeHash": "7047a1ed31b1",
+ "version": 1,
+ "generatedAt": "2026-12-16T18:06:31.957Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "watchingyourback1/ai-video-pricing-index",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -i --rm aivideowatch-mcp",
+ "source": "readme",
+ "readmeSummary": "Compare US prices by model, platform and duration through the live calculator or the API. This repository also includes a local MCP server.",
+ "extractor": "heuristic",
+ "readmeHash": "05b7411e4f7d",
+ "version": 1,
+ "generatedAt": "2026-12-16T18:06:31.800Z"
+}
