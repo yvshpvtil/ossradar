@@ -1,0 +1,12 @@
+{
+ "fullName": "lymvista/DeskDive",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "16.3 MB native Rust open-source alternative to OpenAI Skydive. Millisecond local clicks with any model.",
+ "extractor": "heuristic",
+ "readmeHash": "7b851586b9a8",
+ "version": 1,
+ "generatedAt": "2026-12-16T07:04:07.386Z"
+}

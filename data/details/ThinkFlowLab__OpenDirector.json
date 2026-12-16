@@ -1,0 +1,16 @@
+{
+ "fullName": "ThinkFlowLab/OpenDirector",
+ "whoItsFor": null,
+ "useCases": [
+  "Use the built-in assistant or an external agent to create in Chat or Canvas.",
+  "Generate text, images, audio, and video with the models you connect. Reuse assets as references and compare versions in the generation histo",
+  "Edit images, video, and audio. Create declarative motion graphics in Motion Studio."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "OpenDirector is a local-first, open-source AI video harness for multimodal creation on desktop and in the browser.",
+ "extractor": "heuristic",
+ "readmeHash": "e5f3e8e4116b",
+ "version": 1,
+ "generatedAt": "2026-12-16T07:04:07.321Z"
+}
