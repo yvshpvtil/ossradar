@@ -161,6 +161,12 @@
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:13:02.428Z"
  },
+ "InariNGT-Ofiicial/Live2D-AutoRig": {
+  "text": "Automated Live2D rigging workflow: a multimodal LLM plans layer splitting, bones and meshes per character and motion, starting from a single illustration or a layered PSD.",
+  "basis": "41b8e72547c1",
+  "source": "manual translation",
+  "generatedAt": "2026-12-17T02:23:05.000Z"
+ },
  "Inginnng/EditHere": {
   "text": "Visual annotation and layout-editing tool that packages images, comments, and layout changes as JSON for AI.",
   "basis": "e0ce8b9892b2",
@@ -304,6 +310,12 @@
   "basis": "d0f3a3f39609",
   "source": "claude -p",
   "generatedAt": "2026-10-14T05:12:13.378Z"
+ },
+ "SirilLM/siri-llm": {
+  "text": "Script for Surge, Loon, Quantumult X, Stash and Shadowrocket that routes Siri's general questions and image generation to your own LLM, with no server needed.",
+  "basis": "c98dc7aa80b0",
+  "source": "manual translation",
+  "generatedAt": "2026-12-17T02:23:05.000Z"
  },
  "Snailclimb/JavaGuide": {
   "text": "A Java and backend interview guide covering CS basics, databases, distributed systems, concurrency and system design.",
