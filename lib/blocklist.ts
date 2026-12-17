@@ -53,6 +53,11 @@ export const BLOCKED_REPOS = new Set<string>([
   // description is a keyword-stuffed SEO string ("OpenAI API reseller · Claude API discount · cheapest ..."); repo is
   // README + index.html + data, 479 stars / 33 forks within 4 days of creation (Dec 11).
   "lmdk321321/ai-api-gateway-rankings",
+  // Dec 17 2026: "Local AI Workspace on Windows 10/11" reference page (same pattern as quietbig/image-line-sytrus and
+  // lukcla3889/postman-agent): one commit, 168 stars / 0 forks, decoy ~1 KB config stubs in Rust, Go, Python and Lua,
+  // and a big "Click" button to a github.io page whose script loads a payload from file-hosting.icu. 3-repo account
+  // registered Dec 9 with 0 followers (the other two repos are empty).
+  "labsandwhite66/tal-u-no-lx",
 ]);
 
 export const BLOCKED_OWNERS = new Set<string>([
@@ -60,6 +65,7 @@ export const BLOCKED_OWNERS = new Set<string>([
   // Single-repo lure accounts (Dec 4 and Dec 7 Blender / "free AI API" waves); block any repo they publish next.
   "rinbayconra1977", "okimesem1983", "liebridunin1973", "onuncapca1973",
   "manmay01-bug", // Dec 12 2026 local-llm-chat-ui binary-only lure (single-repo account)
+  "labsandwhite66", // Dec 17 2026 tal-u-no-lx github.io download lure (payload on file-hosting.icu)
   "fiendpelicanmarch", // Dec 10 2026 OllamaDesktop lure; also owns t3code-extended, VIctory-Plus, OBS-Studio-Windows-Portable copies
 ]);
 
