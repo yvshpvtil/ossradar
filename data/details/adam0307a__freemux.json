@@ -1,0 +1,12 @@
+{
+ "fullName": "adam0307a/freemux",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/adam0307a/freemux/main/scripts/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "The orchestration & shared-memory layer above your coding CLIs — not another coding agent.",
+ "extractor": "heuristic",
+ "readmeHash": "05c4a7398fab",
+ "version": 1,
+ "generatedAt": "2026-12-17T13:23:04.402Z"
+}

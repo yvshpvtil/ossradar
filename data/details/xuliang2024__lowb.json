@@ -1,0 +1,12 @@
+{
+ "fullName": "xuliang2024/lowb",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://lowb.cc/cli/install.sh | sh -s -- --agent claude",
+ "source": "readme",
+ "readmeSummary": "Lowb.cc 不是单一比价表格，而是围绕“买什么、找哪家、现在贵不贵、稳不稳定”的购买前行情雷达：",
+ "extractor": "heuristic",
+ "readmeHash": "5c80e6fb1947",
+ "version": 1,
+ "generatedAt": "2026-12-17T13:23:04.411Z"
+}
