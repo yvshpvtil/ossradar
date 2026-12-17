@@ -1,0 +1,12 @@
+{
+ "fullName": "SirilLM/siri-llm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Surge、Loon、Quantumult X、Stash、Shadowrocket 通用：把 Siri 的通用问答和画图改成用你自己的大模型，不需要服务器。",
+ "extractor": "heuristic",
+ "readmeHash": "7f1cdf49535b",
+ "version": 1,
+ "generatedAt": "2026-12-17T00:17:50.987Z"
+}

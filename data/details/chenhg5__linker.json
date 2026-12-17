@@ -1,0 +1,12 @@
+{
+ "fullName": "chenhg5/linker",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Linker brings desktop controls and agent automation to the same proxy engine.",
+ "extractor": "heuristic",
+ "readmeHash": "66961397d210",
+ "version": 1,
+ "generatedAt": "2026-12-17T00:17:51.168Z"
+}

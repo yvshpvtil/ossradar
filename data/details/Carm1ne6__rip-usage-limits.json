@@ -1,0 +1,12 @@
+{
+ "fullName": "Carm1ne6/rip-usage-limits",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Every coding plan has a wall: a 5-hour window, a weekly cap, a quota. You hit it in the middle of a task and the agent stops cold.",
+ "extractor": "heuristic",
+ "readmeHash": "26792e206474",
+ "version": 1,
+ "generatedAt": "2026-12-17T00:17:51.396Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "makushingu/harness-maxxing",
+ "whoItsFor": null,
+ "useCases": [
+  "Sessions - project -> topic -> any number of persistent sessions. Columns side by side, live streaming, tool calls as cards, diffs, attachme",
+  "Memory that organises itself - `CLAUDE.md` + `memory.md` at workspace, project and topic level, loaded automatically; shipped skills keep it",
+  "Files - browse, edit with conflict detection, upload, trash; one viewer for every file and folder (pictures, video with a quality choice, au"
+ ],
+ "installCommand": "curl --proto '=https' --tlsv1.2 -fsSL https://get.harness-maxxing.com | bash",
+ "source": "readme",
+ "readmeSummary": "A self-hosted control room for your AI agents (Claude Code, Codex, OpenCode, Maxxing Code...).",
+ "extractor": "heuristic",
+ "readmeHash": "c5dd8e5fbb8d",
+ "version": 1,
+ "generatedAt": "2026-12-17T00:17:51.411Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "JamesDimachkie/make-the-film",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add JamesDimachkie/make-the-film",
+ "source": "readme",
+ "readmeSummary": "Why from scratch? Whatever an agent is handed shows up in the film. In 19 test runs of one prompt, starter code copied itself into all 10…",
+ "extractor": "heuristic",
+ "readmeHash": "0efa65c8555d",
+ "version": 1,
+ "generatedAt": "2026-12-17T00:17:50.982Z"
+}

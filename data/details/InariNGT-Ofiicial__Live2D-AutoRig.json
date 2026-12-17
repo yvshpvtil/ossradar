@@ -1,0 +1,12 @@
+{
+ "fullName": "InariNGT-Ofiicial/Live2D-AutoRig",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "这里记录了我们制作 Live2D 模型的工作流，供你参考。 你可以按需复用其中的程序，从单张立绘开始拆层、用已有的分层 PSD 做绑定，或给现有模型做动作测试。",
+ "extractor": "heuristic",
+ "readmeHash": "115a28607df1",
+ "version": 1,
+ "generatedAt": "2026-12-17T00:17:51.400Z"
+}

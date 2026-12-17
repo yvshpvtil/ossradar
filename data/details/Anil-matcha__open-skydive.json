@@ -1,0 +1,12 @@
+{
+ "fullName": "Anil-matcha/open-skydive",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Open Skydive is an open-source voice-and-screen agent. It watches your screen, listens to you (or reads what you type), and drives the mouse…",
+ "extractor": "heuristic",
+ "readmeHash": "47d8c75e0784",
+ "version": 1,
+ "generatedAt": "2026-12-17T00:17:51.184Z"
+}
