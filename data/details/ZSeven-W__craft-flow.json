@@ -1,0 +1,12 @@
+{
+ "fullName": "ZSeven-W/craft-flow",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "You and your AI assistant edit the same project. Once you have a paper boat image and a video, try asking Antigravity for a rough cut.",
+ "extractor": "heuristic",
+ "readmeHash": "b284e53794c0",
+ "version": 1,
+ "generatedAt": "2026-12-17T02:28:01.391Z"
+}

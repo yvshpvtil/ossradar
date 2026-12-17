@@ -1,0 +1,12 @@
+{
+ "fullName": "SakanaAI/SakanaCode",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://dl.code.sakana.ai/cli/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "An open-source coding agent built for extensibility. This repository contains the sakana CLI and the sakanacode-core Rust library.",
+ "extractor": "heuristic",
+ "readmeHash": "35797a8082a3",
+ "version": 1,
+ "generatedAt": "2026-12-17T02:28:01.397Z"
+}

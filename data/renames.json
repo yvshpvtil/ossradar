@@ -403,6 +403,8 @@
   "sachinspanchal05/ai--manus": "2026-11-13",
   "sagaridgeberserker21917/ai--manus": "2026-11-13",
   "sahenjp/rustxng": "2026-12-15",
+  "sakanaai/ai-scientist-v3": "2026-12-17",
+  "sakanaai/autoillustrate": "2026-12-17",
   "samuraiabyssalex64906/ai--manus": "2026-11-13",
   "sandypandymandy/ai--manus": "2026-11-13",
   "sandypandymandy/manus--ai": "2026-11-13",
@@ -534,11 +536,12 @@
   "zleap-ai/sag": "2026-12-17",
   "zorost/ai-engineering-lab": "2026-12-11",
   "zou172866/antigravity-agy-cmd": "2026-12-01",
-  "zseven-w/codex-openpencil": "2026-11-11",
-  "zseven-w/dsh-crew": "2026-11-11",
-  "zseven-w/dsh-ios": "2026-11-11",
-  "zseven-w/dsh-noema": "2026-11-11",
-  "zseven-w/rish-app": "2026-11-11"
+  "zseven-w/codex-openpencil": "2026-12-17",
+  "zseven-w/dsh-android": "2026-12-17",
+  "zseven-w/dsh-crew": "2026-12-17",
+  "zseven-w/dsh-ios": "2026-12-17",
+  "zseven-w/dsh-noema": "2026-12-17",
+  "zseven-w/rish-app": "2026-12-17"
  },
  "moved": {
   "0sec-labs/0": "0sec-labs/0security",
