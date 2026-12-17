@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getYearWindows().map((w) => ({ url: `${SITE.url}/yearly/${w.year}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.7, images: card(`/yearly/${w.year}`) })),
     { url: `${SITE.url}/weekly`, lastModified, changeFrequency: "daily", priority: 0.6 },
     ...getWeekWindows().map((w) => ({ url: `${SITE.url}/weekly/${w.week}`, lastModified: w.complete ? new Date(`${w.to}T23:59:59Z`) : lastModified, changeFrequency: (w.complete ? "yearly" : "daily") as "yearly" | "daily", priority: 0.6, images: card(`/weekly/${w.week}`) })),
+    { url: `${SITE.url}/stats`, lastModified, changeFrequency: "daily", priority: 0.6 },
     { url: `${SITE.url}/hacker-news`, lastModified, changeFrequency: "daily", priority: 0.7, images: indexCard("/hacker-news") },
     { url: `${SITE.url}/alternatives`, lastModified, changeFrequency: "daily", priority: 0.6, images: indexCard("/alternatives") },
     { url: `${SITE.url}/topic`, lastModified, changeFrequency: "daily", priority: 0.6, images: indexCard("/topic") },

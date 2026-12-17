@@ -87,10 +87,10 @@ const INDEX_CARDS = new Set(["alternatives", "category", "language", "topic", "d
  * Top-level pages and files outside the hub sections above. The matcher is case-sensitive, so a
  * mistyped or wrong-cased link (/About, /Hacker-News, /LLMS.txt) used to 404; it now 308s here.
  */
-const TOP_LEVEL = new Set(["yearly", "yearly.md", "weekly", "weekly.md", "monthly", "monthly.md", "about", "compare", "hacker-news", "hacker-news.md", "new", "new.md", "index.md", "daily.md", "about.md", "category.md", "language.md", "topic.md", "compare.md", "sponsor.md", "alternatives.md", "badge.md", "submit.md", "developers.md", "developers", "sponsor", "submit", "badge", "watchlist", "llms.txt", "llms-full.txt", "agents.md", "rss.xml", "sitemap.xml", "robots.txt", "leaderboard.json", "compare-data.json", "opensearch.xml"]);
+const TOP_LEVEL = new Set(["stats", "stats.md", "yearly", "yearly.md", "weekly", "weekly.md", "monthly", "monthly.md", "about", "compare", "hacker-news", "hacker-news.md", "new", "new.md", "index.md", "daily.md", "about.md", "category.md", "language.md", "topic.md", "compare.md", "sponsor.md", "alternatives.md", "badge.md", "submit.md", "developers.md", "developers", "sponsor", "submit", "badge", "watchlist", "llms.txt", "llms-full.txt", "agents.md", "rss.xml", "sitemap.xml", "robots.txt", "leaderboard.json", "compare-data.json", "opensearch.xml"]);
 
 /** Internal route folders under app/md (one per .md twin type). */
-const MD_TWINS = new Set(["repo", "alternatives", "category", "trending", "language", "topic", "daily", "hacker-news", "new", "home", "about", "compare", "sponsor", "badge", "developers", "submit", "monthly", "weekly", "yearly"]);
+const MD_TWINS = new Set(["repo", "alternatives", "category", "trending", "language", "topic", "daily", "hacker-news", "new", "home", "about", "compare", "sponsor", "badge", "developers", "submit", "monthly", "weekly", "yearly", "stats"]);
 
 /** First segments that are real routes or sections, never a GitHub owner in the /{owner}/{name} shortcut. */
 const RESERVED = new Set([...Object.keys(HUBS), ...INDEXES, ...TOP_LEVEL, "repo", "md", "api", "badge", "trending"]);
@@ -267,6 +267,8 @@ function route(req: NextRequest) {
   }
   // The about/methodology page's twin is /about.md (next.config rewrite to /md/about).
   if (raw.length === 1 && raw[0] === "about") return negotiate("/md/about");
+  // The statistics page's twin is /stats.md (next.config rewrite to /md/stats).
+  if (raw.length === 1 && raw[0] === "stats") return negotiate("/md/stats");
   // The sponsor page's twin is /sponsor.md (next.config rewrite to /md/sponsor).
   if (raw.length === 1 && raw[0] === "sponsor") return negotiate("/md/sponsor");
   // The README badge guide's twin is /badge.md (next.config rewrite to /md/badge); /badge/{owner}/{name} stays the SVG.
@@ -470,5 +472,5 @@ export const config = {
   // The two-segment entry (first segment not starting with . or _) and the github.com entry feed
   // the /{owner}/{name} repo shortcut. The uppercase entry catches any path whose first segment has an uppercase letter (/Category/mcp,
   // /About), so wrong-cased section folders and top-level pages 308 to lowercase instead of 404ing.
-  matcher: ["/", "/new", "/hacker-news", "/about", "/compare", "/sponsor", "/badge", "/developers", "/submit", "/md/:path*", "/repo/:path*", "/alternatives/:path*", "/category/:path*", "/trending/:path*", "/language/:path*", "/topic/:path*", "/daily/:path*", "/monthly", "/monthly/:path*", "/weekly", "/weekly/:path*", "/yearly", "/yearly/:path*", "/:first([^/]*[A-Z][^/]*)/:rest*", "/:owner([^/._][^/]*)/:name", "/github.com/:owner/:name"],
+  matcher: ["/", "/new", "/hacker-news", "/about", "/stats", "/compare", "/sponsor", "/badge", "/developers", "/submit", "/md/:path*", "/repo/:path*", "/alternatives/:path*", "/category/:path*", "/trending/:path*", "/language/:path*", "/topic/:path*", "/daily/:path*", "/monthly", "/monthly/:path*", "/weekly", "/weekly/:path*", "/yearly", "/yearly/:path*", "/:first([^/]*[A-Z][^/]*)/:rest*", "/:owner([^/._][^/]*)/:name", "/github.com/:owner/:name"],
 };

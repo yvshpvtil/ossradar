@@ -69,6 +69,7 @@ export function Footer() {
           <Link href="/monthly" className="hover:underline">Monthly</Link> ·{" "}
           <Link href="/yearly" className="hover:underline">Yearly</Link> ·{" "}
           <Link href="/hacker-news" className="hover:underline">On Hacker News</Link> ·{" "}
+          <Link href="/stats" className="hover:underline">Stats</Link> ·{" "}
           <Link href="/compare" className="hover:underline">Compare repos</Link> ·{" "}
           <Link href="/alternatives" className="hover:underline">Alternatives</Link> ·{" "}
           <Link href="/category" className="hover:underline">Categories</Link> ·{" "}
