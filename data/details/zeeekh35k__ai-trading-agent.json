@@ -1,0 +1,12 @@
+{
+ "fullName": "zeeekh35k/ai-trading-agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install ai-trading-agent",
+ "source": "readme",
+ "readmeSummary": "English | Website | Quick start | Commands | MCP | Screenshot",
+ "extractor": "heuristic",
+ "readmeHash": "75debbcdf84f",
+ "version": 1,
+ "generatedAt": "2026-12-18T16:24:06.083Z"
+}

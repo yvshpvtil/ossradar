@@ -1,0 +1,12 @@
+{
+ "fullName": "ftooling/fcode",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/ftooling/fcode/main/scripts/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Most coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories.",
+ "extractor": "heuristic",
+ "readmeHash": "472b5c282d93",
+ "version": 1,
+ "generatedAt": "2026-12-18T16:24:06.091Z"
+}

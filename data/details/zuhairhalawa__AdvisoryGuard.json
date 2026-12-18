@@ -1,0 +1,12 @@
+{
+ "fullName": "zuhairhalawa/AdvisoryGuard",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install --global advisoryguard",
+ "source": "readme",
+ "readmeSummary": "Catch accidental data loss and risky metadata changes before you submit an edit to a GitHub Security Advisory / OSV record.",
+ "extractor": "heuristic",
+ "readmeHash": "4b2c699b6da7",
+ "version": 1,
+ "generatedAt": "2026-12-18T16:24:06.124Z"
+}
