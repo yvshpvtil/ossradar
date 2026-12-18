@@ -1,0 +1,12 @@
+{
+ "fullName": "hridaya423/kelvin",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Kelvin opens and saves KiCad 10 files directly. Bring your shortcuts, colors and libraries with you, or start with one of the two included…",
+ "extractor": "heuristic",
+ "readmeHash": "7b27e9d55bc5",
+ "version": 1,
+ "generatedAt": "2026-12-18T21:16:04.170Z"
+}

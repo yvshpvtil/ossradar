@@ -1,0 +1,12 @@
+{
+ "fullName": "blotato/contentskills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Make short vertical videos with your AI agent, and review them in a web app.",
+ "extractor": "heuristic",
+ "readmeHash": "0454814217a4",
+ "version": 1,
+ "generatedAt": "2026-12-18T21:16:04.124Z"
+}

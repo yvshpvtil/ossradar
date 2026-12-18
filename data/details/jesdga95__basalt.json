@@ -1,0 +1,12 @@
+{
+ "fullName": "jesdga95/basalt",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B…",
+ "extractor": "heuristic",
+ "readmeHash": "c605c0f76308",
+ "version": 1,
+ "generatedAt": "2026-12-18T21:16:04.096Z"
+}

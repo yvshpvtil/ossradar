@@ -1,0 +1,16 @@
+{
+ "fullName": "igorsyrbu/openboard",
+ "whoItsFor": null,
+ "useCases": [
+  "Kanban or List. Backlog as the first column, your own lanes after it. Drag a card and the lane makes room; ⌘] and ⌘[ move it a lane, ⌘ marks",
+  "Work items with ids like `WEB-12`, four types, five priorities, colored labels, due dates, modules, and notes. Click a title to rename it in",
+  "Task panel beside the board with Details and History: every change to a work item, one entry per change, what it was and what it became, wit"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "No accounts, no cloud, no seats. Your data stays in one file on your Mac, and you can export it as JSON whenever you like.",
+ "extractor": "heuristic",
+ "readmeHash": "55ffcf524635",
+ "version": 1,
+ "generatedAt": "2026-12-18T21:16:04.099Z"
+}
