@@ -1,0 +1,16 @@
+{
+ "fullName": "qu8n/mddog",
+ "whoItsFor": null,
+ "useCases": [
+  "Renders GitHub Flavored Markdown: real fonts, tables, Mermaid diagrams, math, and images",
+  "TUI with GUI-like features: table of contents, find in page, file picker, and live reload",
+  "Mouse support: click links and buttons, select text, and scroll with the mouse wheel"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Logo by @daymelon, commissioned for mddog and not covered by MIT.",
+ "extractor": "heuristic",
+ "readmeHash": "afc50c5d452b",
+ "version": 1,
+ "generatedAt": "2026-12-18T02:30:33.804Z"
+}

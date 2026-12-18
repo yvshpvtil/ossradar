@@ -1,0 +1,12 @@
+{
+ "fullName": "nagisanzenin/nonhuman",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "nonhuman helps coding agents use fewer tokens. The skill tells agents to batch tool calls, read only relevant code and keep replies short…",
+ "extractor": "heuristic",
+ "readmeHash": "552dc3534394",
+ "version": 1,
+ "generatedAt": "2026-12-18T02:30:33.705Z"
+}

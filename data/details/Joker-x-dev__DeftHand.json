@@ -1,0 +1,16 @@
+{
+ "fullName": "Joker-x-dev/DeftHand",
+ "whoItsFor": null,
+ "useCases": [
+  "A capable phone agent: describe a goal and it breaks it into steps, calls tools, and reads the screen to confirm the result. The app being o",
+  "Rule automation: build conditions and actions yourself; matching rules run, non-matching ones stay idle, and rules can run in the background",
+  "Recording and playback: record taps, long presses, swipes, text input, and back actions; adjust speed, repeat count, and delay, then replay "
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Requires Android 8.0 or later. Grant the permissions requested by the onboarding flow after installing.",
+ "extractor": "heuristic",
+ "readmeHash": "98c0eaaf24af",
+ "version": 1,
+ "generatedAt": "2026-12-18T02:30:33.482Z"
+}

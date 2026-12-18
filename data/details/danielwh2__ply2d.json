@@ -1,0 +1,12 @@
+{
+ "fullName": "danielwh2/ply2d",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm i ply2d",
+ "source": "readme",
+ "readmeSummary": "Bring a .glb, .obj, .vox, .aseprite, or PNG slice strip and render shaded, outlined fake-3D sprites on a plain 2D canvas.",
+ "extractor": "heuristic",
+ "readmeHash": "71f16a380ec9",
+ "version": 1,
+ "generatedAt": "2026-12-18T02:30:33.494Z"
+}

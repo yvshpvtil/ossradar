@@ -1,0 +1,12 @@
+{
+ "fullName": "ghorbelhamdi/buddy-android",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android phone.",
+ "extractor": "heuristic",
+ "readmeHash": "4c06e3456094",
+ "version": 1,
+ "generatedAt": "2026-12-18T02:30:33.763Z"
+}
