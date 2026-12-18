@@ -1,0 +1,12 @@
+{
+ "fullName": "redditapis/reddit-rss",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d -p 127.0.0.1:8080:8080 -e REDDITAPIS_API_KEY=your_key --name reddit-rss ghcr.io/redditapis/reddit-rss:1.0.0",
+ "source": "readme",
+ "readmeSummary": "Reddit RSS feeds that keep working after November 13, self-hosted in one Docker command.",
+ "extractor": "heuristic",
+ "readmeHash": "a6155e0bc062",
+ "version": 1,
+ "generatedAt": "2026-12-18T09:49:19.205Z"
+}

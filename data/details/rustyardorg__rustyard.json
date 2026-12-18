@@ -1,0 +1,16 @@
+{
+ "fullName": "rustyardorg/rustyard",
+ "whoItsFor": null,
+ "useCases": [
+  "Search by the program you use. Searching for `vscode`, `grep` or `postman` finds what replaces it. Each match says whether it is a direct or",
+  "Oxidize. Scans your computer for installed programs that have a Rust alternative in the registry.",
+  "Replace. Makes an old command open its Rust alternative (`ls` opens eza), and `rustyard restore` undoes it."
+ ],
+ "installCommand": "cargo install rust-anything",
+ "source": "readme",
+ "readmeSummary": "Rustyard is a free, open-source app store and package manager for applications written in Rust.",
+ "extractor": "heuristic",
+ "readmeHash": "4cb579f337db",
+ "version": 1,
+ "generatedAt": "2026-12-18T09:49:18.952Z"
+}

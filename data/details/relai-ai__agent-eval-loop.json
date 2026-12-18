@@ -1,0 +1,12 @@
+{
+ "fullName": "relai-ai/agent-eval-loop",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Evals run in Harbor, which needs a container engine such as Docker or Podman.",
+ "extractor": "heuristic",
+ "readmeHash": "fbaa168aecec",
+ "version": 1,
+ "generatedAt": "2026-12-18T09:49:18.948Z"
+}

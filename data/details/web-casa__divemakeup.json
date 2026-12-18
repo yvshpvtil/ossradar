@@ -1,0 +1,12 @@
+{
+ "fullName": "web-casa/divemakeup",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Every screenshot below is captured directly from Dive Makeup v0.4.2 running natively on macOS 14 Sonoma (2× Retina CoreText SF Pro)…",
+ "extractor": "heuristic",
+ "readmeHash": "9ba69b76011a",
+ "version": 1,
+ "generatedAt": "2026-12-18T09:49:18.938Z"
+}

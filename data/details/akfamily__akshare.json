@@ -1,0 +1,12 @@
+{
+ "fullName": "akfamily/akshare",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "uv pip install akshare --upgrade",
+ "source": "readme",
+ "readmeSummary": "简体中文 | English",
+ "extractor": "heuristic",
+ "readmeHash": "58b8cb1485d0",
+ "version": 1,
+ "generatedAt": "2026-12-18T09:49:19.160Z"
+}

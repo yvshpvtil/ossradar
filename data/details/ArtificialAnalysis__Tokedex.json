@@ -1,0 +1,16 @@
+{
+ "fullName": "ArtificialAnalysis/Tokedex",
+ "whoItsFor": null,
+ "useCases": [
+  "One interface to use any model in any agent. Use OpenAI Chat Completions, OpenAI Responses or Anthropic's Messages API with any model. Use y",
+  "Routing on Artificial Analysis benchmarks. Use Artificial Analysis intelligence, speed and cost benchmarks to automatically pick the best mo",
+  "Observability so you can measure and improve your agents. Track and inspect traces to debug and improve your agents, with no data sent to a "
+ ],
+ "installCommand": "npm install --global @tokedex/cli",
+ "source": "readme",
+ "readmeSummary": "Tokedex is the open-source router and token management gateway from Artificial Analysis.",
+ "extractor": "heuristic",
+ "readmeHash": "941e05036cf5",
+ "version": 1,
+ "generatedAt": "2026-12-18T09:49:19.174Z"
+}
