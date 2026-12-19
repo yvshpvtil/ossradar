@@ -1,0 +1,12 @@
+{
+ "fullName": "agentrail-co/agentrail",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx agentrail-cli check https://example.com",
+ "source": "readme",
+ "readmeSummary": "External AI agents move across your docs → browser → auth → API → MCP server → CLI without shared cookies, often without running JavaScript…",
+ "extractor": "heuristic",
+ "readmeHash": "d6f61704dc34",
+ "version": 1,
+ "generatedAt": "2026-12-19T00:40:30.652Z"
+}

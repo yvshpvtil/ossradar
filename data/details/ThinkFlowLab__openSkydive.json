@@ -1,0 +1,16 @@
+{
+ "fullName": "ThinkFlowLab/openSkydive",
+ "whoItsFor": null,
+ "useCases": [
+  "Built for long tasks. The agent reads each app's accessibility tree as well as screenshots, and its harness is made for long work across sev",
+  "Voice or text. Speak while the bar is open, or type. A finished sentence starts the task.",
+  "Three modes. Act does the task. Dry run shows each step and clicks nothing. Guide shows you each step to do yourself."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "openSkydive is a free desktop agent for macOS, Windows and Linux. Say or type a task, and an agent clicks and types through your apps to do…",
+ "extractor": "heuristic",
+ "readmeHash": "53bbaa43b64b",
+ "version": 1,
+ "generatedAt": "2026-12-19T00:40:30.654Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "hugues31/duckpad",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d --name duckpad -p 127.0.0.1:8765:8765 -v duckpad-data:/data ghcr.io/hugues31/duckpad:latest",
+ "source": "readme",
+ "readmeSummary": "See the flow. Trust the result.",
+ "extractor": "heuristic",
+ "readmeHash": "210fba07632f",
+ "version": 1,
+ "generatedAt": "2026-12-19T00:40:30.672Z"
+}
