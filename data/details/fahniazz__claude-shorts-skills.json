@@ -1,0 +1,12 @@
+{
+ "fullName": "fahniazz/claude-shorts-skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install git node python ffmpeg",
+ "source": "readme",
+ "readmeSummary": "Four Claude Code skills for making vertical short videos (YouTube Shorts, TikTok, Reels) on your own PC: animated 3D story shorts…",
+ "extractor": "heuristic",
+ "readmeHash": "527f18fda63b",
+ "version": 1,
+ "generatedAt": "2026-12-19T06:26:06.287Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "TiElixir/blender-anything",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Give your coding agent a video of a real place. It works out where the camera was, measures the scene, rebuilds it in Blender…",
+ "extractor": "heuristic",
+ "readmeHash": "e1acaa157a13",
+ "version": 1,
+ "generatedAt": "2026-12-19T06:26:05.999Z"
+}
