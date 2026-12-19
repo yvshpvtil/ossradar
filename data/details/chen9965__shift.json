@@ -1,0 +1,12 @@
+{
+ "fullName": "chen9965/shift",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add chen9965/shift",
+ "source": "readme",
+ "readmeSummary": "Shift is built around one core promise: make everyday AI engineering cheaper, faster, and genuinely more reliable.",
+ "extractor": "heuristic",
+ "readmeHash": "e44a75966ca2",
+ "version": 1,
+ "generatedAt": "2026-12-19T22:18:46.320Z"
+}
