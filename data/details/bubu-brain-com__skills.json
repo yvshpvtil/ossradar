@@ -1,0 +1,12 @@
+{
+ "fullName": "bubu-brain-com/skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Give your agent a focused set of instructions for memory retrieval, file and repository management, or writing skills.",
+ "extractor": "heuristic",
+ "readmeHash": "1077bd1893ce",
+ "version": 1,
+ "generatedAt": "2026-12-19T13:23:00.272Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "xzx34/PaperDraw",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex.",
+ "extractor": "heuristic",
+ "readmeHash": "35cb6e6b3c8e",
+ "version": 1,
+ "generatedAt": "2026-12-19T13:23:00.279Z"
+}
