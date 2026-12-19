@@ -1,0 +1,12 @@
+{
+ "fullName": "KrisWuli006/k-graph-saas",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx @deepseek-ai/dsh plugin --profile web add ./packages/dsh-plugin",
+ "source": "readme",
+ "readmeSummary": "维护者：kris · English · 上游基线：xerrors/Yuxi（2e8b436，MIT License，详见上游基线与功能差异）",
+ "extractor": "heuristic",
+ "readmeHash": "d71182469177",
+ "version": 1,
+ "generatedAt": "2026-12-19T18:34:02.962Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "mvanhorn/last30days-skill",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add mvanhorn/last30days-skill -g",
+ "source": "readme",
+ "readmeSummary": "English Français Deutsch Español Português (Brasil) Bahasa Indonesia",
+ "extractor": "heuristic",
+ "readmeHash": "0f88e7f42430",
+ "version": 1,
+ "generatedAt": "2026-12-19T18:34:02.733Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "Bndrwe/bob",
+ "whoItsFor": null,
+ "useCases": [
+  "Modeling: boxes, cylinders, cones, spheres, tori, revolve, extrude, tubes and terrain. Union, cut and intersect with exact local booleans an",
+  "Checks: every part reports watertightness, non-manifold and boundary edges, shell count, genus, volume, area and bounding box, so an agent c",
+  "Materials: a Principled-style BSDF (metal, roughness, glass, clearcoat, sheen, emission) with energy-conserving rough metals, measured metal"
+ ],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.02 MB file, no dependencies.",
+ "extractor": "heuristic",
+ "readmeHash": "940b9eefc2c5",
+ "version": 1,
+ "generatedAt": "2026-12-19T18:34:02.677Z"
+}

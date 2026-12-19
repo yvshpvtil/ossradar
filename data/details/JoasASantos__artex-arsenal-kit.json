@@ -1,0 +1,12 @@
+{
+ "fullName": "JoasASantos/artex-arsenal-kit",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The complete upgrade kit for ARTEX: battle-tested skills, custom tools, MCP presets, C2 adapters, hardening rules, decoy/honeypot detection…",
+ "extractor": "heuristic",
+ "readmeHash": "bf04029572a2",
+ "version": 1,
+ "generatedAt": "2026-12-19T18:34:02.709Z"
+}

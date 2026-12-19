@@ -1,0 +1,12 @@
+{
+ "fullName": "nekt0/free-trading-apis",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "OpenTape brings 42 public endpoints from 12 providers, 20 crypto markets and six spot strategies into one browser workspace.",
+ "extractor": "heuristic",
+ "readmeHash": "d42e1218ace7",
+ "version": 1,
+ "generatedAt": "2026-12-19T18:34:02.712Z"
+}

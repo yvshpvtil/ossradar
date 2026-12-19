@@ -1,0 +1,12 @@
+{
+ "fullName": "dreamshiftdev/dreamshift",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Agents in a terminal stop all the time (\"should I continue?\"), need you to watch them and end when you close the laptop.",
+ "extractor": "heuristic",
+ "readmeHash": "3d4c8942e37e",
+ "version": 1,
+ "generatedAt": "2026-12-19T18:34:02.899Z"
+}
