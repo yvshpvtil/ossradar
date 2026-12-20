@@ -1,0 +1,12 @@
+{
+ "fullName": "stencil-hq/tern",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://stencil.so/tern.sh | sh",
+ "source": "readme",
+ "readmeSummary": "A neoterminal for the Electron-weary. Tern is a multiplexing terminal on Stencil's own native UI stack — a retained DOM, a CSS engine, text…",
+ "extractor": "heuristic",
+ "readmeHash": "6fa93cd810f9",
+ "version": 1,
+ "generatedAt": "2026-12-20T13:32:08.164Z"
+}

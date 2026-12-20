@@ -1,0 +1,12 @@
+{
+ "fullName": "anshpay/simbox",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "uv tool install simbox==0.2.2",
+ "source": "readme",
+ "readmeSummary": "Give your AI coding agent a safe, repeatable way to reproduce bugs, inject HTTP faults, diff SQLite/JSON/plist state, and run iOS, Android…",
+ "extractor": "heuristic",
+ "readmeHash": "6300ffdf4a53",
+ "version": 1,
+ "generatedAt": "2026-12-20T13:32:08.183Z"
+}
