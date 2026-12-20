@@ -1,0 +1,12 @@
+{
+ "fullName": "modelgo/dsh-modelgo-provider",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Install · Set your key · What it does · Troubleshooting",
+ "extractor": "heuristic",
+ "readmeHash": "f3ac8cb959e2",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.131Z"
+}

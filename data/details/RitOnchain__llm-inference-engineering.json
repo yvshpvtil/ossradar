@@ -1,0 +1,12 @@
+{
+ "fullName": "RitOnchain/llm-inference-engineering",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Start from zero. Build up to the systems that run the largest AI models. Free, in 36 chapters.",
+ "extractor": "heuristic",
+ "readmeHash": "f695a76b8290",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.482Z"
+}

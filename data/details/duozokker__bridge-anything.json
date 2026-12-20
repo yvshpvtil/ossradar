@@ -1,0 +1,12 @@
+{
+ "fullName": "duozokker/bridge-anything",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx rea-agents setup                          # connect REA to your agent",
+ "source": "readme",
+ "readmeSummary": "Your app needs data from software that has no API. This skill builds the bridge.",
+ "extractor": "heuristic",
+ "readmeHash": "452896c33c08",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.280Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "yyexee/stocks-agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install \"git+https://github.com/yyexee/stocks-agent.git[dashboard,mcp]\"   # Python 3.10+",
+ "source": "readme",
+ "readmeSummary": "Most news backtests join headlines to prices by calendar date, so a headline published after the close is traded at that close.",
+ "extractor": "heuristic",
+ "readmeHash": "be143641a311",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.129Z"
+}

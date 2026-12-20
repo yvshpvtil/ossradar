@@ -1,0 +1,12 @@
+{
+ "fullName": "cristipufu/strata-files",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install strata-files",
+ "source": "readme",
+ "readmeSummary": "Type a name, use precise filters, or just say what you mean: \"videos bigger than 500 MB\", \"pdfs from last month\".",
+ "extractor": "heuristic",
+ "readmeHash": "16334d93b462",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.350Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "yyexee/ai-stock-screener",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install ai-stock-screener",
+ "source": "readme",
+ "readmeSummary": "AI stock screener for US equities — factor strategies in YAML, 2,500+ ticker snapshot, sector-diversified picks, structured JSON out.",
+ "extractor": "heuristic",
+ "readmeHash": "8c37ffe0fbdb",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.311Z"
+}

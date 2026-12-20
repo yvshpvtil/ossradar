@@ -1,0 +1,16 @@
+{
+ "fullName": "dropshelf/dropshelf",
+ "whoItsFor": null,
+ "useCases": [
+  "Publish from anywhere. Drop a folder on the dashboard, or publish from the CLI, MCP or the REST API.",
+  "Every publish is a version. Upload a draft, preview it at its own address, publish it, and go back to an earlier version when you need to.",
+  "Comments on the exact spot. Pin a comment to a part of the page and mark it as a change request. Resolve it when a new version fixes it."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Your agents make dashboards, reports and prototypes all day. dropshelf is where that work lives, on your terms: your infrastructure…",
+ "extractor": "heuristic",
+ "readmeHash": "551d532b261a",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.358Z"
+}

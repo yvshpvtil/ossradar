@@ -1,0 +1,16 @@
+{
+ "fullName": "bharinosha/best-ai-stocks",
+ "whoItsFor": null,
+ "useCases": [
+  "Ranks US AI stocks on four percentiles: growth 30% · profitability 25% · momentum 25% · valuation 20%",
+  "Prints a markdown table or JSON, with the top driver for each pick",
+  "Bundled 16-name snapshot — works offline, no API key"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "What are the best AI stocks right now? — The ranker's answer is bestaistocks rank --top 10 — a mechanical score, not investment advice.",
+ "extractor": "heuristic",
+ "readmeHash": "bbed0bc49992",
+ "version": 1,
+ "generatedAt": "2026-12-20T01:10:36.124Z"
+}
