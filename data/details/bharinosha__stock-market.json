@@ -1,0 +1,16 @@
+{
+ "fullName": "bharinosha/stock-market",
+ "whoItsFor": null,
+ "useCases": [
+  "S&P 500, Nasdaq, Dow Jones, VIX snapshot",
+  "Breadth and sector leaders",
+  "One command, offline CSV"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Tracks the S&P 500, Nasdaq Composite and Dow Jones Industrial Average, with VIX as volatility context and Hang Seng Index / Nikkei 225…",
+ "extractor": "heuristic",
+ "readmeHash": "71ca4a481b72",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:36.103Z"
+}

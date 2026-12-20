@@ -1,0 +1,12 @@
+{
+ "fullName": "getcheap-dev/get-cheap-claude",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "直接打开双站对比 · Claude Opus 5.5 · Claude Fable 5.2 · Claude Sonnet 5.5",
+ "extractor": "heuristic",
+ "readmeHash": "5779f95c6898",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:36.084Z"
+}

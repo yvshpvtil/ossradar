@@ -1,0 +1,16 @@
+{
+ "fullName": "khang99kl/dow-jones",
+ "whoItsFor": null,
+ "useCases": [
+  "30 DJIA components with daily snapshot",
+  "Index level, 1d/30d change, breadth (advancers vs decliners)",
+  "Momentum score per component"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Covers the Dow Jones Industrial Average (DJIA) and the 30 US large caps; S&P 500, Nasdaq and global indices (Hang Seng Index, Nikkei 225)…",
+ "extractor": "heuristic",
+ "readmeHash": "c2e8a93426bb",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:36.145Z"
+}

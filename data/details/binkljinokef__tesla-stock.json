@@ -1,0 +1,16 @@
+{
+ "fullName": "binkljinokef/tesla-stock",
+ "whoItsFor": null,
+ "useCases": [
+  "Last close, 1d/30d change, volatility",
+  "RSI(14), SMA20/50, max drawdown",
+  "Same OHLCV CSV format for any ticker"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Built for Tesla (NASDAQ: TSLA); the same CSV works for S&P 500 and Dow Jones Industrial Average names or Hang Seng Index constituents.",
+ "extractor": "heuristic",
+ "readmeHash": "88b9e634cb05",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:35.876Z"
+}

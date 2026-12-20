@@ -1,0 +1,16 @@
+{
+ "fullName": "joranemla/tradingview",
+ "whoItsFor": null,
+ "useCases": [
+  "RSI(14), MACD(12,26,9), Bollinger(20,2), ATR(14)",
+  "Pivot points and trend signals",
+  "Any OHLCV CSV — no API key"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Works on any daily OHLCV series: S&P 500 and Nasdaq ETFs (SPY, QQQ), Dow Jones Industrial Average components, or Hang Seng Index and Nikkei…",
+ "extractor": "heuristic",
+ "readmeHash": "0d8f4d59d5a2",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:35.864Z"
+}

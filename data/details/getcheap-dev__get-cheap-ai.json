@@ -1,0 +1,12 @@
+{
+ "fullName": "getcheap-dev/get-cheap-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "按型号查看实测线路 · Claude Opus 5.5 · GPT-6.2 Sol · GPT-6.3 Astra",
+ "extractor": "heuristic",
+ "readmeHash": "b7fa7f170a81",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:36.271Z"
+}

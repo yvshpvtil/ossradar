@@ -1,0 +1,12 @@
+{
+ "fullName": "rlaope/oh-my-hermes",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://omher.app/install | sh",
+ "source": "readme",
+ "readmeSummary": "The agentic coding framework built for Hermes-Agent",
+ "extractor": "heuristic",
+ "readmeHash": "88ca036869d2",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:36.344Z"
+}

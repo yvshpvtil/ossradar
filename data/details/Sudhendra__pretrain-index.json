@@ -1,0 +1,12 @@
+{
+ "fullName": "Sudhendra/pretrain-index",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "Live: https://pretrain-index.pages.dev · Scalar API Docs: /docs/ · Remote MCP: https://pretrain-index.pages.dev/mcp · Agent Playbook…",
+ "extractor": "heuristic",
+ "readmeHash": "0a2d1ac40466",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:35.840Z"
+}

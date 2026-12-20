@@ -1,0 +1,16 @@
+{
+ "fullName": "biomklfasery/stock-market-news",
+ "whoItsFor": null,
+ "useCases": [
+  "Keyword sentiment scoring of headlines",
+  "Top positive/negative movers",
+  "Bundled sample news feed — offline"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Covers US market news flow around the S&P 500, Nasdaq Composite and Dow Jones Industrial Average, plus global headlines for the Hang Seng…",
+ "extractor": "heuristic",
+ "readmeHash": "23cfe8f282b6",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:36.065Z"
+}

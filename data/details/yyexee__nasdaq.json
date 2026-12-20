@@ -1,0 +1,16 @@
+{
+ "fullName": "yyexee/nasdaq",
+ "whoItsFor": null,
+ "useCases": [
+  "Nasdaq Composite (IXIC) and Nasdaq-100 (NDX) levels",
+  "Breadth + top 5 movers",
+  "1d / 30d change and momentum"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Covers the Nasdaq Composite (IXIC) and Nasdaq-100 (NDX); compare with the S&P 500, Dow Jones Industrial Average and global indices such…",
+ "extractor": "heuristic",
+ "readmeHash": "70e8b781a2c2",
+ "version": 1,
+ "generatedAt": "2026-12-20T18:35:35.878Z"
+}
