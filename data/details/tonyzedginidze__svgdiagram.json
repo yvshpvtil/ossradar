@@ -1,0 +1,12 @@
+{
+ "fullName": "tonyzedginidze/svgdiagram",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add tonyzedginidze/svgdiagram",
+ "source": "readme",
+ "readmeSummary": "Coding agents are great at reading your codebase and writing structured JSON, and terrible at laying out raw SVG or making Mermaid diagrams…",
+ "extractor": "heuristic",
+ "readmeHash": "4a14fc8b77e2",
+ "version": 1,
+ "generatedAt": "2026-12-20T22:33:23.598Z"
+}
