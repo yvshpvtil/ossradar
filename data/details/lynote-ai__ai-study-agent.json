@@ -1,0 +1,12 @@
+{
+ "fullName": "lynote-ai/ai-study-agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Move my exam. Clear my study history. Just give me the answer. How do 19 models respond?",
+ "extractor": "heuristic",
+ "readmeHash": "bdd101f0f0be",
+ "version": 1,
+ "generatedAt": "2026-12-20T06:33:40.817Z"
+}

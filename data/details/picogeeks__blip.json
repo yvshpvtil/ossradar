@@ -1,0 +1,16 @@
+{
+ "fullName": "picogeeks/blip",
+ "whoItsFor": null,
+ "useCases": [
+  "Lightweight & native. Written in Rust (`ratatui`, `crossterm`, `clap`, `ureq`, `rusqlite`) for fast startup and a small footprint.",
+  "Real-time dashboard. Watch latency, download, and upload update live with smooth eighth-block progress bars, color-coded metric cards, and `",
+  "Color themes. Built-in presets (`default`, `catppuccin`, `dracula`, `tokyo-night`, `nord`, `gruvbox`, `solarized-dark`, `solarized-light`) v"
+ ],
+ "installCommand": "brew install picogeeks/tap/blip-speedtest",
+ "source": "readme",
+ "readmeSummary": "A lightweight internet speed test utility (TUI & command), written in Rust.",
+ "extractor": "heuristic",
+ "readmeHash": "619517d5f740",
+ "version": 1,
+ "generatedAt": "2026-12-20T06:33:40.820Z"
+}
