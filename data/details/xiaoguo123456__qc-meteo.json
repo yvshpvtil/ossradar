@@ -1,0 +1,12 @@
+{
+ "fullName": "xiaoguo123456/qc-meteo",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install qc-meteo",
+ "source": "readme",
+ "readmeSummary": "晴川观象（meteo.weishenai.cn） 是一套面向开发者、AI Agent 与气象/新能源场景的免费开放气象平台（免信用卡、免企业审核），一套个人 Token 同时打通 REST API、零依赖命令行 CLI（qc-meteo）、AI Agent SKILL.md 与…",
+ "extractor": "heuristic",
+ "readmeHash": "6864bd1c10b0",
+ "version": 1,
+ "generatedAt": "2026-12-21T09:14:09.873Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "AlibabaResearch/SparkDiffusion",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "SparkDiffusion is a video-generation acceleration framework for Diffusion Transformer (DiT) models.",
+ "extractor": "heuristic",
+ "readmeHash": "a3e47c7fa618",
+ "version": 1,
+ "generatedAt": "2026-12-21T09:14:09.966Z"
+}

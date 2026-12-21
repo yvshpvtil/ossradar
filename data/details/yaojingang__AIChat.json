@@ -1,0 +1,12 @@
+{
+ "fullName": "yaojingang/AIChat",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "传统在线客服与早期知识库机器人在真实业务落地中普遍面临四大断层：",
+ "extractor": "heuristic",
+ "readmeHash": "31fd8732d5eb",
+ "version": 1,
+ "generatedAt": "2026-12-21T09:14:09.913Z"
+}
