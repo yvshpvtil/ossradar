@@ -1,0 +1,12 @@
+{
+ "fullName": "arecformat/arec",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "AREC is an open, Markdown-based format for making a screen recording readable and actionable by an AI agent.",
+ "extractor": "heuristic",
+ "readmeHash": "b962a812597d",
+ "version": 1,
+ "generatedAt": "2026-12-21T19:10:45.157Z"
+}

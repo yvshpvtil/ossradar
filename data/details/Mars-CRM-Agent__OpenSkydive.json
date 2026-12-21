@@ -1,0 +1,16 @@
+{
+ "fullName": "Mars-CRM-Agent/OpenSkydive",
+ "whoItsFor": null,
+ "useCases": [
+  "One call per intent. Two MCP tools, `observe` and `act`. One `act` call carries a whole plan: clicks, keys, typing, scrolling, dragging, dra",
+  "Local waits. OpenSkydive checks each step on your machine. It reads accessibility text, compares frame hashes or asks a small local vision m",
+  "Vision on the model you choose. Any OpenAI-compatible endpoint with image input: local Qwen4, Ollama, LM Studio, vLLM, llama.cpp or a hosted"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The everyday benchmark on openskydive.bot gives ten tasks people use to show off computer-use agents to three tools: OpenSkydive, Skydive…",
+ "extractor": "heuristic",
+ "readmeHash": "c40f8869947e",
+ "version": 1,
+ "generatedAt": "2026-12-21T19:10:45.307Z"
+}

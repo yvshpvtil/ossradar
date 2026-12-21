@@ -1,0 +1,12 @@
+{
+ "fullName": "shellus/phonelink",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "把备用机上的手机卡，变成主力机里随时可用的第二部手机。",
+ "extractor": "heuristic",
+ "readmeHash": "f027d9fc16eb",
+ "version": 1,
+ "generatedAt": "2026-12-21T19:10:45.109Z"
+}

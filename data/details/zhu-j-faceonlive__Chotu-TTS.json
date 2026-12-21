@@ -1,0 +1,12 @@
+{
+ "fullName": "zhu-j-faceonlive/Chotu-TTS",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Live demo · Quick start · Integration guides · Voices · How it works · FAQ",
+ "extractor": "heuristic",
+ "readmeHash": "42fd4d8e9e9b",
+ "version": 1,
+ "generatedAt": "2026-12-21T19:10:45.373Z"
+}
