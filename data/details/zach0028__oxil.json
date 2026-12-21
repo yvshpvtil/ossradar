@@ -1,0 +1,12 @@
+{
+ "fullName": "zach0028/oxil",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install zach0028/oxil/oxil",
+ "source": "readme",
+ "readmeSummary": "English Français Deutsch Español Português",
+ "extractor": "heuristic",
+ "readmeHash": "912ec3d555b6",
+ "version": 1,
+ "generatedAt": "2026-12-21T02:18:55.302Z"
+}
