@@ -1,0 +1,16 @@
+{
+ "fullName": "hawerjamon/ai-character",
+ "whoItsFor": null,
+ "useCases": [
+  "Character card schema + validator",
+  "Prompt/backstory generator",
+  "Export JSON cards"
+ ],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Top open-source projects in this space (bundled snapshot): ai-town (10,951★), ai-pose-gallery (10,794★), AI4Animation (8,982★)…",
+ "extractor": "heuristic",
+ "readmeHash": "8cf28bfe0ffd",
+ "version": 1,
+ "generatedAt": "2026-12-22T22:08:30.139Z"
+}

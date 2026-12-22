@@ -1,0 +1,12 @@
+{
+ "fullName": "khang99kl/orca",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Run a fleet of bots with your own subscription — Claude Code / Codex / Grok / Agy",
+ "extractor": "heuristic",
+ "readmeHash": "c544d70a25d6",
+ "version": 1,
+ "generatedAt": "2026-12-22T22:08:30.157Z"
+}
