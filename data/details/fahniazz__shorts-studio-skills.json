@@ -1,0 +1,12 @@
+{
+ "fullName": "fahniazz/shorts-studio-skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install git node python ffmpeg",
+ "source": "readme",
+ "readmeSummary": "Four agent skills for Claude Code, OpenAI Codex and Google Gemini CLI. Create vertical short videos (YouTube Shorts, TikTok…",
+ "extractor": "heuristic",
+ "readmeHash": "b98efe8cc28f",
+ "version": 1,
+ "generatedAt": "2026-12-22T09:05:46.506Z"
+}

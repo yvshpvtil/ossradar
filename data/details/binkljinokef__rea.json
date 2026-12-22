@@ -1,0 +1,12 @@
+{
+ "fullName": "binkljinokef/rea",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Reverse engineer anything — from app behavior to native binaries",
+ "extractor": "heuristic",
+ "readmeHash": "3bc95104a975",
+ "version": 1,
+ "generatedAt": "2026-12-22T09:05:46.209Z"
+}

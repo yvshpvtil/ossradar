@@ -1,0 +1,12 @@
+{
+ "fullName": "ShuaixinHuang/sculta-rattle",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Sculta Rattle and original Sculta were built with rustc 1.85.1 on the same AMD EPYC 9V74 host. Times are medians of ten runs.",
+ "extractor": "heuristic",
+ "readmeHash": "1a0435aafef3",
+ "version": 1,
+ "generatedAt": "2026-12-22T09:05:46.486Z"
+}

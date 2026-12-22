@@ -1,0 +1,12 @@
+{
+ "fullName": "biomklfasery/decepticon",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Autonomous AI red-team agent — orchestrates the full pentest workflow",
+ "extractor": "heuristic",
+ "readmeHash": "6dc356a05beb",
+ "version": 1,
+ "generatedAt": "2026-12-22T09:05:46.191Z"
+}

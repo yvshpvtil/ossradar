@@ -1,0 +1,12 @@
+{
+ "fullName": "yushu-ing/MacOverseas",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Native macOS unlock tool to diagnose &amp; unlock Apple Intelligence, ChatGPT Extension, Siri Any-Model Bridge, Apple News, Global Maps…",
+ "extractor": "heuristic",
+ "readmeHash": "b0da34de1f52",
+ "version": 1,
+ "generatedAt": "2026-12-22T09:05:46.220Z"
+}
