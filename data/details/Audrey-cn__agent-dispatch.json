@@ -1,0 +1,12 @@
+{
+ "fullName": "Audrey-cn/agent-dispatch",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "本地 AI 模型网关与协议兼容修复工具 · 下载桌面版 · English · 升级与恢复 · 开发指南",
+ "extractor": "heuristic",
+ "readmeHash": "d256418f122e",
+ "version": 1,
+ "generatedAt": "2026-12-22T16:58:28.446Z"
+}

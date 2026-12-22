@@ -1,0 +1,16 @@
+{
+ "fullName": "zhu-j-faceonlive/Vidu-S3",
+ "whoItsFor": null,
+ "useCases": [
+  "Avatar. Animates a single portrait with lip sync, facial expression and body movement. You direct it with text, change the action on a timel",
+  "Editing. Transforms a recorded video or a live camera feed from a text prompt, reference images or both.",
+  "Real time. The full system streams 1080p on several GPUs, with a director service that listens to speech and stages the next action."
+ ],
+ "installCommand": "pip install gradio_client",
+ "source": "readme",
+ "readmeSummary": "Lip-synced talking avatars with expressions and body movement, directed by a text prompt.Try it in the browser, call it from code in three…",
+ "extractor": "heuristic",
+ "readmeHash": "0247cc3cc209",
+ "version": 1,
+ "generatedAt": "2026-12-22T16:58:28.164Z"
+}

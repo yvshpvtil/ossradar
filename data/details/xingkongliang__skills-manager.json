@@ -1,0 +1,16 @@
+{
+ "fullName": "xingkongliang/skills-manager",
+ "whoItsFor": null,
+ "useCases": [
+  "Unified skill library — Install skills from Git repos, local folders, `.zip` / `.skill` archives, or the skills.sh marketplace. Everything g",
+  "Marketplace — Browse popular skills from the marketplace and find them with keyword search.",
+  "Your agents can manage skills — Claude Code, Codex, Grok Build and the rest can install a skill, deploy it to another agent, or report what "
+ ],
+ "installCommand": "brew install --cask skills-manager",
+ "source": "readme",
+ "readmeSummary": "You can also download the .dmg for your Mac from the latest release.",
+ "extractor": "heuristic",
+ "readmeHash": "c088dfaa0704",
+ "version": 1,
+ "generatedAt": "2026-12-22T16:58:28.320Z"
+}

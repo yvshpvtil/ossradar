@@ -1,0 +1,12 @@
+{
+ "fullName": "loperdev/wingsuit",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install uv        # optional: for the ElevenLabs voice engine",
+ "source": "readme",
+ "readmeSummary": "Say what you want done. Wilco, the one in the wingsuit, answers with its own name (it's pilot for \"will do\")…",
+ "extractor": "heuristic",
+ "readmeHash": "0a867c6e5375",
+ "version": 1,
+ "generatedAt": "2026-12-22T16:58:28.274Z"
+}
