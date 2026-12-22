@@ -1,0 +1,12 @@
+{
+ "fullName": "aglose/apksim",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install aglose/apksim/apksim",
+ "source": "readme",
+ "readmeSummary": "Open an APK on your Apple Silicon Mac, run device tests in Linux CI, and send a teammate a link to try the same build in a browser.",
+ "extractor": "heuristic",
+ "readmeHash": "69868ebdb3d3",
+ "version": 1,
+ "generatedAt": "2026-12-22T01:35:24.072Z"
+}

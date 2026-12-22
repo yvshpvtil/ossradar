@@ -1,0 +1,16 @@
+{
+ "fullName": "roboterax/Fast-RUA",
+ "whoItsFor": null,
+ "useCases": [
+  "Full SFT + Online RL Infrastructure for Different VLM Backbones: End-to-end SFT and online RL post-training infrastructure supporting multip",
+  "Unified 3D Perception & Control Harness (`harness/`): Shared Python 3D perception and control interface supporting multiple simulation envir",
+  "Real-Time Local Serving (`serving/`): Production-ready local vLLM (`serve_vllm.sh`) with `<1 s` DFlash2 speculative decoding by default (`SP"
+ ],
+ "installCommand": "pip install -r harness/requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Official repository for \"Fast-RUA: Post-Training a Real-Time Robot-Use Agent\".",
+ "extractor": "heuristic",
+ "readmeHash": "1bb0723f041d",
+ "version": 1,
+ "generatedAt": "2026-12-22T01:35:24.087Z"
+}

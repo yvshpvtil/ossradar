@@ -1,0 +1,12 @@
+{
+ "fullName": "zhu-j-faceonlive/diffusers.js",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install --save-exact @huggingface/diffusers@preview",
+ "source": "readme",
+ "readmeSummary": "Run diffusion models on the user's own GPU with WebGPU. No server, no API key, no per-image bill.",
+ "extractor": "heuristic",
+ "readmeHash": "6acc822900aa",
+ "version": 1,
+ "generatedAt": "2026-12-22T01:35:24.052Z"
+}

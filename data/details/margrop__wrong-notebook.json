@@ -1,0 +1,12 @@
+{
+ "fullName": "margrop/wrong-notebook",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g wrong-notebook",
+ "source": "readme",
+ "readmeSummary": "简体中文 | English",
+ "extractor": "heuristic",
+ "readmeHash": "964a4f3e5df3",
+ "version": 1,
+ "generatedAt": "2026-12-22T01:35:24.359Z"
+}

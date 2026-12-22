@@ -1,0 +1,16 @@
+{
+ "fullName": "DeepanshuMishraa/sheet",
+ "whoItsFor": null,
+ "useCases": [
+  "Design with real web layout and CSS. Arrange frames, pages, text, vector paths, and nested boxes on an infinite canvas powered by a CSS casc",
+  "Build reusable components and sync with JSX/TSX. Author components with props, variants, and slots; paste a named JSX or TSX function direct",
+  "Test interactions and motion in Play. Select any interactive layer or frame and launch Play (`⌘` on macOS) to exercise navigation flows, nat"
+ ],
+ "installCommand": "brew install --cask deepanshumishraa/tap/sheet",
+ "source": "readme",
+ "readmeSummary": "Sheet is a native desktop design app for macOS, Windows, and Linux built in Rust on Rune — no webview, no Node runtime, no accounts…",
+ "extractor": "heuristic",
+ "readmeHash": "9916c0251ede",
+ "version": 1,
+ "generatedAt": "2026-12-22T01:35:24.079Z"
+}
