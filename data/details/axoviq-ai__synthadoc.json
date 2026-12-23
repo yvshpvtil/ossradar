@@ -1,0 +1,12 @@
+{
+ "fullName": "axoviq-ai/synthadoc",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install \"synthadoc[vectors]\"   # recommended — includes semantic search",
+ "source": "readme",
+ "readmeSummary": "An LLM wiki you can trust and operate: compiled at ingest, cited to the source line, governed by an audit trail and spend limits, and kept…",
+ "extractor": "heuristic",
+ "readmeHash": "d8615936efdd",
+ "version": 1,
+ "generatedAt": "2026-12-23T10:20:30.088Z"
+}

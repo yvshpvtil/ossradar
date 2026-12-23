@@ -1,0 +1,16 @@
+{
+ "fullName": "pepedd864/open-remote",
+ "whoItsFor": null,
+ "useCases": [
+  "Native screen capture with hardware encoding and decoding. H.264, H.265 and AV1 are negotiated according to what both devices support.",
+  "Direct connections whenever the network allows, with automatic fallback to your relay.",
+  "Multiple monitors, separate windows for individual remote apps, and virtual displays for computers without a screen."
+ ],
+ "installCommand": "brew install --cask open-remote",
+ "source": "readme",
+ "readmeSummary": "OpenRemote is an open-source remote desktop for macOS, Windows, Linux, Android, iOS and the web.",
+ "extractor": "heuristic",
+ "readmeHash": "195f437f5a65",
+ "version": 1,
+ "generatedAt": "2026-12-23T10:20:29.933Z"
+}

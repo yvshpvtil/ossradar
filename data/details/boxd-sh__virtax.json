@@ -1,0 +1,12 @@
+{
+ "fullName": "boxd-sh/virtax",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://storage.googleapis.com/virtax-releases/install-vx.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Virtualization workloads are changing. It is no longer about running a few dozen virtual machines with no idea what runs inside them.",
+ "extractor": "heuristic",
+ "readmeHash": "3ad99a872f33",
+ "version": 1,
+ "generatedAt": "2026-12-23T10:20:29.638Z"
+}

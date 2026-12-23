@@ -1,0 +1,12 @@
+{
+ "fullName": "banzhangcaptain/ComfyUI-Banzhang-All",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A Chinese-language ComfyUI custom node pack for video generation with the MiniMax H3 model.",
+ "extractor": "heuristic",
+ "readmeHash": "10410255c2bd",
+ "version": 1,
+ "generatedAt": "2026-12-23T10:20:29.913Z"
+}

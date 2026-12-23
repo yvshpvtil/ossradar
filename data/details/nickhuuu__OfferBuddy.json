@@ -1,0 +1,12 @@
+{
+ "fullName": "nickhuuu/OfferBuddy",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "OfferBuddy 是一款面向校招与社招技术求职者的 AI 模拟面试与实战复盘平台。",
+ "extractor": "heuristic",
+ "readmeHash": "32a556a7d818",
+ "version": 1,
+ "generatedAt": "2026-12-23T10:20:29.676Z"
+}

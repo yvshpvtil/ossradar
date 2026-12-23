@@ -1,0 +1,12 @@
+{
+ "fullName": "flufy3d/MemKernel",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install https://github.com/flufy3d/MemKernel/releases/download/v1.1.0/memkernel-1.1.0-cp312-cp312-win_amd64.whl",
+ "source": "readme",
+ "readmeSummary": "128 KB of memory cut DeepSeek's input tokens by 98.6%. Same score.",
+ "extractor": "heuristic",
+ "readmeHash": "111288a22906",
+ "version": 1,
+ "generatedAt": "2026-12-23T10:20:29.642Z"
+}

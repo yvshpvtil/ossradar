@@ -1,0 +1,12 @@
+{
+ "fullName": "IPADS-SAI/Mobiinfer-Android",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "在手机上本地运行 35B 级 MoE 大模型",
+ "extractor": "heuristic",
+ "readmeHash": "1ab0b5772078",
+ "version": 1,
+ "generatedAt": "2026-12-23T10:20:29.686Z"
+}
