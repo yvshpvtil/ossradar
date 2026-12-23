@@ -1,0 +1,16 @@
+{
+ "fullName": "current/matter",
+ "whoItsFor": null,
+ "useCases": [
+  "the sidebar starts with the threads waiting on you, and `cmd+shift+u` jumps to the next one.",
+  "subagents spread across every account you've signed in to, starting with the ones that have the most usage to spend before their limits rese",
+  "plan and goal modes, for working out a plan first or describing an outcome to reach."
+ ],
+ "installCommand": "brew install --cask current/tap/matter",
+ "source": "readme",
+ "readmeSummary": "https://github.com/user-attachments/assets/3fe2f0cd-c7bb-4320-b3a9-657061867bdb",
+ "extractor": "heuristic",
+ "readmeHash": "df367ddcd87b",
+ "version": 1,
+ "generatedAt": "2026-12-23T23:11:04.574Z"
+}
