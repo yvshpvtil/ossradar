@@ -1,0 +1,12 @@
+{
+ "fullName": "chen9965/skillblock",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add chen9965/skillblock --skill skillblock",
+ "source": "readme",
+ "readmeSummary": "Why does my AI keep recommending the same product?",
+ "extractor": "heuristic",
+ "readmeHash": "5e864a9c846b",
+ "version": 1,
+ "generatedAt": "2026-12-23T17:31:09.582Z"
+}

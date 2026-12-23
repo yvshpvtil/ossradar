@@ -1,0 +1,12 @@
+{
+ "fullName": "OnlyTerp/TerpPilot",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "TerpPilot is an open source voice assistant for Windows that uses your PC with you.",
+ "extractor": "heuristic",
+ "readmeHash": "3fbaadf999c3",
+ "version": 1,
+ "generatedAt": "2026-12-23T17:31:09.299Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "quanliew28/baremetal.llm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Your phone runs a whole operating system before an AI model gets to say one word. We wanted to know what happens if you take all of it away.",
+ "extractor": "heuristic",
+ "readmeHash": "f9edf78cd75b",
+ "version": 1,
+ "generatedAt": "2026-12-23T17:31:09.300Z"
+}

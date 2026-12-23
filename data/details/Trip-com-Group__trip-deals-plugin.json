@@ -1,0 +1,12 @@
+{
+ "fullName": "Trip-com-Group/trip-deals-plugin",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Search Trip.com hotels, flights, trains, and car rentals from whatever AI agent you use. One command to install.",
+ "extractor": "heuristic",
+ "readmeHash": "4b640c7a35bf",
+ "version": 1,
+ "generatedAt": "2026-12-23T17:31:09.536Z"
+}

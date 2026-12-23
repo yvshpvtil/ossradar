@@ -1,0 +1,12 @@
+{
+ "fullName": "PycKamil/skyfall",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Skyfall lives in the menu bar. Choose a window or page, speak or type a request, then review the proposed action.",
+ "extractor": "heuristic",
+ "readmeHash": "632d47993460",
+ "version": 1,
+ "generatedAt": "2026-12-23T17:31:09.320Z"
+}

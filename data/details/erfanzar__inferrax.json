@@ -1,0 +1,12 @@
+{
+ "fullName": "erfanzar/inferrax",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1.",
+ "extractor": "heuristic",
+ "readmeHash": "cc2b3a2c8444",
+ "version": 1,
+ "generatedAt": "2026-12-23T17:31:09.248Z"
+}
