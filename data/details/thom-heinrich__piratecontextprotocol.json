@@ -1,0 +1,12 @@
+{
+ "fullName": "thom-heinrich/piratecontextprotocol",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Pirate Context Protocol (PCP) is an open protocol that lets AI agents use applications through ordinary HTTPS links.",
+ "extractor": "heuristic",
+ "readmeHash": "bde97ee39d03",
+ "version": 1,
+ "generatedAt": "2026-12-23T02:33:29.437Z"
+}

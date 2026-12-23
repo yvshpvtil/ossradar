@@ -1,0 +1,12 @@
+{
+ "fullName": "xiaoyang111222/cn-math-taxonomy",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "13 个学科的知识图谱：4,422 个知识点、7,077 条先修关系、17,856 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。在线试用 math.pansgo.com。",
+ "extractor": "heuristic",
+ "readmeHash": "7f418a820222",
+ "version": 1,
+ "generatedAt": "2026-12-23T02:33:29.469Z"
+}

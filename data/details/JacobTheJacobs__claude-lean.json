@@ -1,0 +1,12 @@
+{
+ "fullName": "JacobTheJacobs/claude-lean",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Reduce Claude Code token usage by cutting unnecessary background requests and repeated prompt overhead. No new behavioral instructions.",
+ "extractor": "heuristic",
+ "readmeHash": "f2b308ea3f67",
+ "version": 1,
+ "generatedAt": "2026-12-23T02:33:29.408Z"
+}

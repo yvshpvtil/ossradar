@@ -1,0 +1,12 @@
+{
+ "fullName": "RNA4219/NemoSand",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs.",
+ "extractor": "heuristic",
+ "readmeHash": "b9eac5557faf",
+ "version": 1,
+ "generatedAt": "2026-12-23T02:33:29.687Z"
+}

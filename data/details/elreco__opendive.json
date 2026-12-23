@@ -1,0 +1,12 @@
+{
+ "fullName": "elreco/opendive",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "OpenDive is a free, open-source desktop agent for Windows, macOS and Linux. Ask it to work across the apps you already use.",
+ "extractor": "heuristic",
+ "readmeHash": "dd284a72b401",
+ "version": 1,
+ "generatedAt": "2026-12-23T02:33:29.641Z"
+}

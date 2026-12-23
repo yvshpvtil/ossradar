@@ -1,0 +1,12 @@
+{
+ "fullName": "XHToken/spark-ace-harness",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "There are over 100,000 open-source edge models—yet why can your laptop still not run a reliable local agent?",
+ "extractor": "heuristic",
+ "readmeHash": "d0791cf2ffe3",
+ "version": 1,
+ "generatedAt": "2026-12-23T02:33:29.714Z"
+}
