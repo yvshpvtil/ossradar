@@ -1,0 +1,12 @@
+{
+ "fullName": "TargetZero1/paperbat",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "cargo install trunk tauri-cli",
+ "source": "readme",
+ "readmeSummary": "Every screenshot below is captured directly from Paperbat's real Tauri 2 + pure-Rust Leptos WASM UI (zero TypeScript, zero Node.js)…",
+ "extractor": "heuristic",
+ "readmeHash": "e05cbb93af50",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.185Z"
+}

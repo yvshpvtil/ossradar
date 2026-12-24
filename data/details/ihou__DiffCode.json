@@ -1,0 +1,16 @@
+{
+ "fullName": "ihou/DiffCode",
+ "whoItsFor": null,
+ "useCases": [
+  "Side-by-side diff with clear colours (blue changed, green added, grey deleted), curved connectors between the sides, word-level highlights a",
+  "`F7` / `⇧F7` jump between changes and carry on into the next file.",
+  "*Collapse Unchanged Lines* in the diff's top bar folds the code between changes into one row (\"⋯ 128 unchanged lines\") and keeps three lines"
+ ],
+ "installCommand": "brew install --cask diffcode",
+ "source": "readme",
+ "readmeSummary": "Coding agents write more of the code now, and teammates keep pushing theirs, so more of the day goes to reading diffs.",
+ "extractor": "heuristic",
+ "readmeHash": "3df6fcb56ed3",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.296Z"
+}

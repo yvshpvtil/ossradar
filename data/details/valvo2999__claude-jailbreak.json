@@ -1,0 +1,12 @@
+{
+ "fullName": "valvo2999/claude-jailbreak",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A responsible, accessible guide to Claude jailbreaks, prompt injection, LLM security, and safer AI use.",
+ "extractor": "heuristic",
+ "readmeHash": "99cbfe85a55b",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.391Z"
+}

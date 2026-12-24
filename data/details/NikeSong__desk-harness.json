@@ -1,0 +1,12 @@
+{
+ "fullName": "NikeSong/desk-harness",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "桌面机械臂的 Robot Use 运行时",
+ "extractor": "heuristic",
+ "readmeHash": "351bddd48f36",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.211Z"
+}

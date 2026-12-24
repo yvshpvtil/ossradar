@@ -1,0 +1,12 @@
+{
+ "fullName": "dream-num/openworkspace",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx openworkspace.io start",
+ "source": "readme",
+ "readmeSummary": "Bringing a teammate or an agent up to speed often means digging through multiple apps to explain things you’ve already discussed…",
+ "extractor": "heuristic",
+ "readmeHash": "91f4002e3338",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:22.946Z"
+}

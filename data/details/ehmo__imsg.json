@@ -1,0 +1,12 @@
+{
+ "fullName": "ehmo/imsg",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "cargo install --git https://github.com/ehmo/imsg --locked",
+ "source": "readme",
+ "readmeSummary": "Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook by @synopsi.",
+ "extractor": "heuristic",
+ "readmeHash": "9230914b24fa",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:22.935Z"
+}

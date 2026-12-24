@@ -1,0 +1,12 @@
+{
+ "fullName": "cloudhub66/zed",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Zed is a code editor built by Zed Industries that combines syntax-aware editing, inline AI assistance, and shared multiplayer buffers.",
+ "extractor": "heuristic",
+ "readmeHash": "e2e591afaf85",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.144Z"
+}

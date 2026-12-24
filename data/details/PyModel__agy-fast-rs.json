@@ -1,0 +1,12 @@
+{
+ "fullName": "PyModel/agy-fast-rs",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/PyModel/agy-fast-rs/main/scripts/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Built in Rust. Move faster. Use fewer tokens.",
+ "extractor": "heuristic",
+ "readmeHash": "c50ab15dda52",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.140Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "MoyerZhang-Claude/link-downloader",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "把分享链接粘贴进来，就能下载里面的视频、图片和文件。抖音、B站、YouTube、X 等上千个网站，百度、夸克等网盘，还有磁力链接、Telegram 都行。",
+ "extractor": "heuristic",
+ "readmeHash": "521705d84395",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:22.942Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "dialectmaterial/extensa",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Extensa runs Qwen4-35B-A3B (36 GB of active weights) on an 8 GB laptop GPU (200+ tok/s single-stream chat on an RTX 5060 Laptop 8 GB…",
+ "extractor": "heuristic",
+ "readmeHash": "28b54708bfc1",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.322Z"
+}

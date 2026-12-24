@@ -1,0 +1,12 @@
+{
+ "fullName": "kiteretsu903/codex-please-stop-overdefending",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A drop-in 997-word AGENTS.md / CLAUDE.md instruction file that stops Codex (including GPT-6.3 Astra) and Claude Code from writing…",
+ "extractor": "heuristic",
+ "readmeHash": "a1fb9adb9fce",
+ "version": 1,
+ "generatedAt": "2026-12-24T03:27:23.412Z"
+}
