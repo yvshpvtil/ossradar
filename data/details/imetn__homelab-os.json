@@ -1,0 +1,12 @@
+{
+ "fullName": "imetn/homelab-os",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "跑在 OpenWrt 家用网关上的控制台：看清每台设备在做什么，随手管控，改网络也不会把自己锁在外面。一个 Go 程序加一套网页，不需要外部数据库，也不需要云账号。",
+ "extractor": "heuristic",
+ "readmeHash": "cccbf497ce30",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:49.643Z"
+}

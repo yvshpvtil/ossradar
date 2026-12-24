@@ -1,0 +1,12 @@
+{
+ "fullName": "pixeldev52/redis-vector",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A backend engineer at a small recommendation startup, three years into Redis Vector, building product similarity and semantic search…",
+ "extractor": "heuristic",
+ "readmeHash": "eb1b7429636f",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:49.868Z"
+}

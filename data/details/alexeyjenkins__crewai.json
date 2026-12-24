@@ -1,0 +1,12 @@
+{
+ "fullName": "alexeyjenkins/crewai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Most mornings start in the crew definition file, adjusting a role prompt or a task description.",
+ "extractor": "heuristic",
+ "readmeHash": "5fb9d1fd10b2",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:50.563Z"
+}

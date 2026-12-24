@@ -1,0 +1,12 @@
+{
+ "fullName": "apisanddebug09/vllm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A backend engineer running a small internal chat and document-summary service on a single Windows workstation with two consumer GPUs…",
+ "extractor": "heuristic",
+ "readmeHash": "a497e7cd2d35",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:50.707Z"
+}

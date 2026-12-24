@@ -1,0 +1,12 @@
+{
+ "fullName": "Amandajindal/mistral-rs",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Most mornings I start the server with a single mistralrs-server call pointing at a GGUF file, then leave it running in a terminal while I…",
+ "extractor": "heuristic",
+ "readmeHash": "c08bbb36759a",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:50.234Z"
+}

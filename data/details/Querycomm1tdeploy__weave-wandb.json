@@ -1,0 +1,12 @@
+{
+ "fullName": "Querycomm1tdeploy/weave-wandb",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A senior ML engineer at a midsize computer vision startup, using Weave Wandb for about two years across dozens of concurrent training runs…",
+ "extractor": "heuristic",
+ "readmeHash": "cfeac14f9007",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:49.692Z"
+}

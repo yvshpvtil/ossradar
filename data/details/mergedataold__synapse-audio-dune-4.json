@@ -1,0 +1,12 @@
+{
+ "fullName": "mergedataold/synapse-audio-dune-4",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The first hour is usually patch hunting, not composing. I load an init patch, set Osc Layer A to a wavetable, layer B to a saw, and just…",
+ "extractor": "heuristic",
+ "readmeHash": "7d68731fc8d1",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:50.203Z"
+}

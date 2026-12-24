@@ -1,0 +1,12 @@
+{
+ "fullName": "ramonw18/llama-stack",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The user is an independent ML engineer who builds internal tooling for small language model apps.",
+ "extractor": "heuristic",
+ "readmeHash": "558b3d52c678",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:49.824Z"
+}

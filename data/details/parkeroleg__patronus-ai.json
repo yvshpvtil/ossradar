@@ -1,0 +1,12 @@
+{
+ "fullName": "parkeroleg/patronus-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A platform engineer at a mid-sized fintech, building customer-facing assistants and internal copilots.",
+ "extractor": "heuristic",
+ "readmeHash": "7a7a0214d794",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:50.541Z"
+}

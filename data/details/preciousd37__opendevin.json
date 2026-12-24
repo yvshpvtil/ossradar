@@ -1,0 +1,12 @@
+{
+ "fullName": "preciousd37/opendevin",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The user is a backend engineer at a small research lab, running Opendevin on a Windows 11 workstation for about eight months.",
+ "extractor": "heuristic",
+ "readmeHash": "615e1a684843",
+ "version": 1,
+ "generatedAt": "2026-12-24T18:54:50.607Z"
+}
