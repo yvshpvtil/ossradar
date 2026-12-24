@@ -1,0 +1,12 @@
+{
+ "fullName": "jagdishjia/oobabooga",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Most mornings I start the server from the launcher, open the browser tab, and pick whatever GGUF model fits the job.",
+ "extractor": "heuristic",
+ "readmeHash": "783638c91c83",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:33.474Z"
+}

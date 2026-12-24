@@ -1,0 +1,12 @@
+{
+ "fullName": "artem-castro/composio",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The user is a backend engineer at a small automation studio, building LLM-driven workflows for clients.",
+ "extractor": "heuristic",
+ "readmeHash": "44cf261d068d",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:32.388Z"
+}

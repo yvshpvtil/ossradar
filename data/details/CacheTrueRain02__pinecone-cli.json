@@ -1,0 +1,12 @@
+{
+ "fullName": "CacheTrueRain02/pinecone-cli",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A retrieval engineer at a small search startup, three years into Pinecone Cli, mostly rebuilding and reshaping indexes for internal RAG…",
+ "extractor": "heuristic",
+ "readmeHash": "ec0c1e18128f",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:33.044Z"
+}

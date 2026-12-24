@@ -1,0 +1,12 @@
+{
+ "fullName": "Gunesmonica86/milvus",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "I create the collection with an explicit schema instead of letting it infer anything.",
+ "extractor": "heuristic",
+ "readmeHash": "19edad2efca0",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:33.173Z"
+}

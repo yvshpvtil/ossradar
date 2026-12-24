@@ -1,0 +1,12 @@
+{
+ "fullName": "Foxsnowstudio/ag2-agents",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Most mornings I'm in the GroupChat manager, wiring a planner agent to two worker agents and watching the transcript pane to see where…",
+ "extractor": "heuristic",
+ "readmeHash": "bc0774e56694",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:32.848Z"
+}

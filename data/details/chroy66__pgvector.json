@@ -1,0 +1,12 @@
+{
+ "fullName": "chroy66/pgvector",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A backend engineer who builds retrieval pipelines for a small document search product runs Pgvector on a Windows workstation alongside…",
+ "extractor": "heuristic",
+ "readmeHash": "102287383a8f",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:32.847Z"
+}

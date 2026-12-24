@@ -1,0 +1,12 @@
+{
+ "fullName": "DeployNet552/privategpt",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A contracts paralegal at a mid-sized engineering firm, using Privategpt for about eight months to query tender documents, safety manuals…",
+ "extractor": "heuristic",
+ "readmeHash": "e3ebbddbdbad",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:32.716Z"
+}

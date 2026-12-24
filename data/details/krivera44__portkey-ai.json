@@ -1,0 +1,12 @@
+{
+ "fullName": "krivera44/portkey-ai",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A backend engineer at a small B2B SaaS company, three years into Portkey AI, routing chat and summarization requests across four model…",
+ "extractor": "heuristic",
+ "readmeHash": "9f2d5cd50151",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:33.045Z"
+}

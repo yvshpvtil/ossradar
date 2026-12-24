@@ -1,0 +1,12 @@
+{
+ "fullName": "m4rthavargas4968/litellm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Most days I do not touch it. Requests go out, the router picks a provider, and I read the spend numbers in the morning.",
+ "extractor": "heuristic",
+ "readmeHash": "333a5c0bd86d",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:32.646Z"
+}

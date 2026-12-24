@@ -1,0 +1,12 @@
+{
+ "fullName": "rawilliams486/langfuse-evals",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An ML platform engineer working in-house for a coding assistant product, using Langfuse Evals for about a year to compare prompt versions…",
+ "extractor": "heuristic",
+ "readmeHash": "f6b2b94c5dcc",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:32.218Z"
+}

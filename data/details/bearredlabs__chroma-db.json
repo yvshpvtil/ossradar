@@ -1,0 +1,12 @@
+{
+ "fullName": "bearredlabs/chroma-db",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A backend engineer at a small document search startup, three years on Chroma Db.",
+ "extractor": "heuristic",
+ "readmeHash": "81a4964e75b1",
+ "version": 1,
+ "generatedAt": "2026-12-24T23:35:32.473Z"
+}
