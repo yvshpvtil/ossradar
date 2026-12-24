@@ -1,0 +1,12 @@
+{
+ "fullName": "HyunSeob/iphone-cli",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/HyunSeob/iphone-cli/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Let AI agents read and operate any app on a real iPhone — straight from your terminal.",
+ "extractor": "heuristic",
+ "readmeHash": "950b789efa41",
+ "version": 1,
+ "generatedAt": "2026-12-24T11:40:52.760Z"
+}

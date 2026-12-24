@@ -1,0 +1,12 @@
+{
+ "fullName": "localtonet/elio",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install --cask localtonet/tap/elio                     # macOS",
+ "source": "readme",
+ "readmeSummary": "A fast, free and open-source terminal, SSH and remote desktop client for Windows, macOS, Linux, iOS and Android.",
+ "extractor": "heuristic",
+ "readmeHash": "c4ebc46b49cb",
+ "version": 1,
+ "generatedAt": "2026-12-24T11:40:52.559Z"
+}

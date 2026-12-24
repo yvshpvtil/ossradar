@@ -1,0 +1,12 @@
+{
+ "fullName": "Gloriagroup/prometheus-prompts",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A backend engineer at a small logistics startup who has used Prometheus Prompts for about four months.",
+ "extractor": "heuristic",
+ "readmeHash": "c667c5a70af0",
+ "version": 1,
+ "generatedAt": "2026-12-24T11:40:52.505Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "Minglink/Antigravity-jailbreak",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "别人交付一段提示词，这里交付一套带校验、可回滚、可升级的装甲系统。",
+ "extractor": "heuristic",
+ "readmeHash": "edb9118cf9bd",
+ "version": 1,
+ "generatedAt": "2026-12-24T11:40:52.549Z"
+}

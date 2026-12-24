@@ -1,0 +1,12 @@
+{
+ "fullName": "daniel-ngo82/qdrant",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A machine learning engineer who builds recommendation and retrieval systems for e-commerce clients.",
+ "extractor": "heuristic",
+ "readmeHash": "e0e0108537ee",
+ "version": 1,
+ "generatedAt": "2026-12-24T11:40:52.537Z"
+}
