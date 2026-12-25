@@ -1,0 +1,12 @@
+{
+ "fullName": "V3sr/chonk.cpp",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "chonk.cpp runs sparse MoE models on a single GPU. It keeps hot experts in VRAM and streams the rest from system RAM or NVMe.",
+ "extractor": "heuristic",
+ "readmeHash": "9f2af57119ee",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.715Z"
+}

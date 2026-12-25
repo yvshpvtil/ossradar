@@ -1,0 +1,12 @@
+{
+ "fullName": "Aditya1404Sal/wasmdroid",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Built on unkernel by Pooya Parsa (@pi0): the Linux kernel compiled to WebAssembly.",
+ "extractor": "heuristic",
+ "readmeHash": "ac536e8f9c76",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.375Z"
+}

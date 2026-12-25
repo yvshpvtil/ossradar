@@ -1,0 +1,12 @@
+{
+ "fullName": "Abomination81/magic-scraper",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Magic Scraper is a local Python web scraper that turns web pages, APIs and documents into JSON and CSV.",
+ "extractor": "heuristic",
+ "readmeHash": "4f626d7b9da5",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.353Z"
+}

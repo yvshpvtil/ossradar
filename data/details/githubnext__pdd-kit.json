@@ -1,0 +1,12 @@
+{
+ "fullName": "githubnext/pdd-kit",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/githubnext/pdd-kit/main/scripts/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "Proof-Driven Development Kit (PDD Kit) gives your coding agent skills and tools for formal verification.",
+ "extractor": "heuristic",
+ "readmeHash": "eea1958b8f3d",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.582Z"
+}

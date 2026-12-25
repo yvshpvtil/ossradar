@@ -1,0 +1,12 @@
+{
+ "fullName": "datnvpnp/CatCut",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "The free, all-in-one, local-first video editor for Windows.",
+ "extractor": "heuristic",
+ "readmeHash": "8b681aede00d",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.795Z"
+}

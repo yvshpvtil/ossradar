@@ -1,0 +1,12 @@
+{
+ "fullName": "yetone/alma",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android.",
+ "extractor": "heuristic",
+ "readmeHash": "244eeba46020",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.345Z"
+}

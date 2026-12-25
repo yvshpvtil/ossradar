@@ -1,0 +1,12 @@
+{
+ "fullName": "BitterSecurity/Decepticon",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install decepticon              # core SDK",
+ "source": "readme",
+ "readmeSummary": "Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens.",
+ "extractor": "heuristic",
+ "readmeHash": "1fe612b3f0bf",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.575Z"
+}

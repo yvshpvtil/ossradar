@@ -1,0 +1,16 @@
+{
+ "fullName": "abdelrahmanwesamgad/agentaudit",
+ "whoItsFor": null,
+ "useCases": [
+  "Not a vulnerability scanner: it does not look inside MCP packages or know which versions are malicious. \"Pinned\" only means a version is wri",
+  "Heuristics. False positives (high-entropy path-like tokens) and false negatives (secrets in unusual shapes, obfuscated commands, rules phras",
+  "Permission rules are matched as strings, not evaluated the way the agent evaluates them. `deny` and `ask` lists are not used to cancel an `a"
+ ],
+ "installCommand": "brew install abdelrahmanwesamgad/tap/agentaudit",
+ "source": "readme",
+ "readmeSummary": "Check a repo before you open it in VS Code, Cursor or an AI coding agent.",
+ "extractor": "heuristic",
+ "readmeHash": "d8a9eb8e46ae",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.837Z"
+}

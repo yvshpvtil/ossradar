@@ -1,0 +1,16 @@
+{
+ "fullName": "coreplanelabs/loglane",
+ "whoItsFor": null,
+ "useCases": [
+  "Logs, traces and metrics over OTLP/HTTP, OTLP/gRPC or JSON, from any OpenTelemetry SDK, the Collector, Vector, Fluent Bit or `curl`. Already",
+  "Explorer: filter, group and calculate over any field, with full-text search and log patterns.",
+  "SQL over your events, with joins, CTEs and window functions, from the Explorer, the API, the CLI or your agent."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Loglane is a self-hosted observability platform that runs on Cloudflare Workers.",
+ "extractor": "heuristic",
+ "readmeHash": "3da60f10987b",
+ "version": 1,
+ "generatedAt": "2026-12-25T06:19:48.772Z"
+}
