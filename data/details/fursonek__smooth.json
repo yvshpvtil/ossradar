@@ -1,0 +1,16 @@
+{
+ "fullName": "fursonek/smooth",
+ "whoItsFor": null,
+ "useCases": [
+  "player with seeking, timer and focus mode;",
+  "stash: the last things you copied, and files you dropped on the pill, ready to be dragged out again into any program;",
+  "to-do list, notifications, calendar. “Dentist at 3 pm tomorrow” is enough to add an event."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings.",
+ "extractor": "heuristic",
+ "readmeHash": "b6963160786b",
+ "version": 1,
+ "generatedAt": "2026-12-25T19:58:45.874Z"
+}

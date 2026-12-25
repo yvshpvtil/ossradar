@@ -1,0 +1,12 @@
+{
+ "fullName": "yahorbarkouski/bodylang",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Bodylang is a 3D human body that shows what's going on inside you. Tell it anything that's happened to you (a workout, a bad night, a cold…",
+ "extractor": "heuristic",
+ "readmeHash": "c6f3d9982999",
+ "version": 1,
+ "generatedAt": "2026-12-25T19:58:46.471Z"
+}

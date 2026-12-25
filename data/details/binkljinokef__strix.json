@@ -1,0 +1,12 @@
+{
+ "fullName": "binkljinokef/strix",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Open-source AI penetration testing tool to find and fix your app's vulnerabilities",
+ "extractor": "heuristic",
+ "readmeHash": "424864db7511",
+ "version": 1,
+ "generatedAt": "2026-12-25T19:58:46.277Z"
+}

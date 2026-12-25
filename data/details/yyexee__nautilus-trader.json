@@ -1,0 +1,12 @@
+{
+ "fullName": "yyexee/nautilus-trader",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Production-grade Rust-native event-driven trading engine",
+ "extractor": "heuristic",
+ "readmeHash": "bb9455c813a7",
+ "version": 1,
+ "generatedAt": "2026-12-25T19:58:46.229Z"
+}

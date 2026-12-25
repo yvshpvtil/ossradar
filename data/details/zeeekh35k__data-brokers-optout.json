@@ -1,0 +1,12 @@
+{
+ "fullName": "zeeekh35k/data-brokers-optout",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Automate personal-data removal requests to data brokers",
+ "extractor": "heuristic",
+ "readmeHash": "f5b033daa797",
+ "version": 1,
+ "generatedAt": "2026-12-25T19:58:46.014Z"
+}

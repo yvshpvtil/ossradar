@@ -1,0 +1,12 @@
+{
+ "fullName": "joranemla/reverse-api-engineer",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Browse once → typed API client for the site's real endpoints",
+ "extractor": "heuristic",
+ "readmeHash": "d0cfc2ff2743",
+ "version": 1,
+ "generatedAt": "2026-12-25T19:58:46.226Z"
+}

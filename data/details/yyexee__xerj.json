@@ -1,0 +1,12 @@
+{
+ "fullName": "yyexee/xerj",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "AI search engine and MCP server for agents — one Rust binary",
+ "extractor": "heuristic",
+ "readmeHash": "8884842dd130",
+ "version": 1,
+ "generatedAt": "2026-12-25T19:58:46.074Z"
+}
