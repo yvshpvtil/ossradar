@@ -1,0 +1,12 @@
+{
+ "fullName": "jackotom/hongguo-drama",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "All playback shortcuts can be customized in Settings → Playback Shortcuts.",
+ "extractor": "heuristic",
+ "readmeHash": "a24736df7254",
+ "version": 1,
+ "generatedAt": "2026-12-25T14:07:00.044Z"
+}

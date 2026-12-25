@@ -1,0 +1,12 @@
+{
+ "fullName": "LocalMaxxer/LocalMaxxer",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/LocalMaxxer/LocalMaxxer/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Inspired by ChatGPT Skydive, but local and free. Tell Qwen 4 what you want, and it opens apps, clicks, types and fills things in on your PC…",
+ "extractor": "heuristic",
+ "readmeHash": "40ba0e48d428",
+ "version": 1,
+ "generatedAt": "2026-12-25T14:07:00.079Z"
+}
