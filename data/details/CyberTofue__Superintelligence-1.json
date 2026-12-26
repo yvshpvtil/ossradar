@@ -1,0 +1,12 @@
+{
+ "fullName": "CyberTofue/Superintelligence-1",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install lm-eval accelerate",
+ "source": "readme",
+ "readmeSummary": "Superintelligence 1 (v1.1.0, 72.9M params, 20B tokens) beats every major open model under 400M on GSM8K math reasoning alongside Gemma 1 2B…",
+ "extractor": "heuristic",
+ "readmeHash": "85f38ec79850",
+ "version": 1,
+ "generatedAt": "2026-12-26T22:53:35.420Z"
+}
