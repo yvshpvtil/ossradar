@@ -1,0 +1,12 @@
+{
+ "fullName": "Piwqust/BoltTorrent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A fast BitTorrent client for Windows, macOS and Linux. It does what qBittorrent does, in a native window of its own, and your torrents come…",
+ "extractor": "heuristic",
+ "readmeHash": "715b28b3c172",
+ "version": 1,
+ "generatedAt": "2026-12-26T13:22:25.518Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "unrealm-ai/kikonow",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Release tagging details: docs/spec/tagged-multiarch-release.md.",
+ "extractor": "heuristic",
+ "readmeHash": "f31542ddf8ec",
+ "version": 1,
+ "generatedAt": "2026-12-26T13:22:25.524Z"
+}

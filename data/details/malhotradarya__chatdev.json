@@ -1,0 +1,12 @@
+{
+ "fullName": "malhotradarya/chatdev",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A is a solo Python developer who builds internal tools for small clients.",
+ "extractor": "heuristic",
+ "readmeHash": "529f52607577",
+ "version": 1,
+ "generatedAt": "2026-12-26T13:22:25.547Z"
+}
