@@ -1,0 +1,12 @@
+{
+ "fullName": "Erraticer/errasynth",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "ErraSynth by Erraticer is a free, open-source wavetable synthesizer built on a fork of Vital.",
+ "extractor": "heuristic",
+ "readmeHash": "e1614c081a8e",
+ "version": 1,
+ "generatedAt": "2026-12-26T06:07:33.810Z"
+}

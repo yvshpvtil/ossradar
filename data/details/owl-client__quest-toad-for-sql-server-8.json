@@ -1,0 +1,12 @@
+{
+ "fullName": "owl-client/quest-toad-for-sql-server-8",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Quest Toad For SQL Server is a commercial product of Quest Software. Windows and SQL Server are trademarks of Microsoft Corporation.",
+ "extractor": "heuristic",
+ "readmeHash": "03bf40f9b8a0",
+ "version": 1,
+ "generatedAt": "2026-12-26T06:07:33.823Z"
+}

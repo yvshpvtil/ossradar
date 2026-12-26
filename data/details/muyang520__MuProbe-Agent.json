@@ -1,0 +1,12 @@
+{
+ "fullName": "muyang520/MuProbe-Agent",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://muprobe.com/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "在真实的 Android / iOS 移动应用安全审计与协议分析 中，研究者往往需要同时打开投屏工具、Charles / mitmproxy 抓包器、CyberChef 网页、终端 AI CLI 与越狱 SSH 窗口，不仅来回复制报文繁琐，裸连大模型还极易出现 Frida 17…",
+ "extractor": "heuristic",
+ "readmeHash": "07e319972705",
+ "version": 1,
+ "generatedAt": "2026-12-26T06:07:33.819Z"
+}
