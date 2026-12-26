@@ -1,0 +1,12 @@
+{
+ "fullName": "zeeekh35k/lightpanda",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Headless browser written from scratch in Zig — not a Chromium fork",
+ "extractor": "heuristic",
+ "readmeHash": "aa7fc6546964",
+ "version": 1,
+ "generatedAt": "2026-12-26T00:13:10.889Z"
+}

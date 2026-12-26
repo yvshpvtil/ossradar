@@ -1,0 +1,12 @@
+{
+ "fullName": "cscsearching/ai-api-price-calculator",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Claude Code 中转站哪家稳定？ 先看 Claude Opus 5.5 的 23 期可用率实测。12 月 23 日，智流 FluxLane 和 CheapAI 的可用率都是 100%，前者有 48 个样本，后者有 14 个。",
+ "extractor": "heuristic",
+ "readmeHash": "60116556a0e4",
+ "version": 1,
+ "generatedAt": "2026-12-26T00:13:10.685Z"
+}

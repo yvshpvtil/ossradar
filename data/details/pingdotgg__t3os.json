@@ -1,0 +1,16 @@
+{
+ "fullName": "pingdotgg/t3os",
+ "whoItsFor": null,
+ "useCases": [
+  "It erases the disk. t3os cannot bring back your old system or files. Never use the USB stick to update. It erases the PC again.",
+  "It gives agents full control. They can install programs and change every setting. `sudo` needs no password.",
+  "It stays awake, and it restarts by itself after a crash."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "It's not for me either. t3os was built for your agents.",
+ "extractor": "heuristic",
+ "readmeHash": "055c4310ca3c",
+ "version": 1,
+ "generatedAt": "2026-12-26T00:13:10.689Z"
+}

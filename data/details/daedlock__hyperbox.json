@@ -1,0 +1,12 @@
+{
+ "fullName": "daedlock/hyperbox",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://hyperbox.email/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "The flake builds Hyperbox from source with the Qt of nixpkgs. nix profile upgrade hyperbox updates it.",
+ "extractor": "heuristic",
+ "readmeHash": "da0f6f68d489",
+ "version": 1,
+ "generatedAt": "2026-12-26T00:13:10.680Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "GoogleCloudPlatform/knowledge-compiler",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "If you work with AI assistants on complex projects, you have probably hit the same walls: uploading 100-slide decks and PDFs into chat…",
+ "extractor": "heuristic",
+ "readmeHash": "fdd5264520a7",
+ "version": 1,
+ "generatedAt": "2026-12-26T00:13:10.725Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "realMatthewhsu/folkbench-mcp",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add realMatthewhsu/folkbench-mcp",
+ "source": "readme",
+ "readmeSummary": "赞助站点 · 架构与原理 · 实战效果 · 60 秒接入 · 8 个工具 · Agent Skills · 选型指南",
+ "extractor": "heuristic",
+ "readmeHash": "f7fc8999cc21",
+ "version": 1,
+ "generatedAt": "2026-12-26T00:13:10.992Z"
+}
