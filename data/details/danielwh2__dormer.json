@@ -1,0 +1,12 @@
+{
+ "fullName": "danielwh2/dormer",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Dormer lets Mac apps, scripts and AI agents open web pages, click buttons, inspect layouts and take screenshots.",
+ "extractor": "heuristic",
+ "readmeHash": "4a14cba68db7",
+ "version": 1,
+ "generatedAt": "2026-12-26T18:59:14.777Z"
+}

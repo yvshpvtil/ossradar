@@ -1,0 +1,12 @@
+{
+ "fullName": "Elaine-Lynn/GenTV",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "GenTV 是一款免费开源、没有广告的 Android TV / Google TV 电视桌面（Launcher），配套一个 Android 手机 App。",
+ "extractor": "heuristic",
+ "readmeHash": "149195794596",
+ "version": 1,
+ "generatedAt": "2026-12-26T18:59:14.782Z"
+}
