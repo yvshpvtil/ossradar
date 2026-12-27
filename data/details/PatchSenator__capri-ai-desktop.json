@@ -1,0 +1,12 @@
+{
+ "fullName": "PatchSenator/capri-ai-desktop",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Capri AI Desktop turns your Windows 10/11 screen into an interactive cyberpunk workspace.",
+ "extractor": "heuristic",
+ "readmeHash": "3497a4b953fe",
+ "version": 1,
+ "generatedAt": "2026-12-27T10:29:50.077Z"
+}

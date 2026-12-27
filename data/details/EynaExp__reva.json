@@ -1,0 +1,12 @@
+{
+ "fullName": "EynaExp/reva",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/EynaExp/reva/master/install.sh | bash -s -- 8080",
+ "source": "readme",
+ "readmeSummary": "Upload a binary, firmware, package, script or archive. REVA opens it in an isolated sandbox, runs real reverse-engineering tools against it…",
+ "extractor": "heuristic",
+ "readmeHash": "8eff5a160774",
+ "version": 1,
+ "generatedAt": "2026-12-27T10:29:50.037Z"
+}
