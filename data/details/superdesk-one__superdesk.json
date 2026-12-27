@@ -1,0 +1,12 @@
+{
+ "fullName": "superdesk-one/superdesk",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, pre-IPO and crypto: a screener, live charts and 20 market radars in one place.",
+ "extractor": "heuristic",
+ "readmeHash": "4d1f026ccec2",
+ "version": 1,
+ "generatedAt": "2026-12-27T17:28:30.042Z"
+}

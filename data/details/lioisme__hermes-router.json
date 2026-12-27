@@ -1,0 +1,16 @@
+{
+ "fullName": "lioisme/hermes-router",
+ "whoItsFor": null,
+ "useCases": [
+  "5 first-party drivers — anthropic, custom, deepseek, gemini and openai. Four ingress protocol adapters: OpenAI Chat Completions, OpenAI Resp",
+  "Models & routing — platform models route to upstream models across providers with two routing policies (`ordered`, `weighted`); providers ch",
+  "Provider egress — HTTP(S), SOCKS5/SOCKS5H or `vless://` (TCP destinations, RAW/TCP or WebSocket). REALITY needs `sni` and `pbk`; no `pqv`. V"
+ ],
+ "installCommand": "docker run --rm -v hermes-router-data:/data ghcr.io/lioisme/hermes-router:latest migrate",
+ "source": "readme",
+ "readmeSummary": "A self-hosted, OpenAI-compatible multi-provider AI gateway — one Rust binary.",
+ "extractor": "heuristic",
+ "readmeHash": "cb32aa567967",
+ "version": 1,
+ "generatedAt": "2026-12-27T17:28:30.020Z"
+}

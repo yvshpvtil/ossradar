@@ -1,0 +1,12 @@
+{
+ "fullName": "starixs/StarDive",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install --cask starixs/tap/stardive",
+ "source": "readme",
+ "readmeSummary": "两个版本使用同一套公开核心源码，你可以根据「自由配模型 / 免登录」还是「下载即用 / 免折腾密钥」按需选择：",
+ "extractor": "heuristic",
+ "readmeHash": "6720055f5a85",
+ "version": 1,
+ "generatedAt": "2026-12-27T17:28:30.016Z"
+}
