@@ -1,0 +1,12 @@
+{
+ "fullName": "mingzi206-gh/AetherHub",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install \"aetherhub[desktop]\" && aetherhub up",
+ "source": "readme",
+ "readmeSummary": "Run any open-source AI model on free cloud GPUs (up to 192 GB VRAM) or your own GPU — one command, ready for Claude Code, Codex, Cursor…",
+ "extractor": "heuristic",
+ "readmeHash": "1d2f75c05036",
+ "version": 1,
+ "generatedAt": "2026-12-27T02:42:24.695Z"
+}

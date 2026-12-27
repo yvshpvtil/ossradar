@@ -1,0 +1,12 @@
+{
+ "fullName": "cayden970207/nb3-pixel-craft",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add cayden970207/nb3-pixel-craft --skill nb3-pixel-scene-craft",
+ "source": "readme",
+ "readmeSummary": "Formerly nb3-pixel-character-craft. Old links still lead here, and the character skill keeps that name…",
+ "extractor": "heuristic",
+ "readmeHash": "b48e8645842a",
+ "version": 1,
+ "generatedAt": "2026-12-27T02:42:24.469Z"
+}

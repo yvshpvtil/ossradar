@@ -1,0 +1,12 @@
+{
+ "fullName": "Vargascharles87/jetbrains-fleet-1-30",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "They are stored per project in the workspace settings, so reopening the same folder restores the same run targets and terminal state.",
+ "extractor": "heuristic",
+ "readmeHash": "02c37936d7aa",
+ "version": 1,
+ "generatedAt": "2026-12-27T02:42:24.481Z"
+}

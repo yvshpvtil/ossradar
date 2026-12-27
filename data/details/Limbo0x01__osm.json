@@ -1,0 +1,12 @@
+{
+ "fullName": "Limbo0x01/osm",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "osm is an open-source bug bounty agent (bugbounty, pentesting and CTF).",
+ "extractor": "heuristic",
+ "readmeHash": "91e7084bdcdd",
+ "version": 1,
+ "generatedAt": "2026-12-27T02:42:24.688Z"
+}

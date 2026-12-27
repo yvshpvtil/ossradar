@@ -1,0 +1,12 @@
+{
+ "fullName": "Heman10x-NGU/llama.blood",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "LLM inference written from scratch in Blood 0.0.22, on Apple Metal and NVIDIA CUDA",
+ "extractor": "heuristic",
+ "readmeHash": "73588bb72fb6",
+ "version": 1,
+ "generatedAt": "2026-12-27T02:42:24.644Z"
+}

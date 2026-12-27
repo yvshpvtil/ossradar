@@ -1,0 +1,12 @@
+{
+ "fullName": "michaelheina/threejs-cinematic-skill-for-agents",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "Give an AI agent a picture — get back a real-time cinematic scene in three.js.",
+ "extractor": "heuristic",
+ "readmeHash": "538f5addabb4",
+ "version": 1,
+ "generatedAt": "2026-12-27T02:42:24.476Z"
+}
