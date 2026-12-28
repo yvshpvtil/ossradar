@@ -1,0 +1,12 @@
+{
+ "fullName": "erkamyaman/blood-native",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx blood-native doctor",
+ "source": "readme",
+ "readmeSummary": "Blood is a new compiled language by Anomaly. That is the whole point of this project: you write a phone app in their language.",
+ "extractor": "heuristic",
+ "readmeHash": "b725c295cc19",
+ "version": 1,
+ "generatedAt": "2026-12-28T11:46:59.729Z"
+}

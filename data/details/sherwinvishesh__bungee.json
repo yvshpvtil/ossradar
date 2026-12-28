@@ -1,0 +1,12 @@
+{
+ "fullName": "sherwinvishesh/bungee",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx bungee-irci              # opens Bungee, or offers to install it",
+ "source": "readme",
+ "readmeSummary": "The desktop agent you can rewind.",
+ "extractor": "heuristic",
+ "readmeHash": "62393e4aa9c4",
+ "version": 1,
+ "generatedAt": "2026-12-28T11:47:00.031Z"
+}

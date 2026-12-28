@@ -1,0 +1,12 @@
+{
+ "fullName": "yyexee/prompt-injection",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Scan AI agent skills and prompts for prompt-injection holes",
+ "extractor": "heuristic",
+ "readmeHash": "4420be68a4ab",
+ "version": 1,
+ "generatedAt": "2026-12-28T11:47:00.137Z"
+}

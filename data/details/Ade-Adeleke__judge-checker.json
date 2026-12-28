@@ -1,0 +1,12 @@
+{
+ "fullName": "Ade-Adeleke/judge-checker",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install judge-checker",
+ "source": "readme",
+ "readmeSummary": "Check whether your LLM judge can be trusted, and correct the scores it produces.",
+ "extractor": "heuristic",
+ "readmeHash": "96915bf1f14a",
+ "version": 1,
+ "generatedAt": "2026-12-28T11:46:59.720Z"
+}
