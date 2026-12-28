@@ -1,0 +1,12 @@
+{
+ "fullName": "Mukicheung/SymHost",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A local-first personal AI compute system synced across every screen — live agent session handoff across a 3-pane web workbench, multi-host…",
+ "extractor": "heuristic",
+ "readmeHash": "9427d24bcab2",
+ "version": 1,
+ "generatedAt": "2026-12-28T02:57:06.553Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "bpx03/QEngine",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run --rm --gpus all ubuntu nvidia-smi",
+ "source": "readme",
+ "readmeSummary": "Quick start · Supported models · Configuration · Usage examples · Documentation · Buy me a coffee",
+ "extractor": "heuristic",
+ "readmeHash": "7a2919fa4b32",
+ "version": 1,
+ "generatedAt": "2026-12-28T02:57:06.989Z"
+}

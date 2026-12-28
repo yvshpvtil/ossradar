@@ -1,0 +1,16 @@
+{
+ "fullName": "oy-ai/konyok",
+ "whoItsFor": null,
+ "useCases": [
+  "OpenAI-compatible server with chat, completions, embeddings, streaming and JSON schema.",
+  "Many requests at once, with a prompt cache.",
+  "MTP drafts, on by default on Metal when the model has them."
+ ],
+ "installCommand": "curl -fsSL https://oy-ai.dev/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "English · Русский · 简体中文 · Español · Français · Deutsch · Čeština",
+ "extractor": "heuristic",
+ "readmeHash": "8cd2b4360b74",
+ "version": 1,
+ "generatedAt": "2026-12-28T02:57:06.539Z"
+}

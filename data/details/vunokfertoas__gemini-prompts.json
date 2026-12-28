@@ -1,0 +1,12 @@
+{
+ "fullName": "vunokfertoas/gemini-prompts",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Prompt and skill pack for Gemini video and code generation",
+ "extractor": "heuristic",
+ "readmeHash": "2371d3216d2d",
+ "version": 1,
+ "generatedAt": "2026-12-28T02:57:06.835Z"
+}

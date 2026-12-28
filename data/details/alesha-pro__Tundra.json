@@ -1,0 +1,12 @@
+{
+ "fullName": "alesha-pro/Tundra",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Run fast local models on the NVIDIA Ampere GPUs you already own, on Linux and Windows.",
+ "extractor": "heuristic",
+ "readmeHash": "cd67b58adadc",
+ "version": 1,
+ "generatedAt": "2026-12-28T02:57:06.742Z"
+}

@@ -1,0 +1,16 @@
+{
+ "fullName": "crafter-station/Muelle",
+ "whoItsFor": null,
+ "useCases": [
+  "Glass-style dock with smooth, cursor-based icon magnification.",
+  "Choose the dock's screen edge in Settings → Dock → *Position on screen*: left, bottom, or right. Bottom is the default.",
+  "In Settings → Dock → *Apps shown*, show all displays' running apps or only this display's. Pinned apps stay available on every Dock."
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Muelle replaces the Windows taskbar with a customizable dock and an optional macOS-style menu bar.",
+ "extractor": "heuristic",
+ "readmeHash": "7997bf46f7d0",
+ "version": 1,
+ "generatedAt": "2026-12-28T02:57:06.546Z"
+}

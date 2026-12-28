@@ -1,0 +1,12 @@
+{
+ "fullName": "binkljinokef/codex-prompts",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets",
+ "extractor": "heuristic",
+ "readmeHash": "0254da15e694",
+ "version": 1,
+ "generatedAt": "2026-12-28T02:57:06.542Z"
+}
