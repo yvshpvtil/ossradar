@@ -1,0 +1,12 @@
+{
+ "fullName": "farrashaykar/not-just-x",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin Chinese.",
+ "extractor": "heuristic",
+ "readmeHash": "fc2ec6b69bdf",
+ "version": 1,
+ "generatedAt": "2026-12-28T22:39:29.764Z"
+}

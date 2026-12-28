@@ -1,0 +1,12 @@
+{
+ "fullName": "hongfaqiu/rokbot",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx rokbot                                               # Interactive full-screen TUI",
+ "source": "readme",
+ "readmeSummary": "RokBot isn't another thin chat wrapper. It's a cleanroom, self-hosted multi-bot AI operating system built from the ground up.",
+ "extractor": "heuristic",
+ "readmeHash": "e41b5f74c3b3",
+ "version": 1,
+ "generatedAt": "2026-12-28T22:39:29.770Z"
+}

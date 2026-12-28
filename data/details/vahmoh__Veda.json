@@ -1,0 +1,12 @@
+{
+ "fullName": "vahmoh/Veda",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An operating system written in Rust, with an agent built into the system: use it as a desktop, or hand it the screen.",
+ "extractor": "heuristic",
+ "readmeHash": "e99e0e9733e7",
+ "version": 1,
+ "generatedAt": "2026-12-28T22:39:29.802Z"
+}
