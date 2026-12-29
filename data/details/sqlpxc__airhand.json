@@ -1,0 +1,16 @@
+{
+ "fullName": "sqlpxc/airhand",
+ "whoItsFor": null,
+ "useCases": [
+  "Windows system service: the lock screen, the sign-in screen and UAC prompts can be seen and controlled, and the computer can be reached afte",
+  "Works with the monitor off (Windows): when the host's monitor is switched off (or there's none), a virtual display fills in automatically; w",
+  "Smooth on a Mac's Wi-Fi (macOS): AirDrop's Wi-Fi peer-to-peer link (AWDL) keeps borrowing a Mac's wireless card, which makes remote control "
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Airhand is a high-performance, low-latency remote desktop: the screen is encoded on the GPU (AV1 / HEVC / H.264) at up to 120 fps and sent…",
+ "extractor": "heuristic",
+ "readmeHash": "27c71a20b990",
+ "version": 1,
+ "generatedAt": "2026-12-29T13:41:30.344Z"
+}

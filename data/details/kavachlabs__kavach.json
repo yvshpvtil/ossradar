@@ -1,0 +1,12 @@
+{
+ "fullName": "kavachlabs/kavach",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Your patch fixed the crash. What happens on the next transfer?",
+ "extractor": "heuristic",
+ "readmeHash": "7dc1bcae14be",
+ "version": 1,
+ "generatedAt": "2026-12-29T13:41:30.576Z"
+}

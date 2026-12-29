@@ -1,0 +1,12 @@
+{
+ "fullName": "abedelez/assemblium",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/abedelez/assemblium/main/scripts/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "A real, working modern web &amp; AI-agent browser authored 100% directly in pure x86-64 NASM assembly — < 1 MB static binary, zero libc…",
+ "extractor": "heuristic",
+ "readmeHash": "f3a733bc0cd5",
+ "version": 1,
+ "generatedAt": "2026-12-29T13:41:30.336Z"
+}
