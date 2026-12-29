@@ -48,6 +48,7 @@
   "anomalyco/browse": "2026-12-26",
   "anomalyco/isocast": "2026-12-26",
   "anomalyco/strobe": "2026-12-26",
+  "anomalyco/tear": "2026-12-29",
   "anthropics/commerce-agents": "2026-12-23",
   "anthropics/oss-scanner": "2026-12-23",
   "anujasid/blender-ai-mcp-addon": "2026-12-05",
@@ -234,6 +235,7 @@
   "floxaep1/manus--ai": "2026-11-13",
   "flufy3d/tritfabric": "2026-12-23",
   "frigadehq/hob": "2026-12-23",
+  "frigadehq/wainscot": "2026-12-29",
   "frostfromquasar89091/ai--manus": "2026-11-13",
   "future-agi/trajectdb": "2026-12-23",
   "galihteixeira/langchain": "2026-12-23",
@@ -406,6 +408,7 @@
   "microsoft/semantic-kernel": "2026-12-24",
   "microsoft/skill-recorder": "2026-12-24",
   "microsoft/skillopt": "2026-12-29",
+  "microsoft/tokeneconomizer": "2026-12-29",
   "mikehasa/agentacct": "2026-11-16",
   "milvus-io/milvus": "2026-12-24",
   "minglink/antigravity-jailbreak": "2026-12-29",
@@ -687,6 +690,7 @@
   "zeekk0/opensakura": "2026-12-06",
   "zephyr4123/speakmore": "2026-12-07",
   "zichuanlan/agent-purge": "2026-12-23",
+  "zichuanlan/freebie-radar": "2026-12-29",
   "zju-real/ageval": "2026-11-25",
   "zju-real/polaris": "2026-11-25",
   "zleap-ai/sag": "2026-12-17",
@@ -697,7 +701,9 @@
   "zseven-w/dsh-crew": "2026-12-17",
   "zseven-w/dsh-ios": "2026-12-17",
   "zseven-w/dsh-noema": "2026-12-17",
-  "zseven-w/rish-app": "2026-12-17"
+  "zseven-w/rish-app": "2026-12-17",
+  "zuhairhalawa/cifirstaid": "2026-12-29",
+  "zuhairhalawa/readmeproof": "2026-12-29"
  },
  "moved": {
   "0sec-labs/0": "0sec-labs/0security",
@@ -766,6 +772,7 @@
   "yyexee/nasdaq": "yyexee/dsh-go",
   "yzsind/mydb": "yzsind/wodenbase",
   "zeeekh35k/nvidia-stock": "zeeekh35k/firecrawl",
-  "zeeekh35k/skills": "zeeekh35k/firecrawl"
+  "zeeekh35k/skills": "zeeekh35k/firecrawl",
+  "zichuanlan/freebie-radar": "ZiChuanLan/Resource-radar"
  }
 }

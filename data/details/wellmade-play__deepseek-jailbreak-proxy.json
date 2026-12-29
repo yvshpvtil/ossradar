@@ -1,0 +1,12 @@
+{
+ "fullName": "wellmade-play/deepseek-jailbreak-proxy",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An API-proxy-style pipeline for jailbreaking DeepSeek V4.1 Flash 1214! Verified against DeepSeek V4.1 Flash 1214 Ultra-fast…",
+ "extractor": "heuristic",
+ "readmeHash": "5ad1bd4bbc65",
+ "version": 1,
+ "generatedAt": "2026-12-29T21:19:34.865Z"
+}

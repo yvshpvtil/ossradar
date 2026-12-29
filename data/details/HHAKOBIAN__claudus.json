@@ -1,0 +1,16 @@
+{
+ "fullName": "HHAKOBIAN/claudus",
+ "whoItsFor": null,
+ "useCases": [
+  "Every step while it happens: what Claude reads, edits and runs, what its commands print, and how far it is with its tasks.",
+  "A progress bar for each task that is running, with the count (\"3 of 7 branches\"), the time it took so far and the current step. One line abo",
+  "The eye button chooses how much you see: only final answers, short steps or everything, with or without reasoning."
+ ],
+ "installCommand": "npm install",
+ "source": "readme",
+ "readmeSummary": "A desktop editor for Claude Code. See what Claude Code does, and work faster with it: follow each step, agent and subagent…",
+ "extractor": "heuristic",
+ "readmeHash": "d26f744d3dfb",
+ "version": 1,
+ "generatedAt": "2026-12-29T21:19:34.660Z"
+}

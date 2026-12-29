@@ -1,0 +1,12 @@
+{
+ "fullName": "iprotsiuk/garage",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A free, community-built place to get answers and look after your own car. The goal is one 3D library for every car, open to everyone.",
+ "extractor": "heuristic",
+ "readmeHash": "bc2eb553c604",
+ "version": 1,
+ "generatedAt": "2026-12-29T21:19:34.881Z"
+}

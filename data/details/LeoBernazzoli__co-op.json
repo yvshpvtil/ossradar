@@ -1,0 +1,12 @@
+{
+ "fullName": "LeoBernazzoli/co-op",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install && node scripts/demo.mjs",
+ "source": "readme",
+ "readmeSummary": "Your coding agent cannot see what your teammate's agent is doing. Both change the same line, both finish, and git stops when you merge.",
+ "extractor": "heuristic",
+ "readmeHash": "420cc132be64",
+ "version": 1,
+ "generatedAt": "2026-12-29T21:19:34.862Z"
+}

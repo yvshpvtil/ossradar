@@ -1,0 +1,12 @@
+{
+ "fullName": "ZiChuanLan/Resource-radar",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d --name radar --restart unless-stopped \\",
+ "source": "readme",
+ "readmeSummary": "资源雷达 是一款开箱即用的多兴趣信息聚合与精准推送工作台。它从开发者社区、游戏平台、软件限免站、GitHub、Reddit、Bluesky、Telegram 与自定义 RSS 采集内容，按 「规则初筛与统一屏蔽 → AI 语义定级 → 分频道目录 → 多路由精准推送」…",
+ "extractor": "heuristic",
+ "readmeHash": "a73be8110f9a",
+ "version": 1,
+ "generatedAt": "2026-12-29T21:19:34.666Z"
+}

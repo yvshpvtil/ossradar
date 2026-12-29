@@ -1,0 +1,12 @@
+{
+ "fullName": "yassinsolim/caldera",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A single-binary, zero-dependency AMD ROCm/HIP inference engine and OpenAI-compatible server for large language models, built for AMD Radeon…",
+ "extractor": "heuristic",
+ "readmeHash": "134ff75eb192",
+ "version": 1,
+ "generatedAt": "2026-12-29T21:19:34.877Z"
+}

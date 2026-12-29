@@ -1,0 +1,12 @@
+{
+ "fullName": "every-app/openhawk",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g everyapp",
+ "source": "readme",
+ "readmeSummary": "At 5 million events a month, OpenHawk costs over 40x less than PostHog Cloud.",
+ "extractor": "heuristic",
+ "readmeHash": "08ab0497704c",
+ "version": 1,
+ "generatedAt": "2026-12-29T21:19:34.669Z"
+}
