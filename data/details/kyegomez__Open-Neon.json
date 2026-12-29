@@ -1,0 +1,12 @@
+{
+ "fullName": "kyegomez/Open-Neon",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "uv pip install open-neon",
+ "source": "readme",
+ "readmeSummary": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse…",
+ "extractor": "heuristic",
+ "readmeHash": "03927e4c19ce",
+ "version": 1,
+ "generatedAt": "2026-12-29T04:44:06.328Z"
+}

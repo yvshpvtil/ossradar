@@ -1,0 +1,12 @@
+{
+ "fullName": "Lingfei-Li/Codemon",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install --cask lingfei-li/tap/codemon",
+ "source": "readme",
+ "readmeSummary": "Install on macOS 14 or later with Homebrew, or open the latest DMG and drag Codemon into Applications.",
+ "extractor": "heuristic",
+ "readmeHash": "ba5cdd00dfff",
+ "version": 1,
+ "generatedAt": "2026-12-29T04:44:06.140Z"
+}

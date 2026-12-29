@@ -1,0 +1,12 @@
+{
+ "fullName": "corpdock-ai/tencent-fde-tccp-prep",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run -d \\",
+ "source": "readme",
+ "readmeSummary": "专为「腾讯云人工智能前沿部署工程师（FDE · TCCP 认证）」打造的开源备考平台 615 道开源练习题 · 10 套模拟卷 · 15 题新版专项 · Docker 一键部署",
+ "extractor": "heuristic",
+ "readmeHash": "e09ad429e227",
+ "version": 1,
+ "generatedAt": "2026-12-29T04:44:06.205Z"
+}

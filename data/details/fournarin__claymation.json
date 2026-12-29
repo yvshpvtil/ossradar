@@ -1,0 +1,12 @@
+{
+ "fullName": "fournarin/claymation",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add fournarin/claymation",
+ "source": "readme",
+ "readmeSummary": "See them all, or send yours.",
+ "extractor": "heuristic",
+ "readmeHash": "e77f4d7859d8",
+ "version": 1,
+ "generatedAt": "2026-12-29T04:44:06.122Z"
+}
