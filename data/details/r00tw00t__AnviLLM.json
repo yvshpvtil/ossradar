@@ -1,0 +1,12 @@
+{
+ "fullName": "r00tw00t/AnviLLM",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A private AI chat app for Windows (and Linux, as a test version) that runs locally on your PC.",
+ "extractor": "heuristic",
+ "readmeHash": "2fc77ca06c06",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:54.936Z"
+}

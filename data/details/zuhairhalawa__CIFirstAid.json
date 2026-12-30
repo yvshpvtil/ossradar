@@ -1,0 +1,12 @@
+{
+ "fullName": "zuhairhalawa/CIFirstAid",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g @zuhairhalawa/ci-first-aid",
+ "source": "readme",
+ "readmeSummary": "Evidence-first diagnosis of failed GitHub Actions runs. Point it at a huge log (or a run ID) and get the most likely root cause, the exact…",
+ "extractor": "heuristic",
+ "readmeHash": "498689079c1d",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:54.729Z"
+}

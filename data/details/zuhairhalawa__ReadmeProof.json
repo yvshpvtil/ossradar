@@ -1,0 +1,12 @@
+{
+ "fullName": "zuhairhalawa/ReadmeProof",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g @zuhairhalawa/readmeproof",
+ "source": "readme",
+ "readmeSummary": "Check whether the instructions in your README actually work.",
+ "extractor": "heuristic",
+ "readmeHash": "c7cebc5664c5",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:54.723Z"
+}

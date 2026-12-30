@@ -1,0 +1,12 @@
+{
+ "fullName": "fastestdevalive/qotion",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run --rm --user \"$(id -u):$(id -g)\" -v \"$PWD:/config\" \"$(grep -o 'ghcr.io/[^ ]*' compose.yaml)\" \\",
+ "source": "readme",
+ "readmeSummary": "The open-source, self-hosted Notion alternative that your AI agents can use too.",
+ "extractor": "heuristic",
+ "readmeHash": "64ca94749302",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:54.916Z"
+}

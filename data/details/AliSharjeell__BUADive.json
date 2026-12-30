@@ -1,0 +1,12 @@
+{
+ "fullName": "AliSharjeell/BUADive",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install --prefix \"$HOME/.buadive/freebuff\" --ignore-scripts --no-audit --no-fund @codebuff/sdk@0.10.7",
+ "source": "readme",
+ "readmeSummary": "A Ultra Fast Computer Use Agent for Windows, macOS and Linux, built in Rust.",
+ "extractor": "heuristic",
+ "readmeHash": "e4ffbcbfc431",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:54.708Z"
+}

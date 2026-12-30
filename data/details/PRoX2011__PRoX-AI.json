@@ -1,0 +1,12 @@
+{
+ "fullName": "PRoX2011/PRoX-AI",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "Minimal PyTorch training and inference codebase for small LLMs trained from scratch on a single consumer GPU (8 GB+ VRAM).",
+ "extractor": "heuristic",
+ "readmeHash": "f8394e043ec8",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:55.183Z"
+}

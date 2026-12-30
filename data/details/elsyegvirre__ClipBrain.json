@@ -1,0 +1,12 @@
+{
+ "fullName": "elsyegvirre/ClipBrain",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Smart clipboard history & instant offline AI text actions. Press Ctrl + Shift + V to search everything you've copied, strip formatting…",
+ "extractor": "heuristic",
+ "readmeHash": "09cd4ac0faca",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:54.714Z"
+}

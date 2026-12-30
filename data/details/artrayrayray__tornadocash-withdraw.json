@@ -1,0 +1,12 @@
+{
+ "fullName": "artrayrayray/tornadocash-withdraw",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "twithdraw is a Rust CLI for withdrawing from Tornado Cash Classic pools on Ethereum Mainnet, Optimism, BNB Smart Chain, Polygon…",
+ "extractor": "heuristic",
+ "readmeHash": "d6026d2974a3",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:54.881Z"
+}

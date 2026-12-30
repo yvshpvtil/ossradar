@@ -1,0 +1,12 @@
+{
+ "fullName": "G-man3207/Hemoglobin",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "A browser that you can share with your agent, written from scratch in Blood. The command is hemo.",
+ "extractor": "heuristic",
+ "readmeHash": "e905ee498146",
+ "version": 1,
+ "generatedAt": "2026-12-30T02:00:55.050Z"
+}
