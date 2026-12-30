@@ -1,0 +1,12 @@
+{
+ "fullName": "sequester0/kestrel",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Kestrel compiles to a single native binary with GPU-accelerated rendering (gpui), with no Electron, Chromium, or JVM runtime.",
+ "extractor": "heuristic",
+ "readmeHash": "e6c1e7085064",
+ "version": 1,
+ "generatedAt": "2026-12-30T23:45:38.910Z"
+}

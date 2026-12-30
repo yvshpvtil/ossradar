@@ -1,0 +1,12 @@
+{
+ "fullName": "bikinmotion/bloodmotion",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://github.com/bikinmotion/bloodmotion/releases/latest/download/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Render HTML, CSS, SVG, canvas, WebGL and GSAP animations to MP4, WebM, MOV or GIF from the command line.",
+ "extractor": "heuristic",
+ "readmeHash": "76fcc474b09a",
+ "version": 1,
+ "generatedAt": "2026-12-30T23:45:38.907Z"
+}

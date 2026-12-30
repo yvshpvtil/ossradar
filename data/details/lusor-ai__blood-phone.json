@@ -1,0 +1,12 @@
+{
+ "fullName": "lusor-ai/blood-phone",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://raw.githubusercontent.com/lusor-ai/blood-phone/main/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Deutsch English Español Français Português",
+ "extractor": "heuristic",
+ "readmeHash": "6547b4d6b306",
+ "version": 1,
+ "generatedAt": "2026-12-30T23:45:38.881Z"
+}

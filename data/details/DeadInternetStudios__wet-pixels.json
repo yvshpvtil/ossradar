@@ -1,0 +1,12 @@
+{
+ "fullName": "DeadInternetStudios/wet-pixels",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "At the parry, the fight freezes and the camera turns to show the stage in profile. Watch the red light cross the fox’s mask.",
+ "extractor": "heuristic",
+ "readmeHash": "dba899be1b05",
+ "version": 1,
+ "generatedAt": "2026-12-30T23:45:38.863Z"
+}
