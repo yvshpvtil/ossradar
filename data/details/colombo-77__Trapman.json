@@ -1,0 +1,12 @@
+{
+ "fullName": "colombo-77/Trapman",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "An endless honeypot maze for AI attack agents such as ARTEX. Technically it is a deterministic…",
+ "extractor": "heuristic",
+ "readmeHash": "944d9a9ea6b9",
+ "version": 1,
+ "generatedAt": "2026-12-30T17:46:47.746Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "lusor-ai/phone-cli",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g phone-cli",
+ "source": "readme",
+ "readmeSummary": "Let your agent control any phone.",
+ "extractor": "heuristic",
+ "readmeHash": "f91a49db691c",
+ "version": 1,
+ "generatedAt": "2026-12-30T17:46:47.774Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "MakeSomeFakeNews/lemon-ecom",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "柠檬跨境ERP（Lemon Ecom ERP）是一套开源、可私有化部署的跨境电商 ERP。 从选品开发、1688 采购、头程发货、刊登定价，到多平台订单处理、FBA 与海外仓、广告、售后、平台结算和利润核算，跨境卖家每天要做的事在一套系统里完成。",
+ "extractor": "heuristic",
+ "readmeHash": "5b3305678908",
+ "version": 1,
+ "generatedAt": "2026-12-30T17:46:48.027Z"
+}

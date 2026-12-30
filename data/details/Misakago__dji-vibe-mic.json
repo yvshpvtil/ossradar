@@ -1,0 +1,12 @@
+{
+ "fullName": "Misakago/dji-vibe-mic",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "brew install --cask misakago/tap/dji-vibe-mic",
+ "source": "readme",
+ "readmeSummary": "One button. Three actions. Any app. Dictate, send and undo with the pairing button on your DJI Mic.",
+ "extractor": "heuristic",
+ "readmeHash": "1fe6e844c38c",
+ "version": 1,
+ "generatedAt": "2026-12-30T17:46:47.764Z"
+}
