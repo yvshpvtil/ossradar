@@ -1,0 +1,12 @@
+{
+ "fullName": "RezAIT00/agent-demos",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Fixed prompts for coding agents, and what different models built from them.",
+ "extractor": "heuristic",
+ "readmeHash": "f0268589ec66",
+ "version": 1,
+ "generatedAt": "2026-12-30T09:30:28.743Z"
+}

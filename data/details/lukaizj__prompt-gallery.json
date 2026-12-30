@@ -1,0 +1,12 @@
+{
+ "fullName": "lukaizj/prompt-gallery",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "除在线浏览外，仓库内的结构化数据均已按需拆好且单文件控制在 25 MB 以内，可直接取用：",
+ "extractor": "heuristic",
+ "readmeHash": "e70316da3ff7",
+ "version": 1,
+ "generatedAt": "2026-12-30T09:30:28.491Z"
+}

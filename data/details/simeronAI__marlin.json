@@ -1,0 +1,12 @@
+{
+ "fullName": "simeronAI/marlin",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -e .",
+ "source": "readme",
+ "readmeSummary": "Marlin (marlin-kv) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin…",
+ "extractor": "heuristic",
+ "readmeHash": "64998ed65a0b",
+ "version": 1,
+ "generatedAt": "2026-12-30T09:30:28.494Z"
+}

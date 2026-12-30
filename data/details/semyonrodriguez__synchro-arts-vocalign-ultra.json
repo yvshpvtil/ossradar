@@ -1,0 +1,12 @@
+{
+ "fullName": "semyonrodriguez/synchro-arts-vocalign-ultra",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Yes. Add multiple dub layers to the alignment window and Ultra matches each one to the same guide track.",
+ "extractor": "heuristic",
+ "readmeHash": "49adcb638360",
+ "version": 1,
+ "generatedAt": "2026-12-30T09:30:28.715Z"
+}

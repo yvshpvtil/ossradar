@@ -1,0 +1,12 @@
+{
+ "fullName": "martinezmarta25/jetbrains-rustrover-2024-3",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "RustRover is a JetBrains product. JetBrains, RustRover, and related marks are trademarks of JetBrains s.r.o.",
+ "extractor": "heuristic",
+ "readmeHash": "6a5b17811a56",
+ "version": 1,
+ "generatedAt": "2026-12-30T09:30:28.727Z"
+}

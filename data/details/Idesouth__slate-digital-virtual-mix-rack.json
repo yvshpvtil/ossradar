@@ -1,0 +1,12 @@
+{
+ "fullName": "Idesouth/slate-digital-virtual-mix-rack",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Load VMR as an insert and start building a vocal chain.",
+ "extractor": "heuristic",
+ "readmeHash": "71319659f1a5",
+ "version": 1,
+ "generatedAt": "2026-12-30T09:30:28.714Z"
+}

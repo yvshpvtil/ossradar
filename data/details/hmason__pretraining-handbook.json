@@ -1,0 +1,12 @@
+{
+ "fullName": "hmason/pretraining-handbook",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "I've been having a lot of fun training LLMs from scratch with various architectures for specific tasks.",
+ "extractor": "heuristic",
+ "readmeHash": "b4f4e5135a9e",
+ "version": 1,
+ "generatedAt": "2026-12-30T09:30:28.497Z"
+}
