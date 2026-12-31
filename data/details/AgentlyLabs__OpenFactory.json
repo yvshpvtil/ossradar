@@ -1,0 +1,12 @@
+{
+ "fullName": "AgentlyLabs/OpenFactory",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npm install -g @agentlylabs/openfactory   # once",
+ "source": "readme",
+ "readmeSummary": "It finds the AI tools you have. One is missing? Press Enter, and its maker's own installer runs.",
+ "extractor": "heuristic",
+ "readmeHash": "c1f1c03bceac",
+ "version": 1,
+ "generatedAt": "2026-12-31T06:41:14.657Z"
+}

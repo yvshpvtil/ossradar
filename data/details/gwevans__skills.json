@@ -1,0 +1,12 @@
+{
+ "fullName": "gwevans/skills",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add gwevans/skills --skill deslop-ui",
+ "source": "readme",
+ "readmeSummary": "Rules that remove AI slop from UI: less text, fewer borders, better layout.",
+ "extractor": "heuristic",
+ "readmeHash": "e6231288d2bd",
+ "version": 1,
+ "generatedAt": "2026-12-31T06:41:14.906Z"
+}

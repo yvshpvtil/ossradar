@@ -1,0 +1,12 @@
+{
+ "fullName": "directed-games/charbaby",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "charbaby turns a set of reference photos into a rigged, textured, realistic 3D character.",
+ "extractor": "heuristic",
+ "readmeHash": "831ec332eae5",
+ "version": 1,
+ "generatedAt": "2026-12-31T06:41:14.857Z"
+}

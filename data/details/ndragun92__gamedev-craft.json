@@ -1,0 +1,12 @@
+{
+ "fullName": "ndragun92/gamedev-craft",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "When a playtester says “something feels off,” GameDev Craft helps Codex and Claude Code pinpoint the problem, suggest a fix, and show you…",
+ "extractor": "heuristic",
+ "readmeHash": "f1ea177790a8",
+ "version": 1,
+ "generatedAt": "2026-12-31T06:41:14.851Z"
+}
