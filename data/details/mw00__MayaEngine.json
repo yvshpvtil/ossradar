@@ -1,0 +1,12 @@
+{
+ "fullName": "mw00/MayaEngine",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Models this size usually need a datacenter. Maya runs six of them on the hardware you already have: GLM-5.3-Flash, DeepSeek-V4.1-Flash-1214…",
+ "extractor": "heuristic",
+ "readmeHash": "ecc1cf1006f0",
+ "version": 1,
+ "generatedAt": "2026-12-31T21:58:07.702Z"
+}
