@@ -1,0 +1,12 @@
+{
+ "fullName": "alex09x/rust-intelligence",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://rust-intelligence.com/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "ridx records definitions, references and types once, during cargo check, into a binary index, and reads that index straight from disk.",
+ "extractor": "heuristic",
+ "readmeHash": "0e86b690ab47",
+ "version": 1,
+ "generatedAt": "2026-12-31T15:26:07.797Z"
+}

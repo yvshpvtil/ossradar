@@ -1,0 +1,12 @@
+{
+ "fullName": "Bestbow35/rackward",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run --rm -p 8080:8080 ghcr.io/bestbow35/rackward:latest --demo -listen :8080",
+ "source": "readme",
+ "readmeSummary": "Rackward finds what's in your homelab and draws how it's cabled, down to the port on the switch.",
+ "extractor": "heuristic",
+ "readmeHash": "1c8547096254",
+ "version": 1,
+ "generatedAt": "2026-12-31T15:26:07.992Z"
+}

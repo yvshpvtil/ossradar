@@ -1,0 +1,12 @@
+{
+ "fullName": "sunmodza/picgrep",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://sunmodza.github.io/picgrep/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Count objects · Check spatial layout · Match OCR text · Filter exclusions · Find duplicates · Search with CLIP 100% local · Offline-ready ·…",
+ "extractor": "heuristic",
+ "readmeHash": "b249da7aa4c4",
+ "version": 1,
+ "generatedAt": "2026-12-31T15:26:07.767Z"
+}

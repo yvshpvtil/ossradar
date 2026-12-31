@@ -1,0 +1,12 @@
+{
+ "fullName": "Hajimi0721owo/HachiMic",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "把这段话发给能在本机运行命令的 Agent。直接用网页配音无需 AI 账号或 API Key。",
+ "extractor": "heuristic",
+ "readmeHash": "e72fc7f2f27e",
+ "version": 1,
+ "generatedAt": "2026-12-31T15:26:08.053Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "yyexee/zidonghua-shentou",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pipx install ptai",
+ "source": "readme",
+ "readmeSummary": "每个发现都可复现：agents · engine · playbooks · mcpserver · cli · benchmarks",
+ "extractor": "heuristic",
+ "readmeHash": "cd6202593d0e",
+ "version": 1,
+ "generatedAt": "2026-12-31T15:26:07.996Z"
+}
