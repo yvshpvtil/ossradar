@@ -1,0 +1,12 @@
+{
+ "fullName": "liuguowei4/LocalDoc",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "docker run --rm -p 127.0.0.1:3000:80 localdoc:local",
+ "source": "readme",
+ "readmeSummary": "v1.7.2 · 智能脱敏增强版 发票上的国际银行账号（IBAN）大小写混排也能识别。想保留收款账号、只遮联系电话？勾选「手机号码」，取消「银行卡号」，再逐页检查预览。查看示例",
+ "extractor": "heuristic",
+ "readmeHash": "ad7df737346a",
+ "version": 1,
+ "generatedAt": "2027-01-01T18:59:10.056Z"
+}

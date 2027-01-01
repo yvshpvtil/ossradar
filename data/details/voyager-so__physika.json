@@ -1,0 +1,12 @@
+{
+ "fullName": "voyager-so/physika",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Select the object, keep its modifiers and bake. Physika reads the settings you already have and plays the result back in Blender.",
+ "extractor": "heuristic",
+ "readmeHash": "4471354c1d63",
+ "version": 1,
+ "generatedAt": "2027-01-01T18:59:10.045Z"
+}

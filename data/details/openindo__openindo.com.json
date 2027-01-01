@@ -1,0 +1,12 @@
+{
+ "fullName": "openindo/openindo.com",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx github:openindo/openindo.com check myproject",
+ "source": "readme",
+ "readmeSummary": "OpenIndo is an open-source, AI-agent and sandbox-native developer infrastructure and community registry for Indonesia…",
+ "extractor": "heuristic",
+ "readmeHash": "fa2642d7834b",
+ "version": 1,
+ "generatedAt": "2027-01-01T18:59:10.051Z"
+}

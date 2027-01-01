@@ -1,0 +1,12 @@
+{
+ "fullName": "GitHubDaily/GitHubDaily",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "多年以前，我曾看到 GitHub 开源项目作者、全栈工程师 TJ Holowaychunk 说过这么一句话：",
+ "extractor": "heuristic",
+ "readmeHash": "28dc9cbb6151",
+ "version": 1,
+ "generatedAt": "2027-01-01T18:59:10.085Z"
+}
