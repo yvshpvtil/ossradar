@@ -1,0 +1,12 @@
+{
+ "fullName": "benjilx/cli-kit",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx github:benjilx/cli-kit bones",
+ "source": "readme",
+ "readmeSummary": "300+ UI and UX assets for the terminal: agent states, progress bars, spinners, loaders, visual effects, minigames, and more.",
+ "extractor": "heuristic",
+ "readmeHash": "b283312b987b",
+ "version": 1,
+ "generatedAt": "2027-01-01T02:51:35.255Z"
+}

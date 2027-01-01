@@ -1,0 +1,12 @@
+{
+ "fullName": "Mukicheung/Cue",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://cue.mukicheung.com/install.sh | bash",
+ "source": "readme",
+ "readmeSummary": "想看电影？Cue 一下就好 —— 在豆瓣点一下「想看」，或按一下 iPhone 侧键，自动把 4K UHD / 杜比视界蓝光原盘收进你的私人影院海报墙。",
+ "extractor": "heuristic",
+ "readmeHash": "b8268b444792",
+ "version": 1,
+ "generatedAt": "2027-01-01T02:51:35.110Z"
+}

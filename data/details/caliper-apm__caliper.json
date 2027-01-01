@@ -1,0 +1,12 @@
+{
+ "fullName": "caliper-apm/caliper",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Open-source mobile APM for real user monitoring and performance diagnostics.",
+ "extractor": "heuristic",
+ "readmeHash": "e98453b8db5e",
+ "version": 1,
+ "generatedAt": "2027-01-01T02:51:35.095Z"
+}
