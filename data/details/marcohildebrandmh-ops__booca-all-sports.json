@@ -1,0 +1,12 @@
+{
+ "fullName": "marcohildebrandmh-ops/booca-all-sports",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r studio/requirements.txt",
+ "source": "readme",
+ "readmeSummary": "A free 3D compendium of human movement. One muscle figure, as a man or a woman, 414 sports, 1,928 motions.",
+ "extractor": "heuristic",
+ "readmeHash": "545c7278e6dc",
+ "version": 1,
+ "generatedAt": "2027-01-01T11:20:15.148Z"
+}

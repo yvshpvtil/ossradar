@@ -1,0 +1,12 @@
+{
+ "fullName": "AmaLS367/AmaFloat",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install amafloat",
+ "source": "readme",
+ "readmeSummary": "AmaFloat is a lossless compression codec and multi-backend inference runtime for BF16 LLMs and diffusion models written in pure Rust, CUDA…",
+ "extractor": "heuristic",
+ "readmeHash": "2a9d8548baaa",
+ "version": 1,
+ "generatedAt": "2027-01-01T11:20:15.344Z"
+}

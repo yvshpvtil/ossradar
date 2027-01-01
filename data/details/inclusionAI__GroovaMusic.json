@@ -1,0 +1,12 @@
+{
+ "fullName": "inclusionAI/GroovaMusic",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "pip install -r requirements.txt",
+ "source": "readme",
+ "readmeSummary": "GroovaMusic is an end-to-end music generation agent that transforms multimodal user requests (text, images, or both) into coherent…",
+ "extractor": "heuristic",
+ "readmeHash": "30a861048539",
+ "version": 1,
+ "generatedAt": "2027-01-01T11:20:15.302Z"
+}

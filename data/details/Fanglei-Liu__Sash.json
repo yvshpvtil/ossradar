@@ -1,0 +1,12 @@
+{
+ "fullName": "Fanglei-Liu/Sash",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Would you trust zero matches? In this 14-second replay, the count reaches zero twice. Only the second search can rule out the old name.",
+ "extractor": "heuristic",
+ "readmeHash": "def0e93c687a",
+ "version": 1,
+ "generatedAt": "2027-01-01T11:20:15.091Z"
+}

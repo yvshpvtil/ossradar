@@ -1,0 +1,12 @@
+{
+ "fullName": "hindsightai/flywheel",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx @hindsightai/flywheel onboard",
+ "source": "readme",
+ "readmeSummary": "Quick start · How it works · Build your own team",
+ "extractor": "heuristic",
+ "readmeHash": "42c568ec4444",
+ "version": 1,
+ "generatedAt": "2027-01-01T11:20:15.104Z"
+}

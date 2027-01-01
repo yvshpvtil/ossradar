@@ -1,0 +1,12 @@
+{
+ "fullName": "NII-AI-Labs/roomii",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "在手机上交代一件事，关掉网页，盒子会继续工作。回到电脑前，打开同一个工作台就能查看进度、补充要求或下载成果。无需注册平台账号或在线激活。",
+ "extractor": "heuristic",
+ "readmeHash": "afadd3fff159",
+ "version": 1,
+ "generatedAt": "2027-01-01T11:20:15.376Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "melonlee/NeoHub",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Work with people and AI agents in groups, remember shared decisions and turn conversations into reusable work.",
+ "extractor": "heuristic",
+ "readmeHash": "dbcb974f4dac",
+ "version": 1,
+ "generatedAt": "2027-01-01T11:20:15.488Z"
+}
