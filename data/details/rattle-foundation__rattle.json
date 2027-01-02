@@ -1,0 +1,12 @@
+{
+ "fullName": "rattle-foundation/rattle",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://rattlefoundation.org/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Rattle is a programming language that proves your code does what you say it does.",
+ "extractor": "heuristic",
+ "readmeHash": "06d736e89416",
+ "version": 1,
+ "generatedAt": "2027-01-02T15:28:43.358Z"
+}
