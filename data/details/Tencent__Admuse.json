@@ -1,0 +1,12 @@
+{
+ "fullName": "Tencent/Admuse",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "npx skills add ./admuse-video --skill admuse-video",
+ "source": "readme",
+ "readmeSummary": "From the repository root, install the skill for the format you want to make. Attach a product photo in your agent and try a prompt below.",
+ "extractor": "heuristic",
+ "readmeHash": "ea9a232737d7",
+ "version": 1,
+ "generatedAt": "2027-01-02T07:52:16.545Z"
+}

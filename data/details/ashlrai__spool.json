@@ -1,0 +1,12 @@
+{
+ "fullName": "ashlrai/spool",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": "curl -fsSL https://spoolsf.com/install.sh | sh",
+ "source": "readme",
+ "readmeSummary": "Spool is an open-source software factory for your coding agents. Give it a bug, a test and a budget.",
+ "extractor": "heuristic",
+ "readmeHash": "2f713741e629",
+ "version": 1,
+ "generatedAt": "2027-01-02T07:52:16.549Z"
+}
