@@ -1,0 +1,16 @@
+{
+ "fullName": "wenfengwang/paddock",
+ "whoItsFor": null,
+ "useCases": [
+  "Long-running sessions. Steer a running turn or queue the next message at any time.",
+  "Webhooks and schedules. A small TypeScript function turns an event into a message for the right session.",
+  "Memory. What one session learns, every later session knows."
+ ],
+ "installCommand": "curl -fsSL https://paddockai.dev/install | sh",
+ "source": "readme",
+ "readmeSummary": "Run Claude Code, Codex or Pi as long-lived agents, each with its own sandbox, memory and git history.",
+ "extractor": "heuristic",
+ "readmeHash": "91a5082bc4ab",
+ "version": 1,
+ "generatedAt": "2027-01-02T00:50:18.600Z"
+}

@@ -1,0 +1,12 @@
+{
+ "fullName": "lynote-ai/ai-study-guide-maker",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Turn lecture notes, PDFs and slides into an interactive study guide. Review one chapter at a time, check key ideas against the original text…",
+ "extractor": "heuristic",
+ "readmeHash": "b476d13a3270",
+ "version": 1,
+ "generatedAt": "2027-01-02T00:50:18.831Z"
+}

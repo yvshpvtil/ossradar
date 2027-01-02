@@ -1,0 +1,16 @@
+{
+ "fullName": "DanielOu1208/stardive",
+ "whoItsFor": null,
+ "useCases": [
+  "Starts before you finish. With live transcription, a turn can begin two words into your sentence. Safe steps, like opening an app, run at on",
+  "Fast. On an iPhone 15 Pro Max, the first action arrived 0.3 to 0.5 seconds after the model was asked.",
+  "Acts as the answer streams. The model replies in plain action lines that run as they arrive, and consecutive taps reach the phone in one req"
+ ],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Stardive is a voice agent that runs on your iPhone. Tell it what you want to do and it taps, types and swipes across apps.",
+ "extractor": "heuristic",
+ "readmeHash": "7a44c839aac2",
+ "version": 1,
+ "generatedAt": "2027-01-02T00:50:18.657Z"
+}

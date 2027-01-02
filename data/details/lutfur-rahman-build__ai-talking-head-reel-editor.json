@@ -1,0 +1,12 @@
+{
+ "fullName": "lutfur-rahman-build/ai-talking-head-reel-editor",
+ "whoItsFor": null,
+ "useCases": [],
+ "installCommand": null,
+ "source": "readme",
+ "readmeSummary": "Ask the agent for a different style and it will honestly tell you that style is not in this free pack, then offer Kinetic Gold.",
+ "extractor": "heuristic",
+ "readmeHash": "b697065527bd",
+ "version": 1,
+ "generatedAt": "2027-01-02T00:50:18.684Z"
+}
